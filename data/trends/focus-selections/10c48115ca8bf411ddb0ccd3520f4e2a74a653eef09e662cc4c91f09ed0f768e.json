@@ -1,0 +1,102 @@
+{
+  "report_id": "10c48115ca8bf411ddb0ccd3520f4e2a74a653eef09e662cc4c91f09ed0f768e",
+  "period_end": "2026-11-30T03:13:54.464200Z",
+  "judgments": [
+    {
+      "id": "shopping-checkout-tests",
+      "title": "代购能走到付款，取决于商家的授权与结账方式",
+      "status": "换入",
+      "previous_rank": null,
+      "current_rank": 1,
+      "reason": "商家端限额与确认流程、独立订单样本回答了能否真结账，证据比只跟踪补货更完整，换入首位。"
+    },
+    {
+      "id": "editable-video-draft",
+      "title": "豆包工作可把粗剪交给剪映多轨草稿",
+      "status": "保留",
+      "previous_rank": 1,
+      "current_rank": 2,
+      "reason": "已核可编辑多轨草稿，直接影响视频交付判断。购物条获得交易样本，本项保留在第二位。"
+    },
+    {
+      "id": "assistant-phone-tests",
+      "title": "两款助手都能代问餐厅排队，并留下回执",
+      "status": "保留",
+      "previous_rank": 2,
+      "current_rank": 3,
+      "reason": "两款助手对同类餐厅任务的第一手对照仍能核到回执和披露，适用面比单个主动推荐案例更清楚。"
+    },
+    {
+      "id": "proactive-shopping",
+      "title": "小豆可反馈主动消息，Grok Bot 可跟踪补货",
+      "status": "移出",
+      "previous_rank": 3,
+      "current_rank": null,
+      "reason": "已核主动消息反馈和补货入口，首屏由能观察到真实结账的商家案例接替。"
+    },
+    {
+      "id": "desktop",
+      "title": "Gemini 和 Claude 把桌面操作开放给更多付费用户",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "桌面操作仍是技术底层，首屏的剪映草稿进一步给到明确的可编辑交付物。"
+    },
+    {
+      "id": "voice",
+      "title": "语音助手处理任务时，也能继续和人说话",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "边办边聊的入口仍有效，缺少本期与餐厅代拨相当的任务结果对照。"
+    },
+    {
+      "id": "household",
+      "title": "有人用 AI 做了保修台账，家人装好就能用",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "保修台账给出单家庭的复用例子，首屏优先可核商家流程和代理订单。"
+    },
+    {
+      "id": "tools",
+      "title": "助手接入多种工具后，可以按任务取用参数说明",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "按需取工具说明仍是具体机制，对当前用户决策的影响比专业编辑器直接接住草稿更间接。"
+    },
+    {
+      "id": "coding",
+      "title": "两位开发者分别用任务耗时和返工次数评价 GPT-6.2",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "两个开发者的指标有样本边界，本轮缺能提升比较可靠性的独立复测。"
+    },
+    {
+      "id": "connector-workflows",
+      "title": "连接器除了提供工具，也开始附带工作流程",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "连接器附工作流程有长期解释力，本轮商家网关已呈现更具体的权限和支付节点。"
+    },
+    {
+      "id": "artifact-desktop-use",
+      "title": "Claude 生成的 Mac 工具装好后可从 Dock 打开",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "Mac 工具实测继续支持可安装成果，和首屏剪映条同属交付，本轮保留更可比较的编辑链路。"
+    },
+    {
+      "id": "holiday-email-tracker",
+      "title": "有人让助手每天从邮件整理节日订单",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "单人节日订单整理保留在用户观察，首屏购物条覆盖从授权到实单的直接证据。"
+    }
+  ]
+}
