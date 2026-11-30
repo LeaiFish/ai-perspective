@@ -4,48 +4,49 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-11-30T12:15:00.107309Z",
+  "generated_at": "2026-11-30T17:21:38.523309Z",
   "daily_dates": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
-  "story_count": 498,
-  "unique_story_count": 498,
+  "story_count": 700,
+  "unique_story_count": 571,
   "counts": {
     "by_company_topic": {
-      "anthropic": 65,
-      "apple": 2,
+      "anthropic": 99,
+      "apple": 8,
       "cursor": 2,
-      "deepseek": 12,
-      "doubao": 7,
-      "google-gemini": 40,
-      "huggingface": 4,
+      "deepseek": 15,
+      "doubao": 10,
+      "google-gemini": 57,
+      "huggingface": 8,
       "hunyuan": 2,
-      "kimi": 7,
+      "kimi": 9,
       "meta-llama": 1,
-      "microsoft": 5,
-      "minimax": 3,
-      "nvidia": 12,
-      "openai": 44,
-      "openrouter": 3,
-      "qwen": 6,
+      "microsoft": 7,
+      "minimax": 4,
+      "nvidia": 21,
+      "openai": 59,
+      "openrouter": 5,
+      "qwen": 12,
       "xai": 1,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 84,
-      "monetization": 12,
-      "product-entry": 2,
-      "workplace": 17
+      "agent-ecosystem": 114,
+      "monetization": 15,
+      "product-entry": 9,
+      "workplace": 28
     },
     "by_importance_label": {
-      "值得关注": 428,
+      "值得关注": 581,
       "多源热议": 9,
-      "官方更新": 28,
-      "行业动态": 33
+      "官方更新": 38,
+      "行业动态": 72
     },
     "by_source_count_bucket": {
-      "1": 463,
-      "2": 26,
+      "1": 652,
+      "2": 39,
       "3+": 9
     }
   },
@@ -61,6 +62,59 @@
       "company_topics": [
         "qwen",
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2d2045b2a6d2",
+      "title": "IBM 发布开源紧凑视觉语言模型 Granite Docling V2，用于端到端文档转换 / Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "importance_score": 0.8604,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d109af70338d",
+      "title": "Ai2 开源 Olmicro 系列五个小模型，275M 至 2.7B 参数 / Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "importance_score": 0.8572,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_cfb68dc83f58",
+      "title": "NVIDIA 开源失败分析工具 AutoFA，用自顶向下分类加自底向上发现解释模型为何失败 / AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "importance_score": 0.8513,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "nvidia",
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8a6090e1a9a3",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "importance_score": 0.8431,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     },
@@ -103,6 +157,17 @@
       "company_topics": [
         "doubao"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_7628ec01429b",
+      "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral） / Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval. November 30, 2026 By Mistral",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "importance_score": 0.7726,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -292,6 +357,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_70ff66da05d4",
+      "title": "技嘉称疑似流入上海的英伟达AI服务器最初运往马来西亚买家",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+      "importance_score": 0.7615,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_de516297697c",
       "title": "CapCut 与 Descript：哪种 AI 视频编辑器适合您的工作流程？ / CapCut vs Descript: Which AI Video Editor Fits Your Workflow?",
       "url": "https://lumalabs.ai/news/capcut-vs-descript",
@@ -370,6 +448,19 @@
       "source_count": 1,
       "archive_date": "2026-11-30",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c84af48eb206",
+      "title": "Anthropic CEO Dario Amodei 再次呼吁为 AI 发展设置限速机制 / Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "importance_score": 0.747,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "anthropic"
+      ],
       "lens_topics": []
     },
     {
@@ -459,93 +550,6 @@
       "company_topics": [
         "openai",
         "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a1c8498d7e87",
-      "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
-      "url": "https://www.aibase.com/news/32594",
-      "importance_score": 0.7456,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9e3cc54d23e3",
-      "title": "没有入局大模型，张朝阳:现在回头看，搜狐这个决定是庆幸的",
-      "url": "https://www.aibase.com/news/32581",
-      "importance_score": 0.7456,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9e1ea124f31c",
-      "title": "玩家开发《RAM Altman》恶搞奥尔特曼：扮演 OpenAI CEO 挨家挨户偷内存",
-      "url": "https://www.aibase.com/news/32589",
-      "importance_score": 0.7456,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7d9e67cb0106",
-      "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
-      "url": "https://www.aibase.com/news/32595",
-      "importance_score": 0.7456,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_31f833c1b70f",
-      "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
-      "url": "https://www.aibase.com/news/32583",
-      "importance_score": 0.7456,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_31d5e13f2247",
-      "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
-      "url": "https://www.aibase.com/news/32591",
-      "importance_score": 0.7456,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "minimax"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_174c8b1c54a8",
-      "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
-      "url": "https://www.aibase.com/news/32582",
-      "importance_score": 0.7456,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "openai"
       ],
       "lens_topics": []
     }
