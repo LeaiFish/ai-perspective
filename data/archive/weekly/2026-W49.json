@@ -4,50 +4,52 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-01T07:48:42.654895Z",
+  "generated_at": "2026-12-01T16:31:37.066609Z",
   "daily_dates": [
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
-  "story_count": 786,
-  "unique_story_count": 742,
+  "story_count": 1063,
+  "unique_story_count": 837,
   "counts": {
     "by_company_topic": {
-      "anthropic": 130,
-      "apple": 16,
-      "cursor": 14,
-      "deepseek": 14,
-      "doubao": 14,
-      "google-gemini": 59,
-      "huggingface": 10,
+      "anthropic": 188,
+      "apple": 25,
+      "cursor": 26,
+      "deepseek": 17,
+      "doubao": 20,
+      "google-gemini": 76,
+      "huggingface": 16,
       "hunyuan": 3,
-      "kimi": 9,
+      "kimi": 10,
       "meta-llama": 1,
-      "microsoft": 8,
+      "microsoft": 11,
       "minimax": 3,
-      "nvidia": 24,
-      "openai": 77,
-      "openrouter": 7,
-      "qwen": 10,
-      "xai": 13,
-      "zhipu": 3
+      "nvidia": 42,
+      "openai": 114,
+      "openrouter": 10,
+      "perplexity": 1,
+      "qwen": 13,
+      "xai": 25,
+      "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 128,
-      "monetization": 22,
-      "product-entry": 16,
-      "workplace": 36
+      "agent-ecosystem": 178,
+      "monetization": 31,
+      "product-entry": 24,
+      "workplace": 48
     },
     "by_importance_label": {
-      "值得关注": 652,
-      "多源热议": 15,
-      "官方更新": 51,
-      "行业动态": 68
+      "值得关注": 861,
+      "多源热议": 20,
+      "官方更新": 72,
+      "行业动态": 110
     },
     "by_source_count_bucket": {
-      "1": 733,
-      "2": 38,
-      "3+": 15
+      "1": 997,
+      "2": 46,
+      "3+": 20
     }
   },
   "top_stories": [
@@ -80,6 +82,47 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_bdb41cb022cf",
+      "title": "AI2 发布开源深度研究智能体 DR Tulu 2 与 DR-Anything 训练框架 / Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "importance_score": 0.8585,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_d00d164fe441",
+      "title": "IBM Research 通过配置改进 CUGA harness，VAKRA 多跳任务成功率从 19% 提升至 52.8% / Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "importance_score": 0.8582,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c6f080b27360",
+      "title": "Aurasell 与 Lakehouse//RT 一起运行毫秒级 AI 销售代理 / Aurasell runs millisecond AI sales agents with Lakehouse//RT",
+      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+      "importance_score": 0.8426,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_b520d2debb3b",
       "title": "从 HTTP 200 到第一个有效输出：AI SSE 综合监控如何量化流媒体体验 / From HTTP 200 to the First Valid Output: How AI SSE Synthetic Monitoring Quantifies the Streaming Experience",
       "url": "https://www.alibabacloud.com/blog/from-http-200-to-the-first-valid-output-how-ai-sse-synthetic-monitoring-quantifies-the-streaming-experience_603831",
@@ -87,6 +130,17 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_7fa858402dff",
+      "title": "引入自我修复工作流程 / Introducing Self-healing workflows",
+      "url": "https://blog.n8n.io/introducing-self-healing-workflows",
+      "importance_score": 0.8276,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
       "company_topics": [],
       "lens_topics": []
     },
@@ -192,6 +246,19 @@
       ]
     },
     {
+      "story_id": "story_37e25a449018",
+      "title": "How we sped up product research 4x with our own n8n agent",
+      "url": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent",
+      "importance_score": 0.815,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_d8b28aa4504a",
       "title": "HyBioBench: Evaluating AI Agents on Real-World Life Science Research",
       "url": "https://hunyuan.tencent.com/blog/hybiobench",
@@ -276,6 +343,45 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_05a2e3d3e5bf",
+      "title": "OpenKruise Agents v0.6.0: Leaping Ahead in Agent Sandbox Security and Automation",
+      "url": "https://www.alibabacloud.com/blog/openkruise-agents-v0-6-0-leaping-ahead-in-agent-sandbox-security-and-automation_603834",
+      "importance_score": 0.7818,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_66a61b68a0f7",
+      "title": "Qoder Cloud Agents in Practice: How RocketMQ LiteTopic Supports Large-Scale, Long-Running Agent Tasks",
+      "url": "https://www.alibabacloud.com/blog/qoder-cloud-agents-in-practice-how-rocketmq-litetopic-supports-large-scale-long-running-agent-tasks_603833",
+      "importance_score": 0.7758,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_e6f6b5eaa373",
+      "title": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑 / OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss",
+      "importance_score": 0.7749,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_ff3dc6210193",
@@ -380,6 +486,17 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_232cea086c81",
+      "title": "迪士尼携手 AWS 打造安泽拉人 AI 机器人：能自己决定说什么、怎么动，进驻乐园时间未定",
+      "url": "https://www.aibase.com/news/32641",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_98e96f6506d2",
       "title": "阿里发布全双工实时语音模型 Qwen-Audio-3.1-Live",
       "url": "https://www.ithome.com/1/034/426.htm",
@@ -393,6 +510,52 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_f59a20d63bf5",
+      "title": "智元机器人完成新一轮融资，国家人工智能大基金等入股",
+      "url": "https://www.aibase.com/news/32640",
+      "importance_score": 0.7668,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_0a1823092115",
+      "title": "百度开源文心 Unlimited SVG：照片一键转可编辑矢量图",
+      "url": "https://www.aibase.com/news/32638",
+      "importance_score": 0.7662,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_936f25d7bc83",
+      "title": "OpenAI 新一轮融资遇阻：估值从 1.4 万亿缩至 1.25 万亿，筹资额砍三分之一",
+      "url": "https://www.aibase.com/news/32637",
+      "importance_score": 0.766,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_33b4eb7b4caf",
+      "title": "咬文嚼字发布 2026 十大流行语：AI 占半壁江山，“词元”“手搓”“不烧心”入选",
+      "url": "https://www.aibase.com/news/32636",
+      "importance_score": 0.7658,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_040b72535c10",
@@ -423,163 +586,6 @@
       "lens_topics": [
         "workplace"
       ]
-    },
-    {
-      "story_id": "story_f1705b726b28",
-      "title": "腾讯发布 AI 原生语音助手 Chatterfly：Windows/macOS/Android/iOS 四端首发，鸿蒙版“即将发布”",
-      "url": "https://www.aibase.com/news/32600",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_ddb3d77e0bcf",
-      "title": "台积电先进工艺路线图：2nm 家族长期服役，A16 主攻 AI 芯片",
-      "url": "https://www.aibase.com/news/32608",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c406190c22fc",
-      "title": "腾讯 AI 生产力补上语音入口，AI 原生语音助手 Chatterfly 正式发布",
-      "url": "https://www.aibase.com/news/32598",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_c04f5f98783b",
-      "title": "千问发布 Qwen-Audio-3.1-Live:语音助手首次实现\"边听边说边办事\"",
-      "url": "https://www.aibase.com/news/32603",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b09c8228d8dc",
-      "title": "腾讯微信开源电商多模态模型WeMM-Ecom",
-      "url": "https://www.aibase.com/news/32602",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a9a2df4c0b3a",
-      "title": "中国农科院联合百图生科发布“智远蔬菜大模型”",
-      "url": "https://www.aibase.com/news/32605",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9bcd5d12c58d",
-      "title": "单周100万亿Token刷新纪录!DeepSeek领衔国产模型占据全球API调用七席",
-      "url": "https://www.aibase.com/news/32601",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "deepseek"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_95bbd412fda8",
-      "title": "火山引擎发布Seed Audio1.5:首次支持视频参考，单次生成6分钟、30语种一键翻配",
-      "url": "https://www.aibase.com/news/32611",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "doubao"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8a9a1108573d",
-      "title": "月之暗面启动「Kimi for Science」：入选研究者最高获 2 万美元 API 额度，首批 12 月 8 日截止",
-      "url": "https://www.aibase.com/news/32612",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "kimi"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8260c6d52156",
-      "title": "亚马逊拟对外出售自研 AI 芯片挑战英伟达：贾西称相当于年入 500 亿美元的业务",
-      "url": "https://www.aibase.com/news/32604",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6e7b10a8de9b",
-      "title": "阿里云宣布虚拟数字人停止新购，将于2027年11月底全面下线",
-      "url": "https://www.aibase.com/news/32609",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5efc35359a7c",
-      "title": "特朗普力推把 AI 改叫 SI：SEC 拟强制上市公司统一使用“超级智能”术语",
-      "url": "https://www.aibase.com/news/32599",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2995069bce23",
-      "title": "Claude 证明黎曼猜想 9 天后：00 后洪乐潼的 Axiom 再拓扩展黎曼假设",
-      "url": "https://www.aibase.com/news/32607",
-      "importance_score": 0.7617,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
     }
   ]
 }
