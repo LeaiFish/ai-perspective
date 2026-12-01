@@ -4,49 +4,49 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-11-30T19:42:28.384684Z",
+  "generated_at": "2026-12-01T00:10:55.562941Z",
   "daily_dates": [
     "2026-11-30",
     "2026-12-01"
   ],
-  "story_count": 725,
-  "unique_story_count": 616,
+  "story_count": 749,
+  "unique_story_count": 664,
   "counts": {
     "by_company_topic": {
-      "anthropic": 109,
-      "apple": 10,
-      "cursor": 3,
+      "anthropic": 116,
+      "apple": 12,
+      "cursor": 9,
       "deepseek": 15,
       "doubao": 10,
-      "google-gemini": 55,
-      "huggingface": 8,
+      "google-gemini": 58,
+      "huggingface": 9,
       "hunyuan": 2,
       "kimi": 9,
       "meta-llama": 1,
       "microsoft": 8,
       "minimax": 4,
-      "nvidia": 22,
-      "openai": 64,
-      "openrouter": 6,
-      "qwen": 12,
-      "xai": 2,
+      "nvidia": 24,
+      "openai": 70,
+      "openrouter": 7,
+      "qwen": 11,
+      "xai": 8,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 116,
-      "monetization": 16,
-      "product-entry": 12,
-      "workplace": 33
+      "agent-ecosystem": 123,
+      "monetization": 18,
+      "product-entry": 14,
+      "workplace": 36
     },
     "by_importance_label": {
-      "值得关注": 596,
+      "值得关注": 613,
       "多源热议": 10,
-      "官方更新": 44,
-      "行业动态": 75
+      "官方更新": 48,
+      "行业动态": 78
     },
     "by_source_count_bucket": {
-      "1": 673,
-      "2": 42,
+      "1": 695,
+      "2": 44,
       "3+": 10
     }
   },
@@ -66,10 +66,41 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_8c3e721b15c9",
+      "title": "Hugging Face 发布 2026 秋季开源生态报告 / State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "importance_score": 0.88,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "qwen",
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2e1151571456",
+      "title": "Claude Opus 4.8（快速）已于 2026 年 11 月 30 日弃用 / Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "importance_score": 0.8444,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "anthropic",
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_2d2045b2a6d2",
       "title": "IBM 发布开源紧凑视觉语言模型 Granite Docling V2，用于端到端文档转换 / Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "importance_score": 0.8546,
+      "importance_score": 0.844,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
@@ -79,10 +110,25 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_169880b435d9",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "importance_score": 0.8415,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_d109af70338d",
       "title": "Ai2 开源 Olmicro 系列五个小模型，275M 至 2.7B 参数 / Introducing Olmicro: Small, efficient hybrid models built in the open",
       "url": "https://huggingface.co/blog/allenai/olmicro",
-      "importance_score": 0.8513,
+      "importance_score": 0.8406,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
@@ -95,7 +141,7 @@
       "story_id": "story_3f9b121f2322",
       "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档 / More agents, fewer blind spots: Inside GitHub Copilot code review",
       "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "importance_score": 0.8464,
+      "importance_score": 0.8354,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
@@ -111,26 +157,13 @@
       "story_id": "story_cfb68dc83f58",
       "title": "NVIDIA 开源失败分析工具 AutoFA，用自顶向下分类加自底向上发现解释模型为何失败 / AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
-      "importance_score": 0.8456,
+      "importance_score": 0.8352,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
       "company_topics": [
         "nvidia",
         "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8a6090e1a9a3",
-      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "importance_score": 0.8384,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "anthropic"
       ],
       "lens_topics": []
     },
@@ -148,10 +181,25 @@
       ]
     },
     {
+      "story_id": "story_060f03fb825e",
+      "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程 / How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "importance_score": 0.8263,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_abf7f7725ff2",
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "importance_score": 0.824,
+      "importance_score": 0.8145,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
@@ -161,32 +209,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_80eda1b84b42",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "importance_score": 0.8074,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0b4a18aeba7f",
-      "title": "人们必须保持对未来的控制 / People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "importance_score": 0.8074,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_899d468ead48",
@@ -217,10 +239,38 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_0ab98d3aa999",
-      "title": "Claude Security 安全扫描插件开启 beta，支持付费计划、Claude API 和云服务商 / The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of tokens, and the GitHub Action doesn't su...",
-      "url": "https://x.com/ClaudeDevs/status/2127487264725094540",
-      "importance_score": 0.7708,
+      "story_id": "story_ff3dc6210193",
+      "title": "Claude Code Projects 公测扩展至 Team 和 Enterprise 计划 / We've just expanded the Claude Code Projects public beta to Team and Enterprise.",
+      "url": "https://x.com/ClaudeDevs/status/2127508383783903626",
+      "importance_score": 0.787,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_040b72535c10",
+      "title": "OpenAI 介绍 Codex 云环境的设置与使用方法 / On Plus, Pro, or Business, open a new task on web or desktop. Choose Work in → Cloud → Default environment.",
+      "url": "https://x.com/OpenAIDevs/status/2127535436713406616",
+      "importance_score": 0.7825,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "monetization"
+      ]
+    },
+    {
+      "story_id": "story_515b6d72dbff",
+      "title": "Claude Projects：一个持续会话中并行运行多个任务线程 / A Project is one ongoing conversation where Claude coordinates the work for you, running each task as its own thread in parallel.",
+      "url": "https://x.com/ClaudeDevs/status/2127508385369370627",
+      "importance_score": 0.781,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
@@ -228,20 +278,34 @@
         "anthropic"
       ],
       "lens_topics": [
-        "monetization",
-        "agent-ecosystem",
         "workplace"
       ]
     },
     {
-      "story_id": "story_7628ec01429b",
-      "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral） / Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval. November 30, 2026 By Mistral",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed",
-      "importance_score": 0.7671,
+      "story_id": "story_efe071a2eead",
+      "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+      "url": "https://www.ithome.com/1/034/759.htm",
+      "importance_score": 0.7759,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "openai",
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2414aeb7a5dd",
+      "title": "Codex Cloud 新增浏览器和桌面能力，可构建测试功能或复现 bug / Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private p...",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+      "importance_score": 0.7675,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
-      "company_topics": [],
+      "company_topics": [
+        "openai"
+      ],
       "lens_topics": []
     },
     {
@@ -254,34 +318,6 @@
       "archive_date": "2026-11-30",
       "company_topics": [
         "qwen"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_a9bbfbf519ec",
-      "title": "OpenAI 反诉 Apple 窃取商业机密并妨碍竞争 / OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "importance_score": 0.7664,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_edafc86da339",
-      "title": "Claude Security 插件支持以 GitHub Action 运行，可审查 PR 漏洞并阻止合并 / You can now run the Claude Security plugin for Claude Code as a GitHub Action. It reviews your pull requests for vulnerabilities, suggest...",
-      "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
-      "importance_score": 0.7618,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "anthropic"
       ],
       "lens_topics": [
         "agent-ecosystem"
@@ -459,15 +495,37 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e627fec74623",
-      "title": "Google 撤回争议性 AI 训练政策，将搜索历史与 AI 训练解耦 / Google backtracks on controversial AI training policy",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
-      "importance_score": 0.7601,
+      "story_id": "story_ead55082a224",
+      "title": "Cursor 更名为 Grok Build 并发布多端重写与协作新功能 / Today, Cursor becomes Grok @Build",
+      "url": "https://x.com/mattyp/status/2127471211676611049",
+      "importance_score": 0.7606,
       "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "xai",
+        "cursor"
+      ],
+      "lens_topics": [
+        "product-entry"
+      ]
+    },
+    {
+      "story_id": "story_0ab98d3aa999",
+      "title": "Claude Security 安全扫描插件开启 beta，支持付费计划、Claude API 和云服务商 / The plugin is in beta on paid plans, the Claude API, and cloud providers. Scans can use a lot of tokens, and the GitHub Action doesn't su...",
+      "url": "https://x.com/ClaudeDevs/status/2127487264725094540",
+      "importance_score": 0.7595,
+      "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
-      "company_topics": [],
-      "lens_topics": []
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "monetization",
+        "agent-ecosystem",
+        "workplace"
+      ]
     },
     {
       "story_id": "story_de516297697c",
@@ -516,51 +574,14 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_1be627f32511",
-      "title": "Canva 与 Adob​​e Express：哪个更适合 AI 品牌内容？ / Canva vs Adobe Express: Which Is Better for AI Brand Content?",
-      "url": "https://lumalabs.ai/news/canva-vs-adobe-express",
-      "importance_score": 0.7569,
+      "story_id": "story_7628ec01429b",
+      "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral） / Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval. November 30, 2026 By Mistral",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "importance_score": 0.757,
       "importance_label": "官方更新",
       "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7250b3a3b5ff",
-      "title": "Runway Agent 与 Higgsfield 超级计算机：创意 AI 代理比较 / Runway Agent vs Higgsfield Supercomputer: Creative AI Agents Compared",
-      "url": "https://lumalabs.ai/news/runway-agent-vs-higgsfield-supercomputer",
-      "importance_score": 0.7565,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_3da5af54cc4a",
-      "title": "HeyGen vs Synthesia：2026 年哪个人工智能头像视频工具获胜？ / HeyGen vs Synthesia: Which AI Avatar Video Tool Wins in 2026?",
-      "url": "https://lumalabs.ai/news/heygen-vs-synthesia",
-      "importance_score": 0.7561,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_70ff66da05d4",
-      "title": "技嘉称疑似流入上海的英伟达AI服务器最初运往马来西亚买家",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
-      "importance_score": 0.7556,
-      "importance_label": "行业动态",
-      "source_count": 2,
       "archive_date": "2026-12-01",
-      "company_topics": [
-        "nvidia"
-      ],
+      "company_topics": [],
       "lens_topics": []
     }
   ]
