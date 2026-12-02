@@ -4,51 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-02T14:30:59.262743Z",
+  "generated_at": "2026-12-02T22:48:59.342396Z",
   "daily_dates": [
     "2026-11-30",
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
   ],
-  "story_count": 1086,
-  "unique_story_count": 1042,
+  "story_count": 1345,
+  "unique_story_count": 1169,
   "counts": {
     "by_company_topic": {
-      "anthropic": 165,
+      "anthropic": 197,
       "apple": 18,
       "cursor": 16,
       "deepseek": 16,
       "doubao": 14,
-      "google-gemini": 95,
-      "huggingface": 15,
-      "hunyuan": 4,
-      "kimi": 11,
-      "meta-llama": 4,
-      "microsoft": 11,
+      "google-gemini": 127,
+      "huggingface": 20,
+      "hunyuan": 5,
+      "kimi": 13,
+      "meta-llama": 5,
+      "microsoft": 13,
       "minimax": 3,
-      "nvidia": 44,
-      "openai": 106,
-      "openrouter": 11,
-      "qwen": 11,
-      "xai": 18,
-      "zhipu": 4
+      "nvidia": 58,
+      "openai": 147,
+      "openrouter": 15,
+      "perplexity": 2,
+      "qwen": 12,
+      "xai": 21,
+      "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 194,
-      "monetization": 34,
-      "product-entry": 23,
-      "workplace": 43
+      "agent-ecosystem": 247,
+      "monetization": 48,
+      "product-entry": 29,
+      "workplace": 49
     },
     "by_importance_label": {
-      "值得关注": 896,
-      "多源热议": 18,
-      "官方更新": 71,
-      "行业动态": 101
+      "值得关注": 1074,
+      "多源热议": 23,
+      "官方更新": 103,
+      "行业动态": 145
     },
     "by_source_count_bucket": {
-      "1": 1024,
-      "2": 44,
-      "3+": 18
+      "1": 1267,
+      "2": 55,
+      "3+": 23
     }
   },
   "top_stories": [
@@ -79,6 +81,47 @@
         "huggingface"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_539f1ee56a9b",
+      "title": "我们如何以 50 倍的速度交付 TB 级 LLM 模型 / How we ship terabyte LLM models 50x faster",
+      "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+      "importance_score": 0.8488,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "kimi"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d45fc061eee4",
+      "title": "对前沿情报的需求 / The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "importance_score": 0.8448,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_1bbe7e88d4d8",
+      "title": "AI2 发布开源视觉网页智能体 MolmoWeb 2，27B 版用 RL 提升 browsing 任务成功率 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "importance_score": 0.8431,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_88467ca27c09",
@@ -124,6 +167,54 @@
       ]
     },
     {
+      "story_id": "story_1f1a9e7fe5f0",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "importance_score": 0.8411,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6aeacf058421",
+      "title": "使用 WikiBench 评估 OpenWiki / Evaluating OpenWiki with WikiBench",
+      "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+      "importance_score": 0.8382,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_010f68f3e0dd",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "importance_score": 0.8331,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_1b355164d681",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "importance_score": 0.8328,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_cf3fa0b5f905",
       "title": "Codex CLI 0.173.0",
       "url": "https://developers.openai.com/codex/changelog",
@@ -146,6 +237,19 @@
       "archive_date": "2026-12-01",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_6598fc5163df",
+      "title": "AI Agent Lifecycle Management for Production Workflows",
+      "url": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows",
+      "importance_score": 0.8284,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_2d2045b2a6d2",
@@ -264,6 +368,19 @@
       ]
     },
     {
+      "story_id": "story_f60e295a77b8",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "importance_score": 0.8115,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_f64d6a7e1086",
       "title": "OpenRouter 讲解 Agent Tracing 如何把工具调用与提供商尝试拼进同一条 trace / Agent Tracing: See Every Tool Call and Provider Attempt",
       "url": "https://openrouter.ai/blog/tutorials/agent-tracing",
@@ -329,6 +446,34 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-02",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8647da9ac77f",
+      "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力 / Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "importance_score": 0.8095,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "monetization"
+      ]
+    },
+    {
+      "story_id": "story_024ff24e65ba",
+      "title": "Voice Code Bench 加入 Hugging Face Open ASR Leaderboard / Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "importance_score": 0.8095,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
       "company_topics": [
         "huggingface"
       ],
@@ -417,6 +562,21 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_ee60bdd9f882",
+      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击 / Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity.",
+      "url": "https://x.com/perplexity_ai/status/2128207233553186972",
+      "importance_score": 0.7981,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "perplexity"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_99ecb48b5f10",
       "title": "Qoder × AgentLoop: As Agent Adoption Scales, How Can Sensitive Data Protection Keep Pace?",
       "url": "https://www.alibabacloud.com/blog/qoder-%C3%97-agentloop-as-agent-adoption-scales-how-can-sensitive-data-protection-keep-pace_603832",
@@ -441,158 +601,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_6b075a10f4b9",
-      "title": "Serverless Harness: How Qoder's Managed Cloud Agent Architecture Evolved to Handle 20 Million Tasks a Day",
-      "url": "https://www.alibabacloud.com/blog/serverless-harness-how-qoders-managed-cloud-agent-architecture-evolved-to-handle-20-million-tasks-a-day_603841",
-      "importance_score": 0.78,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_596c41a7db71",
-      "title": "Agent数据飞轮平台：选择与实践 / Agent Data Flywheel Platform: Selection and Practice",
-      "url": "https://www.alibabacloud.com/blog/agent-data-flywheel-platform-selection-and-practice_603838",
-      "importance_score": 0.78,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_061e7b8d23c5",
-      "title": "阿里云AgentCore产品负责人全面介绍产品概述 / Alibaba Cloud AgentCore Product Lead Presents a Comprehensive Product Overview",
-      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agentcore-product-lead-presents-a-comprehensive-product-overview_603839",
-      "importance_score": 0.78,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b11ae7437891",
-      "title": "11月发货的小东西 / The little things that shipped in November",
-      "url": "https://blog.comfy.org/p/the-little-things-that-shipped-in-8a1",
-      "importance_score": 0.7748,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_ff3dc6210193",
-      "title": "Claude Code Projects 公测扩展至 Team 和 Enterprise 计划 / We've just expanded the Claude Code Projects public beta to Team and Enterprise.",
-      "url": "https://x.com/ClaudeDevs/status/2127508383783903626",
-      "importance_score": 0.769,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_ffb8f8b98177",
-      "title": "英国首相设立 AI 内阁委员会亲任主席：警告 AI 或进入“人类零参与”阶段",
-      "url": "https://www.aibase.com/news/32632",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d6032211c534",
-      "title": "火山引擎发布豆包语音合成模型Seed TTS3.0:原生80+情感标签、1000+官方音色",
-      "url": "https://www.aibase.com/news/32631",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "doubao"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_adadfded4ff8",
-      "title": "阶跃星辰 Step 5 发布：智能指数 29 分跳至 40 分，API 成本直降 36%",
-      "url": "https://www.aibase.com/news/32630",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a1cca8a0c3e3",
-      "title": "苹果砍 Siri AI 免费额度：单机日限从 320 次降至 20，降幅超 94%",
-      "url": "https://www.aibase.com/news/32635",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "apple"
-      ],
-      "lens_topics": [
-        "monetization",
-        "product-entry"
-      ]
-    },
-    {
-      "story_id": "story_7e49953442d5",
-      "title": "苹果指控OpenAI窃取至少481项商业机密，涉及两名前员工",
-      "url": "https://www.aibase.com/news/32634",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "openai",
-        "apple"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_72056c8d1d93",
-      "title": "快看Livo团队发布仿生心智推理模型MindMem及基准MemReal-Bench",
-      "url": "https://www.aibase.com/news/32633",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_640620246409",
-      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
-      "url": "https://www.aibase.com/news/32629",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
     }
   ]
 }
