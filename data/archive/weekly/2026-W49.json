@@ -4,51 +4,50 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-02T09:10:31.239250Z",
+  "generated_at": "2026-12-02T14:30:59.262743Z",
   "daily_dates": [
     "2026-11-30",
     "2026-12-01",
     "2026-12-02"
   ],
-  "story_count": 1075,
-  "unique_story_count": 1031,
+  "story_count": 1086,
+  "unique_story_count": 1042,
   "counts": {
     "by_company_topic": {
-      "anthropic": 161,
+      "anthropic": 165,
       "apple": 18,
       "cursor": 16,
-      "deepseek": 17,
+      "deepseek": 16,
       "doubao": 14,
       "google-gemini": 95,
-      "huggingface": 16,
-      "hunyuan": 5,
+      "huggingface": 15,
+      "hunyuan": 4,
       "kimi": 11,
       "meta-llama": 4,
       "microsoft": 11,
       "minimax": 3,
-      "nvidia": 48,
-      "openai": 109,
-      "openrouter": 10,
-      "perplexity": 1,
+      "nvidia": 44,
+      "openai": 106,
+      "openrouter": 11,
       "qwen": 11,
       "xai": 18,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 189,
-      "monetization": 33,
+      "agent-ecosystem": 194,
+      "monetization": 34,
       "product-entry": 23,
       "workplace": 43
     },
     "by_importance_label": {
-      "值得关注": 883,
+      "值得关注": 896,
       "多源热议": 18,
-      "官方更新": 69,
-      "行业动态": 105
+      "官方更新": 71,
+      "行业动态": 101
     },
     "by_source_count_bucket": {
-      "1": 1015,
-      "2": 42,
+      "1": 1024,
+      "2": 44,
       "3+": 18
     }
   },
@@ -82,10 +81,53 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_88467ca27c09",
+      "title": "Run Claude on premises via AWS AI Factories",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "importance_score": 0.843,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_40fa5193be92",
+      "title": "New ways to build with Claude on AWS",
+      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "importance_score": 0.843,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_27a121f57c93",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "importance_score": 0.843,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_cf3fa0b5f905",
       "title": "Codex CLI 0.173.0",
       "url": "https://developers.openai.com/codex/changelog",
-      "importance_score": 0.8437,
+      "importance_score": 0.832,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-02",
@@ -177,77 +219,6 @@
       ]
     },
     {
-      "story_id": "story_f64d6a7e1086",
-      "title": "OpenRouter 讲解 Agent Tracing 如何把工具调用与提供商尝试拼进同一条 trace / Agent Tracing: See Every Tool Call and Provider Attempt",
-      "url": "https://openrouter.ai/blog/tutorials/agent-tracing",
-      "importance_score": 0.8217,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_f340f417c8ae",
-      "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本 / RAG vs CAG: We Measured Accuracy and Cost at 3 Sizes",
-      "url": "https://openrouter.ai/blog/insights/rag-vs-cag",
-      "importance_score": 0.8217,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6d553cf5f3f9",
-      "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72% / How Much Does an AI Token Cost? Real Prices, Measured",
-      "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost",
-      "importance_score": 0.8217,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": [
-        "monetization"
-      ]
-    },
-    {
-      "story_id": "story_bdb41cb022cf",
-      "title": "AI2 发布开源深度研究智能体 DR Tulu 2 与 DR-Anything 训练框架 / Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "importance_score": 0.8204,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d00d164fe441",
-      "title": "IBM Research 通过配置改进 CUGA harness，VAKRA 多跳任务成功率从 19% 提升至 52.8% / Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "importance_score": 0.8201,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_cfb68dc83f58",
       "title": "NVIDIA 开源失败分析工具 AutoFA，用自顶向下分类加自底向上发现解释模型为何失败 / AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
@@ -278,19 +249,6 @@
       ]
     },
     {
-      "story_id": "story_7f08e89a061c",
-      "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案 / OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "importance_score": 0.8135,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_d8b28aa4504a",
       "title": "HyBioBench: Evaluating AI Agents on Real-World Life Science Research",
       "url": "https://hunyuan.tencent.com/blog/hybiobench",
@@ -306,14 +264,74 @@
       ]
     },
     {
-      "story_id": "story_b643eada9a63",
-      "title": "cellcentric 让更多团队使用 Databricks AI/BI 构建仪表板 / cellcentric gets more teams building dashboards with Databricks AI/BI",
-      "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
-      "importance_score": 0.813,
+      "story_id": "story_f64d6a7e1086",
+      "title": "OpenRouter 讲解 Agent Tracing 如何把工具调用与提供商尝试拼进同一条 trace / Agent Tracing: See Every Tool Call and Provider Attempt",
+      "url": "https://openrouter.ai/blog/tutorials/agent-tracing",
+      "importance_score": 0.81,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-02",
-      "company_topics": [],
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_f340f417c8ae",
+      "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本 / RAG vs CAG: We Measured Accuracy and Cost at 3 Sizes",
+      "url": "https://openrouter.ai/blog/insights/rag-vs-cag",
+      "importance_score": 0.81,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6d553cf5f3f9",
+      "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72% / How Much Does an AI Token Cost? Real Prices, Measured",
+      "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost",
+      "importance_score": 0.81,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": [
+        "monetization"
+      ]
+    },
+    {
+      "story_id": "story_bdb41cb022cf",
+      "title": "AI2 发布开源深度研究智能体 DR Tulu 2 与 DR-Anything 训练框架 / Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "importance_score": 0.8099,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_d00d164fe441",
+      "title": "IBM Research 通过配置改进 CUGA harness，VAKRA 多跳任务成功率从 19% 提升至 52.8% / Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "importance_score": 0.8097,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "huggingface"
+      ],
       "lens_topics": []
     },
     {
@@ -347,17 +365,28 @@
       ]
     },
     {
-      "story_id": "story_c6f080b27360",
-      "title": "Aurasell 与 Lakehouse//RT 一起运行毫秒级 AI 销售代理 / Aurasell runs millisecond AI sales agents with Lakehouse//RT",
-      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
-      "importance_score": 0.8045,
+      "story_id": "story_7f08e89a061c",
+      "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案 / OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "importance_score": 0.803,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_b643eada9a63",
+      "title": "cellcentric 让更多团队使用 Databricks AI/BI 构建仪表板 / cellcentric gets more teams building dashboards with Databricks AI/BI",
+      "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+      "importance_score": 0.802,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-02",
       "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
+      "lens_topics": []
     },
     {
       "story_id": "story_abf7f7725ff2",
@@ -401,10 +430,36 @@
       ]
     },
     {
+      "story_id": "story_c6f080b27360",
+      "title": "Aurasell 与 Lakehouse//RT 一起运行毫秒级 AI 销售代理 / Aurasell runs millisecond AI sales agents with Lakehouse//RT",
+      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+      "importance_score": 0.794,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_6b075a10f4b9",
+      "title": "Serverless Harness: How Qoder's Managed Cloud Agent Architecture Evolved to Handle 20 Million Tasks a Day",
+      "url": "https://www.alibabacloud.com/blog/serverless-harness-how-qoders-managed-cloud-agent-architecture-evolved-to-handle-20-million-tasks-a-day_603841",
+      "importance_score": 0.78,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_596c41a7db71",
       "title": "Agent数据飞轮平台：选择与实践 / Agent Data Flywheel Platform: Selection and Practice",
       "url": "https://www.alibabacloud.com/blog/agent-data-flywheel-platform-selection-and-practice_603838",
-      "importance_score": 0.7917,
+      "importance_score": 0.78,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-02",
@@ -417,7 +472,7 @@
       "story_id": "story_061e7b8d23c5",
       "title": "阿里云AgentCore产品负责人全面介绍产品概述 / Alibaba Cloud AgentCore Product Lead Presents a Comprehensive Product Overview",
       "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agentcore-product-lead-presents-a-comprehensive-product-overview_603839",
-      "importance_score": 0.7917,
+      "importance_score": 0.78,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-02",
@@ -427,38 +482,14 @@
       ]
     },
     {
-      "story_id": "story_7fa858402dff",
-      "title": "引入自我修复工作流程 / Introducing Self-healing workflows",
-      "url": "https://blog.n8n.io/introducing-self-healing-workflows",
-      "importance_score": 0.7905,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_b11ae7437891",
       "title": "11月发货的小东西 / The little things that shipped in November",
       "url": "https://blog.comfy.org/p/the-little-things-that-shipped-in-8a1",
-      "importance_score": 0.7861,
+      "importance_score": 0.7748,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-02",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_414401869df2",
-      "title": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
-      "url": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
-      "importance_score": 0.7823,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "deepseek"
-      ],
       "lens_topics": []
     },
     {
@@ -482,45 +513,6 @@
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-01",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_f8a352b9907e",
-      "title": "腾讯内部全面推广混元Hy4大模型 外部大模型额度削减至10%",
-      "url": "https://www.aibase.com/news/32660",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "hunyuan"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e4e92e2b2a81",
-      "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
-      "url": "https://www.aibase.com/news/32663",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_dfcb66c7f9db",
-      "title": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
-      "url": "https://www.aibase.com/news/32664",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
       "company_topics": [],
       "lens_topics": []
     },
@@ -565,17 +557,6 @@
       ]
     },
     {
-      "story_id": "story_80b8e595a070",
-      "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-      "url": "https://www.aibase.com/news/32662",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_7e49953442d5",
       "title": "苹果指控OpenAI窃取至少481项商业机密，涉及两名前员工",
       "url": "https://www.aibase.com/news/32634",
@@ -586,6 +567,30 @@
       "company_topics": [
         "openai",
         "apple"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_72056c8d1d93",
+      "title": "快看Livo团队发布仿生心智推理模型MindMem及基准MemReal-Bench",
+      "url": "https://www.aibase.com/news/32633",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_640620246409",
+      "title": "Anthropic推迟下一代模型训练至少六周，CEO提出前沿AI监管五项原则",
+      "url": "https://www.aibase.com/news/32629",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-01",
+      "company_topics": [
+        "anthropic"
       ],
       "lens_topics": []
     }
