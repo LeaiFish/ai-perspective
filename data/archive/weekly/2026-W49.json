@@ -4,53 +4,54 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-03T13:37:24.192408Z",
+  "generated_at": "2026-12-03T18:55:46.888444Z",
   "daily_dates": [
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
-  "story_count": 1365,
-  "unique_story_count": 1312,
+  "story_count": 1640,
+  "unique_story_count": 1392,
   "counts": {
     "by_company_topic": {
-      "anthropic": 198,
-      "apple": 20,
-      "cursor": 21,
-      "deepseek": 17,
-      "doubao": 17,
-      "google-gemini": 123,
-      "huggingface": 19,
-      "hunyuan": 6,
-      "kimi": 13,
-      "meta-llama": 5,
-      "microsoft": 13,
-      "minimax": 4,
-      "nvidia": 51,
-      "openai": 163,
-      "openrouter": 14,
-      "perplexity": 3,
-      "qwen": 14,
-      "xai": 26,
+      "anthropic": 227,
+      "apple": 23,
+      "cursor": 26,
+      "deepseek": 19,
+      "doubao": 20,
+      "google-gemini": 144,
+      "huggingface": 22,
+      "hunyuan": 7,
+      "kimi": 15,
+      "meta-llama": 6,
+      "microsoft": 15,
+      "minimax": 9,
+      "nvidia": 58,
+      "openai": 212,
+      "openrouter": 19,
+      "perplexity": 7,
+      "qwen": 16,
+      "xai": 35,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 250,
-      "monetization": 45,
-      "product-entry": 30,
-      "workplace": 54
+      "agent-ecosystem": 298,
+      "monetization": 54,
+      "product-entry": 36,
+      "workplace": 64
     },
     "by_importance_label": {
-      "值得关注": 1109,
-      "多源热议": 23,
-      "官方更新": 94,
-      "行业动态": 139
+      "值得关注": 1309,
+      "多源热议": 26,
+      "官方更新": 122,
+      "行业动态": 183
     },
     "by_source_count_bucket": {
-      "1": 1290,
-      "2": 52,
-      "3+": 23
+      "1": 1554,
+      "2": 60,
+      "3+": 26
     }
   },
   "top_stories": [
@@ -79,6 +80,45 @@
       "company_topics": [
         "qwen",
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_a280d69b77a0",
+      "title": "Ai2 发布开源视觉语言模型 Molmo 3，为模型带来 3D 理解与空间定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "importance_score": 0.8584,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3dd6adce1a07",
+      "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "importance_score": 0.8496,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2e4509060159",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "importance_score": 0.8476,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "google-gemini"
       ],
       "lens_topics": []
     },
@@ -139,6 +179,84 @@
       ]
     },
     {
+      "story_id": "story_73713f496f76",
+      "title": "使用 LangSmith Engine 实现面向目标的代理改进 / Toward goal-oriented agent improvement with LangSmith Engine",
+      "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "importance_score": 0.8424,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_07c078206f1c",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "importance_score": 0.8396,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_126413fdca4c",
+      "title": "Amazon Ergo 1.0 is now available on the Perplexity Orchestrator API",
+      "url": "https://community.perplexity.ai/t/amazon-ergo-1-0-is-now-available-on-the-perplexity-orchestrator-api/6954",
+      "importance_score": 0.8369,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "perplexity"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_cb25e6d555fc",
+      "title": "Introducing Krea Bots",
+      "url": "https://www.krea.ai/blog/introducing-krea-bots",
+      "importance_score": 0.8365,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3c4bf7c5dc90",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "importance_score": 0.8349,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_a5f489ca5bec",
+      "title": "Understanding the business value of Claude Code",
+      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "importance_score": 0.8339,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_cf3fa0b5f905",
       "title": "Codex CLI 0.173.0",
       "url": "https://developers.openai.com/codex/changelog",
@@ -149,6 +267,30 @@
       "company_topics": [
         "openai"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_569b9b227300",
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse",
+      "importance_score": 0.8316,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c1f22de9e60a",
+      "title": "A data-driven approach to AI governance",
+      "url": "https://www.databricks.com/blog/data-driven-approach-ai-governance",
+      "importance_score": 0.8309,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -216,6 +358,17 @@
       "company_topics": [
         "openai"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_dc9ae7019b51",
+      "title": "Infrastructure Automation: Workflows for DevOps and IT Teams",
+      "url": "https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams",
+      "importance_score": 0.8246,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -445,166 +598,6 @@
         "openrouter"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_6d553cf5f3f9",
-      "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72% / How Much Does an AI Token Cost? Real Prices, Measured",
-      "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost",
-      "importance_score": 0.81,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": [
-        "monetization"
-      ]
-    },
-    {
-      "story_id": "story_1f1a9e7fe5f0",
-      "title": "EVA-Bench 实现多语言化：英语分数无法告诉您什么 / EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "importance_score": 0.81,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_bdb41cb022cf",
-      "title": "AI2 发布开源深度研究智能体 DR Tulu 2 与 DR-Anything 训练框架 / Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "importance_score": 0.8099,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d00d164fe441",
-      "title": "IBM Research 通过配置改进 CUGA harness，VAKRA 多跳任务成功率从 19% 提升至 52.8% / Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "importance_score": 0.8097,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_060f03fb825e",
-      "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程 / How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "importance_score": 0.8093,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_899d468ead48",
-      "title": "Routine Work Stays Local, Hard Turns Go to the Cloud: A Test Run with Qwen3.8-27B, the d3 Decision Model and Qwen4-Max",
-      "url": "https://www.alibabacloud.com/blog/routine-work-stays-local-hard-turns-go-to-the-cloud-a-test-run-with-qwen3-8-27b-the-d3-decision-model-and-qwen4-max_603829",
-      "importance_score": 0.8048,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-11-30",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_6aeacf058421",
-      "title": "使用 WikiBench 评估 OpenWiki / Evaluating OpenWiki with WikiBench",
-      "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
-      "importance_score": 0.8046,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_7f08e89a061c",
-      "title": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案 / OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "importance_score": 0.803,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b643eada9a63",
-      "title": "cellcentric 让更多团队使用 Databricks AI/BI 构建仪表板 / cellcentric gets more teams building dashboards with Databricks AI/BI",
-      "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
-      "importance_score": 0.802,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_010f68f3e0dd",
-      "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-      "importance_score": 0.8006,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1b355164d681",
-      "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-      "importance_score": 0.8003,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_abf7f7725ff2",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "importance_score": 0.7996,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }

@@ -3,13 +3,13 @@
   "name": "智谱 / GLM",
   "description": "智谱 GLM 系列：开源发布、代码与推理能力、ChatGLM 与生态进展。",
   "group": "company",
-  "item_count": 51,
-  "listed_count": 51,
-  "recent_item_count": 29,
+  "item_count": 50,
+  "listed_count": 50,
+  "recent_item_count": 28,
   "latest_title": "GLM-5.4正式上线火山方舟，满血版体验！",
   "latest_published_at": "2026-12-02T06:30:00Z",
   "items_url": "data/topics/zhipu.json",
-  "generated_at": "2026-12-03T13:37:24.192408Z",
+  "generated_at": "2026-12-03T18:55:46.888444Z",
   "items": [
     {
       "id": "c5a295c5d67d3157ea65423355e53d30c45249c4",
@@ -28,13 +28,13 @@
       "curated": true
     },
     {
-      "id": "d565a97236679ac1757ca941bf009b143b4600e1",
+      "id": "c358ddab07b03a9a1a21b65a782aee2ffdcfb218",
       "story_id": null,
-      "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+      "title": "GLM-5.4 上线 Mistral Cloud，首日开放",
       "title_zh": null,
       "title_en": null,
       "url": "https://mistral.ai/news/glm-5-4",
-      "summary": "Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+      "summary": "Mistral 宣布 Z.ai 新旗舰编码与智能体模型 GLM-5.4 首日上线 Mistral Cloud，沿用 GLM-5.3 的同一 API 和定价，输入 $1.4/M tokens、输出 $4.4/M tokens。",
       "recommend_reason_zh": null,
       "source": "Mistral AI：News（网页）",
       "source_name": "Mistral AI：News（网页）",
@@ -570,22 +570,6 @@
       "published_at": "2026-10-29T10:17:18Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "2a95bc5557ee9c400930cadb0782ce47e5b5ce65",
-      "story_id": null,
-      "title": "inclusionAI 发布 GLM-5.3-Flash-singprobe 流式安全探针",
-      "title_zh": null,
-      "title_en": null,
-      "url": "https://huggingface.co/inclusionAI/GLM-5.3-Flash-singprobe",
-      "summary": "inclusionAI 在 zai-org/GLM-5.3-Flash 上构建了内置流式护栏 SingProbe，复用基座模型隐藏状态，在每个 token 上对查询意图、回复不安全和幻觉风险打分，解码开销低于 0.5%。",
-      "recommend_reason_zh": null,
-      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
-      "source_name": "蚂蚁 inclusionAI：HuggingFace 新模型",
-      "site_id": "aihot",
-      "published_at": "2026-10-27T04:47:31Z",
-      "source_count": 1,
-      "curated": true
     },
     {
       "id": "7ca886d1df0bf642658bdc5c3819c4a65f57d96f",
