@@ -9,7 +9,7 @@
   "latest_title": "苹果在线商店拟引入 AI 导购代理，主打个性化推荐与隐私保护",
   "latest_published_at": "2026-12-03T03:48:29.096266Z",
   "items_url": "data/topics/apple.json",
-  "generated_at": "2026-12-03T05:31:41.785715Z",
+  "generated_at": "2026-12-03T08:12:52.647518Z",
   "items": [
     {
       "id": "story_60f4d2912459",
@@ -338,7 +338,7 @@
       "title_zh": null,
       "title_en": null,
       "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
-      "summary": "Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an enlarged model and compress it to the target size via struc…",
+      "summary": "由于法律、数据治理或产品定制要求，在边缘设备上部署生成语言模型的公司通常需要从头开始训练小型模型。另一种方法是训练放大模型并通过结构化剪枝将其压缩到目标大小，但一旦考虑到预训练放大模型的成本，这种优势就变得不明显了。我们引入放大和修剪框架来研究全成本会计下的这个问题，并表明",
       "recommend_reason_zh": null,
       "source": "Apple Machine Learning Research",
       "source_name": "Apple Machine Learning Research",
@@ -1330,7 +1330,7 @@
       "title_zh": null,
       "title_en": null,
       "url": "https://machinelearning.apple.com/research/tide-token-embedding",
-      "summary": "We revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input embedding layer and then permanently discarded. This single-injection assumption induces two structural failures: (i) the Rare Token Problem, wher…",
+      "summary": "我们重新审视每个现代法学硕士中普遍接受但未经充分审查的设计选择：在输入嵌入层查找令牌索引一次，然后永久丢弃。这种单注入假设会导致两个结构性故障：（i）稀有令牌问题，其中词汇的 Zipf 型分布会导致稀有令牌嵌入长期训练不足，因为与普通令牌相比，接收到的累积梯度信号只占一小部分； (ii) 背景崩溃",
       "recommend_reason_zh": null,
       "source": "Apple Machine Learning Research",
       "source_name": "Apple Machine Learning Research",
