@@ -4,53 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-02T22:48:59.342396Z",
+  "generated_at": "2026-12-03T01:03:35.101603Z",
   "daily_dates": [
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03"
   ],
-  "story_count": 1345,
-  "unique_story_count": 1169,
+  "story_count": 1335,
+  "unique_story_count": 1183,
   "counts": {
     "by_company_topic": {
-      "anthropic": 197,
+      "anthropic": 191,
       "apple": 18,
-      "cursor": 16,
-      "deepseek": 16,
+      "cursor": 18,
+      "deepseek": 17,
       "doubao": 14,
-      "google-gemini": 127,
-      "huggingface": 20,
+      "google-gemini": 126,
+      "huggingface": 19,
       "hunyuan": 5,
-      "kimi": 13,
+      "kimi": 14,
       "meta-llama": 5,
-      "microsoft": 13,
-      "minimax": 3,
-      "nvidia": 58,
-      "openai": 147,
+      "microsoft": 12,
+      "minimax": 4,
+      "nvidia": 57,
+      "openai": 148,
       "openrouter": 15,
       "perplexity": 2,
-      "qwen": 12,
-      "xai": 21,
+      "qwen": 13,
+      "xai": 23,
       "zhipu": 5
     },
     "by_lens_topic": {
-      "agent-ecosystem": 247,
-      "monetization": 48,
+      "agent-ecosystem": 243,
+      "monetization": 45,
       "product-entry": 29,
-      "workplace": 49
+      "workplace": 50
     },
     "by_importance_label": {
-      "值得关注": 1074,
-      "多源热议": 23,
-      "官方更新": 103,
-      "行业动态": 145
+      "值得关注": 1093,
+      "多源热议": 24,
+      "官方更新": 93,
+      "行业动态": 125
     },
     "by_source_count_bucket": {
-      "1": 1267,
-      "2": 55,
-      "3+": 23
+      "1": 1260,
+      "2": 51,
+      "3+": 24
     }
   },
   "top_stories": [
@@ -83,10 +83,42 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_8ba2a89874b1",
+      "title": "OpenRouter 实测 RAG 与 MCP 工具在 40 个产品目录问题上的表现差异 / RAG vs MCP: Which One Should Your Agent Use?",
+      "url": "https://openrouter.ai/blog/insights/rag-vs-mcp",
+      "importance_score": 0.8493,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_1010213bee8e",
+      "title": "OpenRouter 讲解如何在美欧服务器运行 DeepSeek、Kimi 和 GLM 并控制数据流向 / Run DeepSeek, Kimi and GLM on US or EU Servers",
+      "url": "https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers",
+      "importance_score": 0.8493,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "qwen",
+        "kimi",
+        "deepseek",
+        "minimax",
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_539f1ee56a9b",
       "title": "我们如何以 50 倍的速度交付 TB 级 LLM 模型 / How we ship terabyte LLM models 50x faster",
       "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
-      "importance_score": 0.8488,
+      "importance_score": 0.8432,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-03",
@@ -94,34 +126,6 @@
         "kimi"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_d45fc061eee4",
-      "title": "对前沿情报的需求 / The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "importance_score": 0.8448,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1bbe7e88d4d8",
-      "title": "AI2 发布开源视觉网页智能体 MolmoWeb 2，27B 版用 RL 提升 browsing 任务成功率 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "importance_score": 0.8431,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_88467ca27c09",
@@ -167,10 +171,68 @@
       ]
     },
     {
+      "story_id": "story_b0dfa1c1eeab",
+      "title": "OpenRouter 实测六个模型的 text-to-SQL agent，五行数据注释把准确率从 95% 提到 99% / Text-to-SQL Agent: How It Works and What Makes It Accurate",
+      "url": "https://openrouter.ai/blog/tutorials/text-to-sql-agent",
+      "importance_score": 0.8413,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_d45fc061eee4",
+      "title": "对前沿情报的需求 / The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "importance_score": 0.8393,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4d50c03f646a",
+      "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "importance_score": 0.8393,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_1bbe7e88d4d8",
+      "title": "AI2 发布开源视觉网页智能体 MolmoWeb 2，27B 版用 RL 提升 browsing 任务成功率 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "importance_score": 0.8379,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_1f1a9e7fe5f0",
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "importance_score": 0.8411,
+      "importance_score": 0.8359,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-03",
@@ -183,7 +245,7 @@
       "story_id": "story_6aeacf058421",
       "title": "使用 WikiBench 评估 OpenWiki / Evaluating OpenWiki with WikiBench",
       "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
-      "importance_score": 0.8382,
+      "importance_score": 0.8326,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-03",
@@ -191,28 +253,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_010f68f3e0dd",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-      "importance_score": 0.8331,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1b355164d681",
-      "title": "Per-model token breakdown in the AI usage REST API",
-      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
-      "importance_score": 0.8328,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [],
-      "lens_topics": []
     },
     {
       "story_id": "story_cf3fa0b5f905",
@@ -239,17 +279,15 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_6598fc5163df",
-      "title": "AI Agent Lifecycle Management for Production Workflows",
-      "url": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows",
-      "importance_score": 0.8284,
+      "story_id": "story_010f68f3e0dd",
+      "title": "当人工智能编写更多代码时，如何安全地构建？ / How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "importance_score": 0.8278,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-03",
       "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
+      "lens_topics": []
     },
     {
       "story_id": "story_2d2045b2a6d2",
@@ -262,6 +300,17 @@
       "company_topics": [
         "huggingface"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_1b355164d681",
+      "title": "AI 使用 REST API 中的每个模型令牌细分 / Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "importance_score": 0.8274,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -323,6 +372,19 @@
       ]
     },
     {
+      "story_id": "story_6598fc5163df",
+      "title": "AI Agent Lifecycle Management for Production Workflows",
+      "url": "https://blog.n8n.io/ai-agent-lifecycle-management-for-production-workflows",
+      "importance_score": 0.8231,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_cfb68dc83f58",
       "title": "NVIDIA 开源失败分析工具 AutoFA，用自顶向下分类加自底向上发现解释模型为何失败 / AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
@@ -366,19 +428,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_f60e295a77b8",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "importance_score": 0.8115,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_f64d6a7e1086",
@@ -452,34 +501,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_8647da9ac77f",
-      "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力 / Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "importance_score": 0.8095,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "monetization"
-      ]
-    },
-    {
-      "story_id": "story_024ff24e65ba",
-      "title": "Voice Code Bench 加入 Hugging Face Open ASR Leaderboard / Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "importance_score": 0.8095,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_060f03fb825e",
       "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程 / How agents are reshaping software engineering",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
@@ -493,6 +514,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_f60e295a77b8",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "importance_score": 0.8073,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-03",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_899d468ead48",
@@ -562,21 +596,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_ee60bdd9f882",
-      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击 / Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity.",
-      "url": "https://x.com/perplexity_ai/status/2128207233553186972",
-      "importance_score": 0.7981,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "perplexity"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_99ecb48b5f10",
       "title": "Qoder × AgentLoop: As Agent Adoption Scales, How Can Sensitive Data Protection Keep Pace?",
       "url": "https://www.alibabacloud.com/blog/qoder-%C3%97-agentloop-as-agent-adoption-scales-how-can-sensitive-data-protection-keep-pace_603832",
@@ -584,19 +603,6 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-01",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_c6f080b27360",
-      "title": "Aurasell 与 Lakehouse//RT 一起运行毫秒级 AI 销售代理 / Aurasell runs millisecond AI sales agents with Lakehouse//RT",
-      "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
-      "importance_score": 0.794,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
