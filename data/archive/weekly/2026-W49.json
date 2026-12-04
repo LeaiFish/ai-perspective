@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-03T18:55:46.888444Z",
+  "generated_at": "2026-12-04T02:02:54.162904Z",
   "daily_dates": [
     "2026-11-30",
     "2026-12-01",
@@ -12,46 +12,46 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "story_count": 1640,
-  "unique_story_count": 1392,
+  "story_count": 1633,
+  "unique_story_count": 1468,
   "counts": {
     "by_company_topic": {
-      "anthropic": 227,
-      "apple": 23,
-      "cursor": 26,
-      "deepseek": 19,
+      "anthropic": 231,
+      "apple": 22,
+      "cursor": 25,
+      "deepseek": 21,
       "doubao": 20,
-      "google-gemini": 144,
+      "google-gemini": 136,
       "huggingface": 22,
       "hunyuan": 7,
-      "kimi": 15,
+      "kimi": 13,
       "meta-llama": 6,
-      "microsoft": 15,
-      "minimax": 9,
-      "nvidia": 58,
-      "openai": 212,
-      "openrouter": 19,
-      "perplexity": 7,
-      "qwen": 16,
-      "xai": 35,
+      "microsoft": 18,
+      "minimax": 13,
+      "nvidia": 66,
+      "openai": 204,
+      "openrouter": 20,
+      "perplexity": 5,
+      "qwen": 15,
+      "xai": 31,
       "zhipu": 4
     },
     "by_lens_topic": {
       "agent-ecosystem": 298,
-      "monetization": 54,
-      "product-entry": 36,
+      "monetization": 52,
+      "product-entry": 35,
       "workplace": 64
     },
     "by_importance_label": {
-      "值得关注": 1309,
-      "多源热议": 26,
-      "官方更新": 122,
-      "行业动态": 183
+      "值得关注": 1312,
+      "多源热议": 25,
+      "官方更新": 118,
+      "行业动态": 178
     },
     "by_source_count_bucket": {
-      "1": 1554,
-      "2": 60,
-      "3+": 26
+      "1": 1546,
+      "2": 62,
+      "3+": 25
     }
   },
   "top_stories": [
@@ -84,43 +84,48 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_a280d69b77a0",
-      "title": "Ai2 发布开源视觉语言模型 Molmo 3，为模型带来 3D 理解与空间定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "importance_score": 0.8584,
+      "story_id": "story_ade35ede1f9b",
+      "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "importance_score": 0.8506,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
       "company_topics": [
-        "huggingface"
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_959b16533c86",
+      "title": "OpenRouter 教程：追踪并限制每位客户的 LLM 成本 / Track and Cap LLM Cost per Customer (With Real Numbers)",
+      "url": "https://openrouter.ai/blog/tutorials/llm-cost-per-customer",
+      "importance_score": 0.8468,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openrouter"
       ],
       "lens_topics": []
     },
     {
-      "story_id": "story_3dd6adce1a07",
-      "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "importance_score": 0.8496,
+      "story_id": "story_ab4d0bd84b03",
+      "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "importance_score": 0.8462,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
       "company_topics": [
-        "google-gemini"
+        "microsoft"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2e4509060159",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "importance_score": 0.8476,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
+      "lens_topics": [
+        "workplace"
+      ]
     },
     {
       "story_id": "story_f4feb45302ef",
@@ -179,10 +184,84 @@
       ]
     },
     {
-      "story_id": "story_73713f496f76",
-      "title": "使用 LangSmith Engine 实现面向目标的代理改进 / Toward goal-oriented agent improvement with LangSmith Engine",
-      "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
-      "importance_score": 0.8424,
+      "story_id": "story_a280d69b77a0",
+      "title": "Ai2 发布开源视觉语言模型 Molmo 3，为模型带来 3D 理解与空间定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "importance_score": 0.8415,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6689131b239b",
+      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省 / AI Coding Agents Ranked by Real Usage and Cost",
+      "url": "https://openrouter.ai/blog/insights/ai-coding-agents",
+      "importance_score": 0.8388,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "anthropic",
+        "openrouter"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_395911b7841e",
+      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史 / Agent Memory: 4 Designs Tested Across 12 Sessions",
+      "url": "https://openrouter.ai/blog/tutorials/agent-memory",
+      "importance_score": 0.8388,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": [
+        "product-entry",
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_a2d44ec5bb33",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "importance_score": 0.8372,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_3dd6adce1a07",
+      "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "importance_score": 0.8322,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2b4d29bf12ac",
+      "title": "超越语义模型：AI 代理的可组合指标 / Beyond the semantic model: composable metrics for AI agents",
+      "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+      "importance_score": 0.8321,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
@@ -190,71 +269,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_07c078206f1c",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "importance_score": 0.8396,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_126413fdca4c",
-      "title": "Amazon Ergo 1.0 is now available on the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/amazon-ergo-1-0-is-now-available-on-the-perplexity-orchestrator-api/6954",
-      "importance_score": 0.8369,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "perplexity"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_cb25e6d555fc",
-      "title": "Introducing Krea Bots",
-      "url": "https://www.krea.ai/blog/introducing-krea-bots",
-      "importance_score": 0.8365,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_3c4bf7c5dc90",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "importance_score": 0.8349,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a5f489ca5bec",
-      "title": "Understanding the business value of Claude Code",
-      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-      "importance_score": 0.8339,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_cf3fa0b5f905",
@@ -270,27 +284,16 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_569b9b227300",
-      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse",
-      "importance_score": 0.8316,
+      "story_id": "story_2e4509060159",
+      "title": "Gemini的 3 个假期趋势 — 以及尝试的提示 / 3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "importance_score": 0.8313,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
       "company_topics": [
-        "meta-llama"
+        "google-gemini"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c1f22de9e60a",
-      "title": "A data-driven approach to AI governance",
-      "url": "https://www.databricks.com/blog/data-driven-approach-ai-governance",
-      "importance_score": 0.8309,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -361,15 +364,17 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_dc9ae7019b51",
-      "title": "Infrastructure Automation: Workflows for DevOps and IT Teams",
-      "url": "https://blog.n8n.io/infrastructure-automation-workflows-for-devops-and-it-teams",
-      "importance_score": 0.8246,
+      "story_id": "story_73713f496f76",
+      "title": "使用 LangSmith Engine 实现面向目标的代理改进 / Toward goal-oriented agent improvement with LangSmith Engine",
+      "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "importance_score": 0.825,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_d109af70338d",
@@ -397,6 +402,47 @@
       ],
       "lens_topics": [
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_07c078206f1c",
+      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "importance_score": 0.8233,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_5c4959476252",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+      "importance_score": 0.822,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_126413fdca4c",
+      "title": "Amazon Ergo 1.0 现已在 Perplexity Orchestrator API 上提供 / Amazon Ergo 1.0 is now available on the Perplexity Orchestrator API",
+      "url": "https://community.perplexity.ai/t/amazon-ergo-1-0-is-now-available-on-the-perplexity-orchestrator-api/6954",
+      "importance_score": 0.82,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "perplexity"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
@@ -432,6 +478,17 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_cb25e6d555fc",
+      "title": "Introducing Krea Bots",
+      "url": "https://www.krea.ai/blog/introducing-krea-bots",
+      "importance_score": 0.8197,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_cfb68dc83f58",
       "title": "NVIDIA 开源失败分析工具 AutoFA，用自顶向下分类加自底向上发现解释模型为何失败 / AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
@@ -442,6 +499,19 @@
       "company_topics": [
         "nvidia",
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3c4bf7c5dc90",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "importance_score": 0.8189,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openai"
       ],
       "lens_topics": []
     },
@@ -473,6 +543,43 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_59ca85af0fc0",
+      "title": "Build end-to-end ML workflows with Genie Code",
+      "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+      "importance_score": 0.8174,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e4df847d359e",
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+      "importance_score": 0.8159,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_569b9b227300",
+      "title": "Muse Charm，首款专为您的 Muse 打造的设备 / Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse",
+      "importance_score": 0.8153,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_052ffb8b84d1",
       "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
       "url": "https://www.ithome.com/1/036/607.htm",
@@ -495,107 +602,6 @@
       "archive_date": "2026-12-03",
       "company_topics": [
         "kimi"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d8b28aa4504a",
-      "title": "HyBioBench: Evaluating AI Agents on Real-World Life Science Research",
-      "url": "https://hunyuan.tencent.com/blog/hybiobench",
-      "importance_score": 0.8133,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-01",
-      "company_topics": [
-        "hunyuan"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b0dfa1c1eeab",
-      "title": "OpenRouter 实测六个模型的 text-to-SQL agent，五行数据注释把准确率从 95% 提到 99% / Text-to-SQL Agent: How It Works and What Makes It Accurate",
-      "url": "https://openrouter.ai/blog/tutorials/text-to-sql-agent",
-      "importance_score": 0.8119,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_1bbe7e88d4d8",
-      "title": "AI2 发布开源视觉网页智能体 MolmoWeb 2，27B 版用 RL 提升 browsing 任务成功率 / Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "importance_score": 0.8117,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d45fc061eee4",
-      "title": "对前沿情报的需求 / The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "importance_score": 0.8116,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4d50c03f646a",
-      "title": "Leave a Nest 的 CIO 如何用他的点发现一张过时的幻灯片 / How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "importance_score": 0.8116,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_f64d6a7e1086",
-      "title": "OpenRouter 讲解 Agent Tracing 如何把工具调用与提供商尝试拼进同一条 trace / Agent Tracing: See Every Tool Call and Provider Attempt",
-      "url": "https://openrouter.ai/blog/tutorials/agent-tracing",
-      "importance_score": 0.81,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_f340f417c8ae",
-      "title": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本 / RAG vs CAG: We Measured Accuracy and Cost at 3 Sizes",
-      "url": "https://openrouter.ai/blog/insights/rag-vs-cag",
-      "importance_score": 0.81,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-02",
-      "company_topics": [
-        "openrouter"
       ],
       "lens_topics": []
     }
