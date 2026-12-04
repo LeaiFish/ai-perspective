@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-04T06:53:47.018604Z",
+  "generated_at": "2026-12-04T08:40:05.057559Z",
   "daily_dates": [
     "2026-11-30",
     "2026-12-01",
@@ -12,46 +12,46 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "story_count": 1641,
-  "unique_story_count": 1520,
+  "story_count": 1625,
+  "unique_story_count": 1526,
   "counts": {
     "by_company_topic": {
-      "anthropic": 240,
+      "anthropic": 238,
       "apple": 21,
-      "cursor": 24,
+      "cursor": 23,
       "deepseek": 21,
-      "doubao": 20,
-      "google-gemini": 136,
+      "doubao": 19,
+      "google-gemini": 137,
       "huggingface": 24,
       "hunyuan": 7,
       "kimi": 13,
       "meta-llama": 6,
       "microsoft": 17,
-      "minimax": 15,
+      "minimax": 14,
       "nvidia": 67,
-      "openai": 200,
-      "openrouter": 20,
+      "openai": 196,
+      "openrouter": 21,
       "perplexity": 4,
       "qwen": 22,
       "xai": 33,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 296,
+      "agent-ecosystem": 295,
       "monetization": 53,
       "product-entry": 37,
-      "workplace": 64
+      "workplace": 63
     },
     "by_importance_label": {
-      "值得关注": 1321,
-      "多源热议": 26,
-      "官方更新": 120,
-      "行业动态": 174
+      "值得关注": 1302,
+      "多源热议": 27,
+      "官方更新": 119,
+      "行业动态": 177
     },
     "by_source_count_bucket": {
-      "1": 1551,
-      "2": 64,
-      "3+": 26
+      "1": 1536,
+      "2": 62,
+      "3+": 27
     }
   },
   "top_stories": [
@@ -84,19 +84,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_08b13831b2dc",
-      "title": "Codex CLI 0.174.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "importance_score": 0.8489,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_f4feb45302ef",
       "title": "Tether AI Research 发布 VisionPsy2 系列 sub-1B 端侧多模态模型 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -106,6 +93,19 @@
       "archive_date": "2026-12-03",
       "company_topics": [
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_08b13831b2dc",
+      "title": "Codex CLI 0.174.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "importance_score": 0.8448,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openai"
       ],
       "lens_topics": []
     },
@@ -156,7 +156,7 @@
       "story_id": "story_a714eb25c18c",
       "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文 / Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
-      "importance_score": 0.8429,
+      "importance_score": 0.8388,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
@@ -170,7 +170,7 @@
       "story_id": "story_ade35ede1f9b",
       "title": "GitHub Copilot 服务器到服务器身份验证现已普遍可用 / GitHub Copilot server-to-server authentication is now generally available",
       "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "importance_score": 0.8385,
+      "importance_score": 0.8343,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
@@ -179,34 +179,6 @@
       ],
       "lens_topics": [
         "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_959b16533c86",
-      "title": "OpenRouter 教程：追踪并限制每位客户的 LLM 成本 / Track and Cap LLM Cost per Customer (With Real Numbers)",
-      "url": "https://openrouter.ai/blog/tutorials/llm-cost-per-customer",
-      "importance_score": 0.8349,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_ab4d0bd84b03",
-      "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "importance_score": 0.8345,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
         "workplace"
       ]
     },
@@ -224,19 +196,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_a280d69b77a0",
-      "title": "Ai2 发布开源视觉语言模型 Molmo 3，为模型带来 3D 理解与空间定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "importance_score": 0.831,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_b520d2debb3b",
       "title": "从 HTTP 200 到第一个有效输出：AI SSE 综合监控如何量化流媒体体验 / From HTTP 200 to the First Valid Output: How AI SSE Synthetic Monitoring Quantifies the Streaming Experience",
       "url": "https://www.alibabacloud.com/blog/from-http-200-to-the-first-valid-output-how-ai-sse-synthetic-monitoring-quantifies-the-streaming-experience_603831",
@@ -246,6 +205,34 @@
       "archive_date": "2026-12-01",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_959b16533c86",
+      "title": "OpenRouter 教程：追踪并限制每位客户的 LLM 成本 / Track and Cap LLM Cost per Customer (With Real Numbers)",
+      "url": "https://openrouter.ai/blog/tutorials/llm-cost-per-customer",
+      "importance_score": 0.8308,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_ab4d0bd84b03",
+      "title": "Copilot 代码审查：依赖漏洞和许可证合规性扫描 / Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "importance_score": 0.8304,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
     },
     {
       "story_id": "story_2d2045b2a6d2",
@@ -261,36 +248,17 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_6689131b239b",
-      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省 / AI Coding Agents Ranked by Real Usage and Cost",
-      "url": "https://openrouter.ai/blog/insights/ai-coding-agents",
-      "importance_score": 0.8269,
+      "story_id": "story_a280d69b77a0",
+      "title": "Ai2 发布开源视觉语言模型 Molmo 3，为模型带来 3D 理解与空间定位能力 / Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "importance_score": 0.8273,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
       "company_topics": [
-        "anthropic",
-        "openrouter"
+        "huggingface"
       ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_395911b7841e",
-      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史 / Agent Memory: 4 Designs Tested Across 12 Sessions",
-      "url": "https://openrouter.ai/blog/tutorials/agent-memory",
-      "importance_score": 0.8269,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": [
-        "product-entry",
-        "agent-ecosystem"
-      ]
+      "lens_topics": []
     },
     {
       "story_id": "story_d95758b76366",
@@ -315,22 +283,6 @@
       "archive_date": "2026-12-01",
       "company_topics": [
         "anthropic",
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_a2d44ec5bb33",
-      "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-      "importance_score": 0.826,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
         "microsoft"
       ],
       "lens_topics": [
@@ -380,42 +332,51 @@
       ]
     },
     {
-      "story_id": "story_3dd6adce1a07",
-      "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "importance_score": 0.8214,
+      "story_id": "story_6689131b239b",
+      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省 / AI Coding Agents Ranked by Real Usage and Cost",
+      "url": "https://openrouter.ai/blog/insights/ai-coding-agents",
+      "importance_score": 0.8228,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
       "company_topics": [
-        "google-gemini"
+        "anthropic",
+        "openrouter"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2e4509060159",
-      "title": "Gemini的 3 个假期趋势 — 以及尝试的提示 / 3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "importance_score": 0.821,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2b4d29bf12ac",
-      "title": "超越语义模型：AI 代理的可组合指标 / Beyond the semantic model: composable metrics for AI agents",
-      "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
-      "importance_score": 0.8207,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_395911b7841e",
+      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史 / Agent Memory: 4 Designs Tested Across 12 Sessions",
+      "url": "https://openrouter.ai/blog/tutorials/agent-memory",
+      "importance_score": 0.8228,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": [
+        "product-entry",
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_a2d44ec5bb33",
+      "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "importance_score": 0.8221,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
       ]
     },
     {
@@ -492,6 +453,45 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_3dd6adce1a07",
+      "title": "在 Gemini API 中引入对话中指令 / Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "importance_score": 0.8176,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2e4509060159",
+      "title": "Gemini的 3 个假期趋势 — 以及尝试的提示 / 3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "importance_score": 0.8175,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2b4d29bf12ac",
+      "title": "超越语义模型：AI 代理的可组合指标 / Beyond the semantic model: composable metrics for AI agents",
+      "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+      "importance_score": 0.8167,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_052ffb8b84d1",
       "title": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
       "url": "https://www.ithome.com/1/036/607.htm",
@@ -518,19 +518,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_73713f496f76",
-      "title": "使用 LangSmith Engine 实现面向目标的代理改进 / Toward goal-oriented agent improvement with LangSmith Engine",
-      "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
-      "importance_score": 0.8141,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_d8b28aa4504a",
       "title": "HyBioBench: Evaluating AI Agents on Real-World Life Science Research",
       "url": "https://hunyuan.tencent.com/blog/hybiobench",
@@ -544,19 +531,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_07c078206f1c",
-      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程 / Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "importance_score": 0.813,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_b0dfa1c1eeab",
@@ -614,6 +588,34 @@
       ],
       "lens_topics": [
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_73713f496f76",
+      "title": "使用 LangSmith Engine 实现面向目标的代理改进 / Toward goal-oriented agent improvement with LangSmith Engine",
+      "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "importance_score": 0.8103,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-04",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_f64d6a7e1086",
+      "title": "OpenRouter 讲解 Agent Tracing 如何把工具调用与提供商尝试拼进同一条 trace / Agent Tracing: See Every Tool Call and Provider Attempt",
+      "url": "https://openrouter.ai/blog/tutorials/agent-tracing",
+      "importance_score": 0.81,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-02",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     }
   ]
