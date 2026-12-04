@@ -1,0 +1,102 @@
+{
+  "report_id": "a5c8e6c785e0a86d0129da6b2f67546b4a0024e6785b905ba91bd9035b05e7b4",
+  "period_end": "2026-12-04T03:17:38.660440Z",
+  "judgments": [
+    {
+      "id": "persistent-assistants-expand-access",
+      "title": "常驻助手扩大开放，团队与个人各有开通方式",
+      "status": "换入",
+      "previous_rank": null,
+      "current_rank": 1,
+      "reason": "企业可部署范围、个人可用方案同时变化，开通机制均有可核材料，优先于此前的单产品或单环节进展。"
+    },
+    {
+      "id": "event-triggered-routines",
+      "title": "Grok Bot 可等外部事件发生再执行，例行购买单独授权",
+      "status": "保留",
+      "previous_rank": 1,
+      "current_rank": 2,
+      "reason": "保留已核验的即时触发与按任务授权；排在规模化开放之后，仍高于单一交付场景。"
+    },
+    {
+      "id": "parallel-projects-and-session-recovery",
+      "title": "并行项目开始进入组织，换新版时仍要核对旧任务能否接续",
+      "status": "保留",
+      "previous_rank": 2,
+      "current_rank": 3,
+      "reason": "继续保留组织接入后能否接续旧任务这个使用问题；优先级低于常驻开放和事件触发。"
+    },
+    {
+      "id": "shopping-checkout-tests",
+      "title": "代购能走到付款，取决于商家的授权与结账方式",
+      "status": "移出",
+      "previous_rank": 3,
+      "current_rank": null,
+      "reason": "Dot 钱包补证了美国 Plus 和 Pro 的逐笔审批；新增覆盖也已在首屏的常驻助手开放中反映，保留既有独立结账实测在后续。"
+    },
+    {
+      "id": "desktop",
+      "title": "Gemini 和 Claude 把桌面操作开放给更多付费用户",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "保留桌面能力的开放边界；本轮首屏更优先覆盖常驻任务开通和接续。"
+    },
+    {
+      "id": "voice",
+      "title": "语音助手处理任务时，也能继续和人说话",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "Gemini 新口音和响应路径已补证，但缺少与既有语音交互的同任务独立对照。"
+    },
+    {
+      "id": "household",
+      "title": "有人用 AI 做了保修台账，家人装好就能用",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "现有家用保修台账样本可回看，本轮未发现第二个跨成员的实际维护结果。"
+    },
+    {
+      "id": "coding",
+      "title": "两位开发者分别用任务耗时和返工次数评价 GPT-6.2",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "原有开发者案例方法仍可参考，未核到可以复算并与本期版本对应的新样本。"
+    },
+    {
+      "id": "proactive-shopping",
+      "title": "小豆可反馈主动消息，Grok Bot 可跟踪补货",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "补货和主动消息保留为场景，授权与执行机制已由首屏的事件触发覆盖。"
+    },
+    {
+      "id": "connector-workflows",
+      "title": "连接器除了提供工具，也开始附带工作流程",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "小Q和 Claude Code 新增授权或接续路径，首屏先呈现更大范围的开放和常驻任务机制。"
+    },
+    {
+      "id": "assistant-phone-tests",
+      "title": "两款助手都能代问餐厅排队，并留下回执",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "餐厅回执仍有实测，但本期应用进展主要改动开通和协作方式。"
+    },
+    {
+      "id": "editable-video-draft",
+      "title": "AI 生成草稿可以继续修改，部分工具直接打开原文件",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "可改草稿已获多方产品支持，Figma 和 Pillowfort 增加原文件共编、局部编辑与导出，但目前的开放或试验范围各异。"
+    }
+  ]
+}
