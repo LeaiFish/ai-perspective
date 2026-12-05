@@ -328,177 +328,243 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-04T03:26:32.123712+00:00",
-      "state": "updated",
-      "reason": "原正文关注专业工作台和编辑器交接。本期补入既有工作伙伴升级后的企业开放、入职审批与协作范围，保留医护和视频入口。企业可开通的范围从共创扩大，持续采用尚待观察。"
+      "last_checked_at": "2026-12-05T03:24:29.540210+00:00",
+      "state": "unchanged",
+      "reason": "团队创建、审批和群内交办已经进入上期正文。复读企业开放与剪映多轨交接；本期 Seedance API 转售声明属于渠道事件，未改变豆包应用流程。"
     },
     "qwen": {
       "judgment": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "千问办公小Q可按公共凭证或发起人身份调用连接器",
-          "summary": "协作空间可由管理员给小Q配置公共连接器。个人授权则由发起人自行完成，小Q按该成员身份调用。桌面端修复云端任务批量归项目；国内商家体验权益仍按验店和原档位发放。",
+          "headline": "千问办公进入 Flyme 工作模式，小Q仍按授权身份运行",
+          "summary": "Flyme AI 助手 13.2.0 的工作模式可把对话切换到千问办公。千问办公自身的协作空间中，小Q仍可使用管理员配置的公共凭证或发起人自己的授权，云端任务可批量归项目。",
           "evidence_ids": [
-            "qwen-240",
-            "qwen-243",
-            "qwen-offer"
+            "flyme",
+            "qwen240",
+            "qwen243"
           ]
         },
         "evidence": [
           {
-            "id": "qwen-240",
+            "id": "flyme",
+            "url": "https://www.ithome.com/1/037/120.htm",
+            "title": "Flyme AI 助手工作模式接入千问办公和 WorkBuddy",
+            "source": "IT之家",
+            "published_at": "2026-12-04T17:16:44+08:00",
+            "event_at": "2026-12-04",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "qwen",
+              "hunyuan"
+            ],
+            "level": "media",
+            "date_basis": "original_page",
+            "note": "记者报道魅族当日发布并列出 v13.2.0 更新日志及 Flyme 12.7 的升级入口；具体推送时刻与机型覆盖无披露。"
+          },
+          {
+            "id": "qwen240",
             "url": "https://docs.qwenwork.cn/release-notes/desktop",
-            "title": "千问办公 2.4.0 协作空间连接器",
+            "title": "千问办公 2.4.0 日志",
             "source": "千问办公",
             "published_at": "2026-12-01",
             "event_at": "2026-12-01",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "qwen"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "版本条目列公共与个人两种授权，个人授权跟随请求者。"
+            "note": "小Q连接器区分管理员配置的公共授权与发起人个人授权；日志按日标注。"
           },
           {
-            "id": "qwen-243",
-            "url": "https://docs.qwenwork.cn/release-notes/desktop",
-            "title": "千问办公 2.4.3 云端任务批量移入项目",
+            "id": "qwen243",
+            "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月03日-2",
+            "title": "千问办公修复云任务批量移入项目",
             "source": "千问办公",
             "published_at": "2026-12-03",
             "event_at": "2026-12-03",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "qwen"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "修复多个云端任务移入项目时只有首项成功，以及连接器就绪状态误判。原文只有日。"
-          },
-          {
-            "id": "qwen-offer",
-            "url": "https://docs.qwenwork.cn/activity/ecommerce-certification-benefit",
-            "title": "千问办公电商认证权益",
-            "source": "千问办公",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "qwen"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "国内个人版电商入口，按账户原档位适用。"
+            "note": "同页 2.4.3 节列出云任务批量归项目修复。"
           }
         ]
       },
       "changes": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": [
           {
-            "headline": "协作空间同时支持两种授权",
-            "summary": "团队共用的凭证由管理员配置；个人授权跟随请求发起者。",
+            "headline": "千问办公增加手机系统入口",
+            "summary": "Flyme 12.7 用户可查询 AI 助手版本更新，进入工作模式后可选择千问办公。",
             "evidence_ids": [
-              "qwen-240"
+              "flyme"
             ]
           },
           {
-            "headline": "跨设备任务可批量归项目",
-            "summary": "2.4.3 修复批量移动旧问题，2.4.0 增加新任务页的手机 App 入口。",
+            "headline": "协作空间保留公共与个人授权",
+            "summary": "管理员配置公共授权，个人授权则由调用的成员分别完成。",
             "evidence_ids": [
-              "qwen-240",
-              "qwen-243"
+              "qwen240"
             ]
           },
           {
-            "headline": "电商认证按资格发放权益",
-            "summary": "国内个人版合资格商家可经电商模式认证。",
+            "headline": "云端归档和电商制作流程补修",
+            "summary": "2.4.3 修复云端任务批量归项目，2.4.5 修复电商素材制作中途跳回首页。",
             "evidence_ids": [
-              "qwen-offer"
+              "qwen243",
+              "qwen245"
             ]
           }
         ],
         "evidence": [
           {
-            "id": "qwen-240",
+            "id": "flyme",
+            "url": "https://www.ithome.com/1/037/120.htm",
+            "title": "Flyme AI 助手工作模式接入千问办公和 WorkBuddy",
+            "source": "IT之家",
+            "published_at": "2026-12-04T17:16:44+08:00",
+            "event_at": "2026-12-04",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "qwen",
+              "hunyuan"
+            ],
+            "level": "media",
+            "date_basis": "original_page",
+            "note": "记者报道魅族当日发布并列出 v13.2.0 更新日志及 Flyme 12.7 的升级入口；具体推送时刻与机型覆盖无披露。"
+          },
+          {
+            "id": "qwen240",
             "url": "https://docs.qwenwork.cn/release-notes/desktop",
-            "title": "千问办公 2.4.0 协作空间连接器",
+            "title": "千问办公 2.4.0 日志",
             "source": "千问办公",
             "published_at": "2026-12-01",
             "event_at": "2026-12-01",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "qwen"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "版本条目列公共与个人两种授权，个人授权跟随请求者。"
+            "note": "小Q连接器区分管理员配置的公共授权与发起人个人授权；日志按日标注。"
           },
           {
-            "id": "qwen-243",
-            "url": "https://docs.qwenwork.cn/release-notes/desktop",
-            "title": "千问办公 2.4.3 云端任务批量移入项目",
+            "id": "qwen243",
+            "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月03日-2",
+            "title": "千问办公修复云任务批量移入项目",
             "source": "千问办公",
             "published_at": "2026-12-03",
             "event_at": "2026-12-03",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "qwen"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "修复多个云端任务移入项目时只有首项成功，以及连接器就绪状态误判。原文只有日。"
+            "note": "同页 2.4.3 节列出云任务批量归项目修复。"
           },
           {
-            "id": "qwen-offer",
-            "url": "https://docs.qwenwork.cn/activity/ecommerce-certification-benefit",
-            "title": "千问办公电商认证权益",
+            "id": "qwen245",
+            "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月04日",
+            "title": "千问办公 2.4.5 日志",
             "source": "千问办公",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "published_at": "2026-12-04",
+            "event_at": "2026-12-04",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "qwen"
             ],
             "level": "official",
-            "date_basis": "undated_document",
-            "note": "国内个人版电商入口，按账户原档位适用。"
+            "date_basis": "original_page",
+            "note": "修复对话模板加载及电商素材生成中途跳回首页；日期精度到日。"
           }
         ]
       },
       "daily": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "小Q提供公共和个人连接授权",
-          "summary": "团队可在协作空间配置共享连接器，个人凭证则按发起者身份使用。",
+          "headline": "Flyme 工作模式新增千问办公等三个入口",
+          "summary": "记者核到 Flyme AI 助手 13.2.0 可从对话切到千问办公、WorkBuddy 或百度搭子，实际推送时间仍待核。 2.4.5 修复电商素材流程中途返回首页及较长模板的加载问题。",
           "evidence_ids": [
-            "qwen-240"
+            "flyme",
+            "qwen240",
+            "qwen243",
+            "qwen245"
           ]
         },
         "evidence": [
           {
-            "id": "qwen-240",
+            "id": "flyme",
+            "url": "https://www.ithome.com/1/037/120.htm",
+            "title": "Flyme AI 助手工作模式接入千问办公和 WorkBuddy",
+            "source": "IT之家",
+            "published_at": "2026-12-04T17:16:44+08:00",
+            "event_at": "2026-12-04",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "qwen",
+              "hunyuan"
+            ],
+            "level": "media",
+            "date_basis": "original_page",
+            "note": "记者报道魅族当日发布并列出 v13.2.0 更新日志及 Flyme 12.7 的升级入口；具体推送时刻与机型覆盖无披露。"
+          },
+          {
+            "id": "qwen240",
             "url": "https://docs.qwenwork.cn/release-notes/desktop",
-            "title": "千问办公 2.4.0 协作空间连接器",
+            "title": "千问办公 2.4.0 日志",
             "source": "千问办公",
             "published_at": "2026-12-01",
             "event_at": "2026-12-01",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "qwen"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "版本条目列公共与个人两种授权，个人授权跟随请求者。"
+            "note": "小Q连接器区分管理员配置的公共授权与发起人个人授权；日志按日标注。"
+          },
+          {
+            "id": "qwen243",
+            "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月03日-2",
+            "title": "千问办公修复云任务批量移入项目",
+            "source": "千问办公",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "qwen"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "同页 2.4.3 节列出云任务批量归项目修复。"
+          },
+          {
+            "id": "qwen245",
+            "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月04日",
+            "title": "千问办公 2.4.5 日志",
+            "source": "千问办公",
+            "published_at": "2026-12-04",
+            "event_at": "2026-12-04",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "qwen"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "修复对话模板加载及电商素材生成中途跳回首页；日期精度到日。"
           }
         ]
       },
@@ -532,9 +598,9 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-04T03:26:32.123712+00:00",
+      "last_checked_at": "2026-12-05T03:24:29.540210+00:00",
       "state": "updated",
-      "reason": "原正文覆盖跨端任务目录和电商验证。本期加入小Q的公共与个人连接授权，并记录批量归项目的修复。组织身份的选择更清楚，现有办公协作方向延续。"
+      "reason": "上期已覆盖小Q两种授权和云端项目归档。补入 Flyme 工作模式入口与 2.4.5 修复，保留厂商资格和实机覆盖待核边界。"
     },
     "hunyuan": {
       "judgment": {
@@ -711,359 +777,343 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-04T03:26:32.123712+00:00",
+      "last_checked_at": "2026-12-05T03:24:29.540210+00:00",
       "state": "unchanged",
-      "reason": "商店最新仍为 2.95.0，桌面小组件和录音追问已进入正文。混元候选为模型和榜单信息，吐司属于独立创作产品，保留元宝正文和原判断日期。"
+      "reason": "独立核对元宝 2.96.0，版本只写体验优化，桌面小组件仍归 2.95.0。Flyme 接入的是腾讯另一个产品 WorkBuddy，与元宝区分后保留正文。"
     },
     "openai": {
       "judgment": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "ChatGPT Dots 扩到 Plus，常驻任务可回看进展",
-          "summary": "支持地区的成年 Plus 用户可使用 Dots，EEA、英国和瑞士的成年 Pro 用户也获入口。活动视图和云电脑过程逐步可见，使用已存登录时须批准。Figma Design 可在 ChatGPT 打开项目画布并与原团队共编。 美国合资格的 Plus 或 Pro 可使用逐笔批准的 Wallet。 Codex CLI 可开启或恢复云端会话。",
+          "headline": "ChatGPT 的 Dots 继续扩围，插件作者可直接改技能与文件",
+          "summary": "支持地区的成年 Plus 和 Pro 用户可使用 Dots，合资格美国用户可用 Wallet 逐笔确认。Figma Design 可在原画布共编，拥有权限的插件编辑者也可从 Plugins 菜单修改技能、说明和引用文件。美国合资格用户的 Chat 正分批提供 Tax Checkup。",
           "evidence_ids": [
             "dots",
-            "dots-control",
+            "plugin-editor",
+            "plugin-help",
             "figma",
-            "dots-wallet",
-            "codex174"
+            "wallet"
           ]
         },
         "evidence": [
           {
             "id": "dots",
-            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-            "title": "ChatGPT Dots 扩到 Plus 并新增欧洲 Pro 覆盖",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "title": "OpenAI 扩大 Dots 的个人开放范围",
             "source": "OpenAI",
             "published_at": "2026-12-02",
             "event_at": "2026-12-02",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "日志列成年用户、支持地区及活动查看、云电脑监看与需批准的登录。没有精确开放时刻。"
+            "note": "发布文与帮助中心对照，支持地区的成年 Plus 和 Pro 为本轮确认范围，12 月 4 日社媒线索未单列。"
           },
           {
-            "id": "dots-control",
-            "url": "https://openai.com/security-and-privacy/dots-privacy/",
-            "title": "Dots 隐私与控制",
-            "source": "OpenAI",
+            "id": "plugin-editor",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "title": "ChatGPT 发布日志新增插件编辑和 Tax Checkup",
+            "source": "OpenAI 帮助中心",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12 月 3 日条目按日注明编辑器和税务预估推出；未给账号实际开通时间。"
+          },
+          {
+            "id": "plugin-help",
+            "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+            "title": "ChatGPT 插件视觉编辑器与权限",
+            "source": "OpenAI 帮助中心",
             "published_at": null,
             "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "undated_document",
-            "note": "说明活动视图、逐项授权和敏感步骤接管。"
+            "note": "有编辑权限的作者和管理员可改名称、技能、说明和文件；外部管理插件沿原更新流程。"
           },
           {
             "id": "figma",
-            "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT",
-            "title": "Figma Design 在 ChatGPT 内编辑共用画布",
+            "url": "https://www.figma.com/release-notes/",
+            "title": "Figma Design 可在 ChatGPT 内实时共编",
             "source": "Figma",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "合作方帮助确认在 ChatGPT 打开真实文件，选中元素并编辑。部分高级功能需 Figma 网页或桌面。"
-          },
-          {
-            "id": "dots-wallet",
-            "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
-            "title": "ChatGPT Wallet 可用资格与逐笔确认",
-            "source": "OpenAI",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "现行专项帮助明确美国合资格 Plus 或 Pro、已有 Dot 并逐笔批准。"
-          },
-          {
-            "id": "codex174",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-            "title": "Codex CLI 0.174.0 支持开启与恢复 Cloud 会话",
-            "source": "OpenAI",
-            "published_at": "2026-12-04T02:05:06Z",
-            "event_at": "2026-12-04T02:05:06Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "GitHub Release published_at 对到发行日志。CLI 可开、续 Cloud 会话，与本地任务一起查看。断线后改进回复和草稿恢复。"
+            "note": "日志说明可在内嵌的同一画布观察团队修改并调整文字、形状和布局。"
+          },
+          {
+            "id": "wallet",
+            "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+            "title": "美国合资格 Dots 的 Wallet 逐笔确认",
+            "source": "OpenAI 帮助中心",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "仅美国合资格 Plus 和 Pro 的 Dot 会话，需对每次付款确认。"
           }
         ]
       },
       "changes": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": [
           {
-            "headline": "Dots 扩大个人使用范围",
-            "summary": "常驻任务可从活动视图回看进度，敏感操作有批准或移交流程。",
+            "headline": "常驻任务和结账继续按资格开放",
+            "summary": "支持地区的成年 Plus 和 Pro 可用 Dots，美国合资格用户的 Wallet 付款须逐笔批准。",
             "evidence_ids": [
               "dots",
-              "dots-control"
+              "wallet"
             ]
           },
           {
-            "headline": "文件进入原有编辑工具",
-            "summary": "ChatGPT 内可打开 Figma Design 文件并定位元素，CapCut 粗剪可交给编辑器继续改。",
+            "headline": "插件与设计文件都可在界面继续维护",
+            "summary": "拥有权限的插件编辑者可调整技能和引用文件，Figma 团队仍可在原画布共编。",
             "evidence_ids": [
-              "figma",
-              "capcut"
+              "plugin-editor",
+              "plugin-help",
+              "figma"
             ]
           },
           {
-            "headline": "票务外跳和 Wallet 是两条支付路径",
-            "summary": "美国场次搜索转入票务方。美国合资格 Plus 或 Pro 用户可让 Dot 调用 Wallet，用户逐笔批准。",
+            "headline": "普通聊天分批开放税务准备入口",
+            "summary": "美国合资格 Free、Go、Plus 和 Pro 用户可整理报税信息并预估税额，报税提交和付款仍由用户处理。",
             "evidence_ids": [
-              "tickets",
-              "dots-announce",
-              "dots-wallet"
+              "plugin-editor"
             ]
           },
           {
             "headline": "Codex 终端可开启和恢复 Cloud 会话",
-            "summary": "任务中心可同看本地及已连接的云端工作，浏览器和桌面操作仍取决于任务及工作区。Chat 与 Work 的统一入口此前向部分 Pro 灰度。",
+            "summary": "终端可新开和恢复 Cloud 会话，断线后补回消息。",
             "evidence_ids": [
-              "codex174",
-              "cloud",
-              "chat-work"
+              "codex174"
             ]
           }
         ],
         "evidence": [
           {
             "id": "dots",
-            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-            "title": "ChatGPT Dots 扩到 Plus 并新增欧洲 Pro 覆盖",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "title": "OpenAI 扩大 Dots 的个人开放范围",
             "source": "OpenAI",
             "published_at": "2026-12-02",
             "event_at": "2026-12-02",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "日志列成年用户、支持地区及活动查看、云电脑监看与需批准的登录。没有精确开放时刻。"
+            "note": "发布文与帮助中心对照，支持地区的成年 Plus 和 Pro 为本轮确认范围，12 月 4 日社媒线索未单列。"
           },
           {
-            "id": "dots-control",
-            "url": "https://openai.com/security-and-privacy/dots-privacy/",
-            "title": "Dots 隐私与控制",
-            "source": "OpenAI",
+            "id": "plugin-editor",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "title": "ChatGPT 发布日志新增插件编辑和 Tax Checkup",
+            "source": "OpenAI 帮助中心",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12 月 3 日条目按日注明编辑器和税务预估推出；未给账号实际开通时间。"
+          },
+          {
+            "id": "plugin-help",
+            "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+            "title": "ChatGPT 插件视觉编辑器与权限",
+            "source": "OpenAI 帮助中心",
             "published_at": null,
             "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "undated_document",
-            "note": "说明活动视图、逐项授权和敏感步骤接管。"
+            "note": "有编辑权限的作者和管理员可改名称、技能、说明和文件；外部管理插件沿原更新流程。"
           },
           {
             "id": "figma",
-            "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT",
-            "title": "Figma Design 在 ChatGPT 内编辑共用画布",
+            "url": "https://www.figma.com/release-notes/",
+            "title": "Figma Design 可在 ChatGPT 内实时共编",
             "source": "Figma",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "合作方帮助确认在 ChatGPT 打开真实文件，选中元素并编辑。部分高级功能需 Figma 网页或桌面。"
-          },
-          {
-            "id": "tickets",
-            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-            "title": "ChatGPT 美国电影场次搜索",
-            "source": "OpenAI",
-            "published_at": "2026-12-01",
-            "event_at": "2026-12-01",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "购票跳转票务方，电影入口按账户与地区分批。"
-          },
-          {
-            "id": "capcut",
-            "url": "https://www.capcut.com/mcp/chatgpt",
-            "title": "ChatGPT 的 CapCut 剪辑插件",
-            "source": "CapCut",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "openai",
-              "doubao"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "在聊天侧发起剪辑或交给编辑器修改时间线。"
-          },
-          {
-            "id": "cloud",
-            "url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
-            "title": "Codex 云端操作的可用环境",
-            "source": "OpenAI",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "支持的任务和工作区可用浏览器或电脑环境。"
-          },
-          {
-            "id": "chat-work",
-            "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-            "title": "Chat 与 Work 的统一入口正在试推",
-            "source": "TechCrunch",
-            "published_at": "2026-11-25T12:03:00-08:00",
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "media",
-            "date_basis": "original_page",
-            "note": "媒体引述负责人，初期覆盖部分 Pro。"
-          },
-          {
-            "id": "dots-announce",
-            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-            "title": "OpenAI 公告 Dots 扩围与逐笔支付",
-            "source": "OpenAI",
-            "published_at": "2026-12-02",
-            "event_at": "2026-12-02",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "公告列方案扩围、活动和 Wallet，个人可用条件与发布日志交叉核对。"
-          },
-          {
-            "id": "dots-wallet",
-            "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
-            "title": "ChatGPT Wallet 可用资格与逐笔确认",
-            "source": "OpenAI",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "现行专项帮助明确美国合资格 Plus 或 Pro、已有 Dot 并逐笔批准。"
+            "note": "日志说明可在内嵌的同一画布观察团队修改并调整文字、形状和布局。"
           },
           {
             "id": "codex174",
             "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-            "title": "Codex CLI 0.174.0 支持开启与恢复 Cloud 会话",
-            "source": "OpenAI",
+            "title": "Codex 从终端开启和恢复 Cloud 会话",
+            "source": "OpenAI GitHub Releases",
             "published_at": "2026-12-04T02:05:06Z",
             "event_at": "2026-12-04T02:05:06Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "GitHub Release published_at 对到发行日志。CLI 可开、续 Cloud 会话，与本地任务一起查看。断线后改进回复和草稿恢复。"
+            "note": "发布记录及公开 API 一致。终端可新开与恢复 Cloud，断线可补回回复。"
+          },
+          {
+            "id": "wallet",
+            "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+            "title": "美国合资格 Dots 的 Wallet 逐笔确认",
+            "source": "OpenAI 帮助中心",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "仅美国合资格 Plus 和 Pro 的 Dot 会话，需对每次付款确认。"
           }
         ]
       },
       "daily": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "ChatGPT Dots 扩围，Codex CLI 可接续 Cloud 会话",
-          "summary": "合资格 Plus 与新增 Pro 地区可用 Dots；Figma 支持共享画布共编。CLI 0.174.0 可在终端开启和恢复云端会话。",
+          "headline": "ChatGPT 插件可直接在视觉编辑器维护",
+          "summary": "有编辑权限的用户可从插件菜单进入，调整名称、说明、技能及引用文件。 合资格的 Free、Go、Plus 和 Pro 账号可从 Chat 整理报税信息并估算税额。",
           "evidence_ids": [
             "dots",
+            "plugin-editor",
+            "plugin-help",
             "figma",
+            "wallet",
             "codex174"
           ]
         },
         "evidence": [
           {
             "id": "dots",
-            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-            "title": "ChatGPT Dots 扩到 Plus 并新增欧洲 Pro 覆盖",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "title": "OpenAI 扩大 Dots 的个人开放范围",
             "source": "OpenAI",
             "published_at": "2026-12-02",
             "event_at": "2026-12-02",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "日志列成年用户、支持地区及活动查看、云电脑监看与需批准的登录。没有精确开放时刻。"
+            "note": "发布文与帮助中心对照，支持地区的成年 Plus 和 Pro 为本轮确认范围，12 月 4 日社媒线索未单列。"
           },
           {
-            "id": "figma",
-            "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT",
-            "title": "Figma Design 在 ChatGPT 内编辑共用画布",
-            "source": "Figma",
+            "id": "plugin-editor",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "title": "ChatGPT 发布日志新增插件编辑和 Tax Checkup",
+            "source": "OpenAI 帮助中心",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12 月 3 日条目按日注明编辑器和税务预估推出；未给账号实际开通时间。"
+          },
+          {
+            "id": "plugin-help",
+            "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+            "title": "ChatGPT 插件视觉编辑器与权限",
+            "source": "OpenAI 帮助中心",
             "published_at": null,
             "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "undated_document",
-            "note": "合作方帮助确认在 ChatGPT 打开真实文件，选中元素并编辑。部分高级功能需 Figma 网页或桌面。"
+            "note": "有编辑权限的作者和管理员可改名称、技能、说明和文件；外部管理插件沿原更新流程。"
           },
           {
-            "id": "codex174",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-            "title": "Codex CLI 0.174.0 支持开启与恢复 Cloud 会话",
-            "source": "OpenAI",
-            "published_at": "2026-12-04T02:05:06Z",
-            "event_at": "2026-12-04T02:05:06Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "figma",
+            "url": "https://www.figma.com/release-notes/",
+            "title": "Figma Design 可在 ChatGPT 内实时共编",
+            "source": "Figma",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "GitHub Release published_at 对到发行日志。CLI 可开、续 Cloud 会话，与本地任务一起查看。断线后改进回复和草稿恢复。"
+            "note": "日志说明可在内嵌的同一画布观察团队修改并调整文字、形状和布局。"
+          },
+          {
+            "id": "codex174",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+            "title": "Codex 从终端开启和恢复 Cloud 会话",
+            "source": "OpenAI GitHub Releases",
+            "published_at": "2026-12-04T02:05:06Z",
+            "event_at": "2026-12-04T02:05:06Z",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "发布记录及公开 API 一致。终端可新开与恢复 Cloud，断线可补回回复。"
+          },
+          {
+            "id": "wallet",
+            "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+            "title": "美国合资格 Dots 的 Wallet 逐笔确认",
+            "source": "OpenAI 帮助中心",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "仅美国合资格 Plus 和 Pro 的 Dot 会话，需对每次付款确认。"
           }
         ]
       },
@@ -1097,176 +1147,224 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-04T03:26:32.123712+00:00",
+      "last_checked_at": "2026-12-05T03:24:29.540210+00:00",
       "state": "updated",
-      "reason": "原正文以票务和 Codex 云端操作为例。本期加入 Dots 的个人访问范围和活动控制、Figma 共用画布，保留票务跳转及剪辑交接。Dots 从较高门槛进入 Plus 并扩大 Pro 地区。"
+      "reason": "已发布 Dots、Wallet 和 Figma 回读一致。新增插件可视编辑与美国税务预估入口，分别写清编辑权限和渐进开放。"
     },
     "anthropic": {
       "judgment": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "Claude Code 增加终端到网页的连接器交接",
-          "summary": "付费用户可从 Claude Code 终端添加远程连接器供 claude.ai 使用，云端会话可加载仓库内的技能。组织 Projects 仍按资格测试，主会话可分派并行线程，Apple Watch 可续接语音。",
+          "headline": "Claude Code 可把运行中的技能转到后台",
+          "summary": "Desktop、Cloud 和远程控制会话可把已经运行的技能转入后台，第三方提供方除外。终端也可通过 Git 地址安装插件。组织 Projects 仍按资格测试，由主会话分派并行线程。",
           "evidence_ids": [
-            "cc335",
-            "projects",
-            "watch"
+            "cc337",
+            "projects"
           ]
         },
         "evidence": [
           {
-            "id": "cc335",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-            "title": "Claude Code 2.1.335 添加网页连接器与云端技能",
-            "source": "Anthropic",
-            "published_at": "2026-12-03T00:17:36Z",
-            "event_at": "2026-12-03T00:17:36Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "cc337",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+            "title": "Claude Code 2.1.337 发布",
+            "source": "Anthropic GitHub Releases",
+            "published_at": "2026-12-04T19:25:32Z",
+            "event_at": "2026-12-04T19:25:32Z",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "GitHub Release 的 published_at。付费用户可从终端添加远程网页连接器，云会话可加载仓库内技能。"
+            "note": "GitHub 发布页和公开 API 交叉核到时间；新增终端插件安装路径与运行中技能转后台，第三方提供方除外。"
           },
           {
             "id": "projects",
             "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-            "title": "新版 Claude Projects 组织测试",
+            "title": "Claude 组织 Projects 进入测试",
             "source": "Anthropic",
             "published_at": "2026-11-30",
             "event_at": "2026-11-30",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "组织按资格和管理员配置启用，并行线程由主会话协调。"
-          },
-          {
-            "id": "watch",
-            "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
-            "title": "Claude for Apple Watch 设置条件",
-            "source": "Anthropic",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "anthropic"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "需配对 iPhone 和 watchOS 26；组织开关依帮助文档。"
+            "note": "主会话分派并行线程，适用 Team 与 Enterprise beta；兼容范围有条件。"
           }
         ]
       },
       "changes": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": [
           {
-            "headline": "组织项目承接并行任务",
-            "summary": "新版 Projects 支持主会话协调并行线程，由组织控制开通。",
+            "headline": "项目主会话分派并行线程",
+            "summary": "合资格 Team 和 Enterprise 测试新版项目，经典项目并存，升级有适用条件。",
             "evidence_ids": [
               "projects"
             ]
           },
           {
-            "headline": "终端和云端可接续工具配置",
-            "summary": "2.1.335 支持从终端添加网页连接器及云端加载仓库技能，同时增加 Linux 桌面跳转。",
+            "headline": "技能可在支持的会话转入后台",
+            "summary": "终端增加 Git 插件安装，云会话可加载仓库技能，付费用户也可将远程连接器交接至网页端。",
             "evidence_ids": [
+              "cc337",
               "cc335"
             ]
           },
           {
-            "headline": "手表语音依赖配对手机",
-            "summary": "需要 watchOS 26、配对 iPhone 及新版 Claude。",
+            "headline": "手表可续接语音并批准操作",
+            "summary": "需要配对适用的 iPhone 完成设置，手表已联网时可以在手机不在身边的情况下交谈。",
             "evidence_ids": [
-              "watch"
+              "claude-watch"
             ]
           }
         ],
         "evidence": [
           {
-            "id": "cc335",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-            "title": "Claude Code 2.1.335 添加网页连接器与云端技能",
-            "source": "Anthropic",
-            "published_at": "2026-12-03T00:17:36Z",
-            "event_at": "2026-12-03T00:17:36Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "cc337",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+            "title": "Claude Code 2.1.337 发布",
+            "source": "Anthropic GitHub Releases",
+            "published_at": "2026-12-04T19:25:32Z",
+            "event_at": "2026-12-04T19:25:32Z",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "GitHub Release 的 published_at。付费用户可从终端添加远程网页连接器，云会话可加载仓库内技能。"
+            "note": "GitHub 发布页和公开 API 交叉核到时间；新增终端插件安装路径与运行中技能转后台，第三方提供方除外。"
           },
           {
             "id": "projects",
             "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-            "title": "新版 Claude Projects 组织测试",
+            "title": "Claude 组织 Projects 进入测试",
             "source": "Anthropic",
             "published_at": "2026-11-30",
             "event_at": "2026-11-30",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "组织按资格和管理员配置启用，并行线程由主会话协调。"
+            "note": "主会话分派并行线程，适用 Team 与 Enterprise beta；兼容范围有条件。"
           },
           {
-            "id": "watch",
+            "id": "cc335",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+            "title": "Claude Code 2.1.335 终端与网页连接器交接",
+            "source": "Anthropic GitHub Releases",
+            "published_at": "2026-12-03T00:17:36Z",
+            "event_at": "2026-12-03T00:17:36Z",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "终端可添加远程连接器供网页使用，云端会话加载仓库技能。"
+          },
+          {
+            "id": "claude-watch",
             "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
-            "title": "Claude for Apple Watch 设置条件",
-            "source": "Anthropic",
+            "title": "Claude 手表端设置和语音续接",
+            "source": "Claude 帮助中心",
             "published_at": null,
             "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "undated_document",
-            "note": "需配对 iPhone 和 watchOS 26；组织开关依帮助文档。"
+            "note": "需和适用 iPhone 配对完成设置，联网后可在手机不在身边时使用。"
           }
         ]
       },
       "daily": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "Claude Code 打通部分终端和网页连接配置",
-          "summary": "付费方案支持从终端添加网页远程连接器，云会话可加载仓库技能。",
+          "headline": "Claude Code 允许把运行中的技能转到后台",
+          "summary": "2.1.337 支持 Desktop、Cloud 和远程控制中的技能在运行时转后台，并新增终端 Git 地址安装插件。第三方提供方不在后台切换范围。",
           "evidence_ids": [
-            "cc335"
+            "cc337",
+            "projects",
+            "cc335",
+            "claude-watch"
           ]
         },
         "evidence": [
           {
-            "id": "cc335",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-            "title": "Claude Code 2.1.335 添加网页连接器与云端技能",
-            "source": "Anthropic",
-            "published_at": "2026-12-03T00:17:36Z",
-            "event_at": "2026-12-03T00:17:36Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "cc337",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+            "title": "Claude Code 2.1.337 发布",
+            "source": "Anthropic GitHub Releases",
+            "published_at": "2026-12-04T19:25:32Z",
+            "event_at": "2026-12-04T19:25:32Z",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "GitHub Release 的 published_at。付费用户可从终端添加远程网页连接器，云会话可加载仓库内技能。"
+            "note": "GitHub 发布页和公开 API 交叉核到时间；新增终端插件安装路径与运行中技能转后台，第三方提供方除外。"
+          },
+          {
+            "id": "projects",
+            "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+            "title": "Claude 组织 Projects 进入测试",
+            "source": "Anthropic",
+            "published_at": "2026-11-30",
+            "event_at": "2026-11-30",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "主会话分派并行线程，适用 Team 与 Enterprise beta；兼容范围有条件。"
+          },
+          {
+            "id": "cc335",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+            "title": "Claude Code 2.1.335 终端与网页连接器交接",
+            "source": "Anthropic GitHub Releases",
+            "published_at": "2026-12-03T00:17:36Z",
+            "event_at": "2026-12-03T00:17:36Z",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "终端可添加远程连接器供网页使用，云端会话加载仓库技能。"
+          },
+          {
+            "id": "claude-watch",
+            "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+            "title": "Claude 手表端设置和语音续接",
+            "source": "Claude 帮助中心",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "需和适用 iPhone 配对完成设置，联网后可在手机不在身边时使用。"
           }
         ]
       },
@@ -1300,96 +1398,104 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-04T03:26:32.123712+00:00",
+      "last_checked_at": "2026-12-05T03:24:29.540210+00:00",
       "state": "updated",
-      "reason": "正文已有组织项目和手表语音。补上付费终端用户把远程连接器交给网页，以及云会话加载仓库技能的路径。个人理财候选原文刊于 11 月 5 日，未发现本期新开放。"
+      "reason": "保留组织 Projects 与连接器跨端主线，补入 2.1.337 终端安装插件及运行中技能转后台。个人理财是十一月已刊事件。"
     },
     "xai": {
       "judgment": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "Grok Bot 补充经营连接器，事件触发仍需筛选与授权",
-          "summary": "小企业公告列出近期接入的 Search Console、Analytics 和 Ads，可与现有财务、销售及店铺工具一起使用。例行任务仍按事件过滤，获授权的购买按额度执行。Grok Build 承接编程项目。",
+          "headline": "Grok Bot 例行任务可在本人未共享的 Bot 中接续已保存登录",
+          "summary": "1.7.0 把暂停、恢复和编辑集中到例行任务详情。本人未共享的 Bot 可为任务填入对应站点已保存的登录。事件筛选、例行购买额度、小企业经营连接器仍各有独立配置。",
           "evidence_ids": [
-            "grok-smb",
-            "grok-log",
-            "grok-build"
+            "grok170",
+            "grok140",
+            "grok-smb"
           ]
         },
         "evidence": [
           {
+            "id": "grok170",
+            "url": "https://grok.com/product/bot/changelog#v1.7.0",
+            "title": "Grok Bot 1.7.0 例行任务对话框和已保存登录",
+            "source": "Grok Bot 更新日志",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "官方版本日志只到日；自动填登录限本人未共享的 Bot 和保存该登录的网站。团队分析增加用户计数卡片。"
+          },
+          {
+            "id": "grok140",
+            "url": "https://grok.com/product/bot/changelog#v1.4.0",
+            "title": "Grok Bot 事件触发和例行任务购买授权",
+            "source": "Grok Bot 更新日志",
+            "published_at": "2026-11-30",
+            "event_at": "2026-11-30",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "规定来源事件筛选、单个例行任务的购买上限与授权条件。"
+          },
+          {
             "id": "grok-smb",
             "url": "https://grok.com/news/grok-bot-small-business-connectors",
-            "title": "Grok Bot 公布小企业连接器",
+            "title": "Grok Bot 小企业营销与经营连接器",
             "source": "Grok",
-            "published_at": "2026-12-02",
+            "published_at": "2026-12-03",
             "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "xai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "列近期加入的 Google Search Console、Analytics 和 Ads。各自开放日期未列；QuickBooks 已有。案例由厂商刊载。"
-          },
-          {
-            "id": "grok-log",
-            "url": "https://grok.com/product/bot/changelog#v1.4.0",
-            "title": "Grok Bot 事件触发及购买授权",
-            "source": "Grok",
-            "published_at": "2026-11-30",
-            "event_at": "2026-11-30",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "xai"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "官方日志列事件过滤、例行授权以及付款上限。"
-          },
-          {
-            "id": "grok-build",
-            "url": "https://grok.com/news/cursor-is-now-grok-build",
-            "title": "Cursor 成为 Grok Build 桌面版",
-            "source": "Grok",
-            "published_at": "2026-11-30",
-            "event_at": "2026-11-30",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "xai"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "编程工具和通用知识工作 Bot 并行，桌面延续 Cursor IDE。"
+            "note": "列出分析、广告、财务和店铺连接器；各连接器上线时间和厂商案例的普遍效果未确认。"
           }
         ]
       },
       "changes": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": [
           {
-            "headline": "经营工具组合覆盖营销与账务",
-            "summary": "官方列 Google 营销连接器及现有 QuickBooks 等工具，披露一例对账和经营计划的交接。",
+            "headline": "例行任务增加可管理的登录和开关",
+            "summary": "任务可查看状态并按权限暂停或恢复。自动填入已保存登录限本人未共享的 Bot。",
             "evidence_ids": [
-              "grok-smb"
+              "grok170"
             ]
           },
           {
-            "headline": "外部事件与例行购买分别配置",
-            "summary": "邮件等事件满足条件后启动，例行购买按任务批准并设限。",
+            "headline": "事件触发与购买分别授权",
+            "summary": "邮件和协作事件可以触发任务，购买仍依单个任务的上限和授权。",
             "evidence_ids": [
-              "grok-log"
+              "grok140"
             ]
           },
           {
-            "headline": "编程工具维持桌面和终端入口",
-            "summary": "Grok Build 的桌面版由 Cursor 延续，通用 Bot 单独承接日常运营。",
+            "headline": "经营连接器覆盖账务、营销和店铺",
+            "summary": "小企业组合包含 QuickBooks、Google Analytics、Search Console 和 Ads 等。团队分析界面新增独立使用者和新使用者卡片。",
+            "evidence_ids": [
+              "grok-smb",
+              "grok170"
+            ]
+          },
+          {
+            "headline": "编程继续沿桌面和终端入口",
+            "summary": "Grok Build 桌面端承接 Cursor 的 IDE 与会话，终端为配套编程入口。",
             "evidence_ids": [
               "grok-build"
             ]
@@ -1397,79 +1503,142 @@
         ],
         "evidence": [
           {
-            "id": "grok-smb",
-            "url": "https://grok.com/news/grok-bot-small-business-connectors",
-            "title": "Grok Bot 公布小企业连接器",
-            "source": "Grok",
-            "published_at": "2026-12-02",
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "grok170",
+            "url": "https://grok.com/product/bot/changelog#v1.7.0",
+            "title": "Grok Bot 1.7.0 例行任务对话框和已保存登录",
+            "source": "Grok Bot 更新日志",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "xai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "列近期加入的 Google Search Console、Analytics 和 Ads。各自开放日期未列；QuickBooks 已有。案例由厂商刊载。"
+            "note": "官方版本日志只到日；自动填登录限本人未共享的 Bot 和保存该登录的网站。团队分析增加用户计数卡片。"
           },
           {
-            "id": "grok-log",
+            "id": "grok140",
             "url": "https://grok.com/product/bot/changelog#v1.4.0",
-            "title": "Grok Bot 事件触发及购买授权",
-            "source": "Grok",
+            "title": "Grok Bot 事件触发和例行任务购买授权",
+            "source": "Grok Bot 更新日志",
             "published_at": "2026-11-30",
             "event_at": "2026-11-30",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "xai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "官方日志列事件过滤、例行授权以及付款上限。"
+            "note": "规定来源事件筛选、单个例行任务的购买上限与授权条件。"
+          },
+          {
+            "id": "grok-smb",
+            "url": "https://grok.com/news/grok-bot-small-business-connectors",
+            "title": "Grok Bot 小企业营销与经营连接器",
+            "source": "Grok",
+            "published_at": "2026-12-03",
+            "event_at": null,
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "列出分析、广告、财务和店铺连接器；各连接器上线时间和厂商案例的普遍效果未确认。"
           },
           {
             "id": "grok-build",
             "url": "https://grok.com/news/cursor-is-now-grok-build",
-            "title": "Cursor 成为 Grok Build 桌面版",
+            "title": "Grok Build 桌面与终端入口",
             "source": "Grok",
             "published_at": "2026-11-30",
             "event_at": "2026-11-30",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "xai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "编程工具和通用知识工作 Bot 并行，桌面延续 Cursor IDE。"
+            "note": "桌面承接旧 IDE 和会话，终端为配套工具。"
           }
         ]
       },
       "daily": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "Grok Bot 公布小企业连接器组合",
-          "summary": "近期接入 Search Console、Analytics 和 Ads。QuickBooks 沿用旧入口，公告未列新工具各自首发时间。",
+          "headline": "Grok Bot 增加例行任务状态与已保存登录",
+          "summary": "1.7.0 把例行任务控制集中到详情，允许本人未共享的 Bot 在对应站点填入已保存的登录。团队统计新增用户计数卡片。",
           "evidence_ids": [
-            "grok-smb"
+            "grok170",
+            "grok140",
+            "grok-smb",
+            "grok-build"
           ]
         },
         "evidence": [
           {
-            "id": "grok-smb",
-            "url": "https://grok.com/news/grok-bot-small-business-connectors",
-            "title": "Grok Bot 公布小企业连接器",
-            "source": "Grok",
-            "published_at": "2026-12-02",
-            "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "grok170",
+            "url": "https://grok.com/product/bot/changelog#v1.7.0",
+            "title": "Grok Bot 1.7.0 例行任务对话框和已保存登录",
+            "source": "Grok Bot 更新日志",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "xai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "列近期加入的 Google Search Console、Analytics 和 Ads。各自开放日期未列；QuickBooks 已有。案例由厂商刊载。"
+            "note": "官方版本日志只到日；自动填登录限本人未共享的 Bot 和保存该登录的网站。团队分析增加用户计数卡片。"
+          },
+          {
+            "id": "grok140",
+            "url": "https://grok.com/product/bot/changelog#v1.4.0",
+            "title": "Grok Bot 事件触发和例行任务购买授权",
+            "source": "Grok Bot 更新日志",
+            "published_at": "2026-11-30",
+            "event_at": "2026-11-30",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "规定来源事件筛选、单个例行任务的购买上限与授权条件。"
+          },
+          {
+            "id": "grok-smb",
+            "url": "https://grok.com/news/grok-bot-small-business-connectors",
+            "title": "Grok Bot 小企业营销与经营连接器",
+            "source": "Grok",
+            "published_at": "2026-12-03",
+            "event_at": null,
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "列出分析、广告、财务和店铺连接器；各连接器上线时间和厂商案例的普遍效果未确认。"
+          },
+          {
+            "id": "grok-build",
+            "url": "https://grok.com/news/cursor-is-now-grok-build",
+            "title": "Grok Build 桌面与终端入口",
+            "source": "Grok",
+            "published_at": "2026-11-30",
+            "event_at": "2026-11-30",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "桌面承接旧 IDE 和会话，终端为配套工具。"
           }
         ]
       },
@@ -1503,246 +1672,289 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-04T03:26:32.123712+00:00",
+      "last_checked_at": "2026-12-05T03:24:29.540210+00:00",
       "state": "updated",
-      "reason": "在事件触发与例行购买之外纳入商家可用的营销工具与经营任务。连接器各自开通日期未明，且 QuickBooks 有先例，厂商案例只说明单一业务路径。"
+      "reason": "小企业连接器和事件筛选仍成立。新增日志显示本人未共享的 Bot 可在例行任务中使用该网站已保存的登录，并补入例行任务管理和团队统计卡片。"
     },
     "google-gemini": {
       "judgment": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "Gemini App 更新 Live 语音，车载和 Mac 各有操作入口",
-          "summary": "Gemini App 已接入新版 Live，用户可在语音选择器更换新口音。六市场免费 Tasks 和合资格美国 Mac 的操作能力仍分批推出，Android Auto 可通过语音处理邮件和日程。",
+          "headline": "Gemini Tasks 的免费后台交办扩大到更多市场",
+          "summary": "Google 已确认中东和北非的合资格用户可免费使用 Tasks。当前帮助要求个人账号、成年且开启活动记录，并列出暂未支持的地区。Gemini App 仍可切换 Live 口音，支持地区的 Android Auto 可处理邮件和日程。",
           "evidence_ids": [
+            "gem-mena",
+            "gem-scope",
             "gem-live",
-            "gem-tasks",
             "gem-auto"
           ]
         },
         "evidence": [
           {
-            "id": "gem-live",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-            "title": "Gemini 4 Live 进入 Gemini 应用",
-            "source": "Google",
-            "published_at": "2026-12-02T17:00:00Z",
-            "event_at": "2026-12-02T17:00:00Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "gem-mena",
+            "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+            "title": "Gemini Tasks 在中东和北非新增免费入口",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "google-gemini"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "Google 公告时确认 Gemini 应用可用，新口音在语音选择器内设置。翻译模型在 Translate 和 Meet 另行推出。"
+            "note": "原文确认阿拉伯地区合资格用户可免费交办后台任务，具体动作以当地可用范围为准。"
           },
           {
-            "id": "gem-tasks",
-            "url": "https://gemini.google/release-notes/",
-            "title": "Gemini Tasks 与 Mac 操作日志",
-            "source": "Google",
-            "published_at": "2026-11-19",
-            "event_at": "2026-11-19",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "google-gemini"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "同页分别列 Mac 操作及 Tasks 灰度。"
-          },
-          {
-            "id": "gem-auto",
-            "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
-            "title": "Android Auto 邮件和日程语音操作",
-            "source": "Google",
-            "published_at": "2026-12-01T19:00:00Z",
-            "event_at": "2026-12-01T19:00:00Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "google-gemini"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "覆盖支持 Gemini 和 Android Auto 的市场与 Android 11 或更高版本。"
-          }
-        ]
-      },
-      "changes": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
-        "content": [
-          {
-            "headline": "实时语音进入应用与设备",
-            "summary": "Gemini App 可选新口音，Android Auto 和家庭早期体验分别改进语音操作。",
-            "evidence_ids": [
-              "gem-live",
-              "gem-auto",
-              "gem-home"
-            ]
-          },
-          {
-            "headline": "免费 Tasks 与 Mac 操作分批开放",
-            "summary": "六市场灰度免费 Tasks，合资格美国 Mac 用户可交办网页和应用操作。",
-            "evidence_ids": [
-              "gem-tasks"
-            ]
-          },
-          {
-            "headline": "记忆摘要继续支持个人更正",
-            "summary": "开通历史与记忆的成年个人账号可查看、修改或删除摘要。",
-            "evidence_ids": [
-              "gem-memory"
-            ]
-          },
-          {
-            "headline": "Google Labs 试推出可修改、分享与导出的游戏画布",
-            "summary": "Pillowfort 支持在预览中圈选调整，作品可分享、复制改编或导出项目。七市场优先向成年人推出。",
-            "evidence_ids": [
-              "pillowfort"
-            ]
-          }
-        ],
-        "evidence": [
-          {
-            "id": "gem-live",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-            "title": "Gemini 4 Live 进入 Gemini 应用",
-            "source": "Google",
-            "published_at": "2026-12-02T17:00:00Z",
-            "event_at": "2026-12-02T17:00:00Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "google-gemini"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "Google 公告时确认 Gemini 应用可用，新口音在语音选择器内设置。翻译模型在 Translate 和 Meet 另行推出。"
-          },
-          {
-            "id": "gem-tasks",
-            "url": "https://gemini.google/release-notes/",
-            "title": "Gemini Tasks 与 Mac 操作日志",
-            "source": "Google",
-            "published_at": "2026-11-19",
-            "event_at": "2026-11-19",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "google-gemini"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "同页分别列 Mac 操作及 Tasks 灰度。"
-          },
-          {
-            "id": "gem-auto",
-            "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
-            "title": "Android Auto 邮件和日程语音操作",
-            "source": "Google",
-            "published_at": "2026-12-01T19:00:00Z",
-            "event_at": "2026-12-01T19:00:00Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "google-gemini"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "覆盖支持 Gemini 和 Android Auto 的市场与 Android 11 或更高版本。"
-          },
-          {
-            "id": "gem-home",
-            "url": "https://support.google.com/googlehome/answer/15962877",
-            "title": "Gemini for Home 早期体验日志",
-            "source": "Google",
-            "published_at": "2026-11-25",
-            "event_at": "2026-11-25",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
-            "company_ids": [
-              "google-gemini"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "记录连续对话内的灯光、计时等操作。"
-          },
-          {
-            "id": "gem-memory",
-            "url": "https://support.google.com/gemini/answer/18617127",
-            "title": "Gemini 记忆摘要管理",
-            "source": "Google",
+            "id": "gem-scope",
+            "url": "https://support.google.com/gemini/answer/17094507",
+            "title": "Gemini Tasks 资格及适用入口",
+            "source": "Google Gemini 帮助",
             "published_at": null,
             "event_at": null,
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "google-gemini"
             ],
             "level": "official",
             "date_basis": "undated_document",
-            "note": "需成年个人账号开启 History 与 Memory，支持网页和移动端。"
+            "note": "当前帮助要求 18 岁以上、个人账号并开启活动记录；EEA、英国、瑞士和尼日利亚除外。"
           },
           {
-            "id": "pillowfort",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-            "title": "Google Labs 发布实验性游戏画布 Pillowfort",
-            "source": "Google",
-            "published_at": "2026-12-03T18:00:00Z",
-            "event_at": "2026-12-03T18:00:00Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "gem-live",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+            "title": "Gemini App Live 新增地区口音",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-02",
+            "event_at": "2026-12-02",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "google-gemini"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "官方页面 datePublished 与当天开放公告，七市场 18+ 优先推出，其他地区候补。与 Gemini 主 App 分开。"
+            "note": "Gemini App 的语音选择器有新口音；开发端语音库和视频预览是另外的范围。"
+          },
+          {
+            "id": "gem-auto",
+            "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+            "title": "Android Auto 中通过 Gemini 处理邮件和日程",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-01",
+            "event_at": "2026-12-01",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "支持地区及设备可通过语音总结邮件、加星或改期，要求 Android 11 或更新。"
+          }
+        ]
+      },
+      "changes": {
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
+        "content": [
+          {
+            "headline": "后台任务扩大免订阅体验",
+            "summary": "从 Gemini 的 Chat 切到 Task 后可交办后台工作。个人账号、年龄、活动记录及地区要求以官方帮助为准。",
+            "evidence_ids": [
+              "gem-mena",
+              "gem-scope",
+              "gem-old"
+            ]
+          },
+          {
+            "headline": "实时语音和车载操作各有入口",
+            "summary": "App 的语音选择器新增地区口音。符合地区和设备条件的 Android Auto 可处理邮件和日程。",
+            "evidence_ids": [
+              "gem-live",
+              "gem-auto"
+            ]
+          },
+          {
+            "headline": "Mac 操作沿用设备和账户要求",
+            "summary": "美国合资格成年 Google AI 订阅用户可配置允许 Gemini 使用的 Mac 应用。",
+            "evidence_ids": [
+              "gem-old"
+            ]
+          }
+        ],
+        "evidence": [
+          {
+            "id": "gem-mena",
+            "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+            "title": "Gemini Tasks 在中东和北非新增免费入口",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "原文确认阿拉伯地区合资格用户可免费交办后台任务，具体动作以当地可用范围为准。"
+          },
+          {
+            "id": "gem-scope",
+            "url": "https://support.google.com/gemini/answer/17094507",
+            "title": "Gemini Tasks 资格及适用入口",
+            "source": "Google Gemini 帮助",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "当前帮助要求 18 岁以上、个人账号并开启活动记录；EEA、英国、瑞士和尼日利亚除外。"
+          },
+          {
+            "id": "gem-old",
+            "url": "https://gemini.google/release-notes/",
+            "title": "Gemini Tasks 首批六个免费市场及 Mac 操作",
+            "source": "Gemini App 发布日志",
+            "published_at": "2026-11-17",
+            "event_at": "2026-11-17",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "11 月 17 日列出六首发市场，11 月 19 日另列 Mac Computer use 的美国成年人和订阅资格。"
+          },
+          {
+            "id": "gem-live",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+            "title": "Gemini App Live 新增地区口音",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-02",
+            "event_at": "2026-12-02",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "Gemini App 的语音选择器有新口音；开发端语音库和视频预览是另外的范围。"
+          },
+          {
+            "id": "gem-auto",
+            "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+            "title": "Android Auto 中通过 Gemini 处理邮件和日程",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-01",
+            "event_at": "2026-12-01",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "支持地区及设备可通过语音总结邮件、加星或改期，要求 Android 11 或更新。"
           }
         ]
       },
       "daily": {
-        "generated_at": "2026-12-04T03:26:32.123712+00:00",
-        "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-        "period_start": "2026-12-03T03:17:38.660440Z",
-        "period_end": "2026-12-04T03:17:38.660440Z",
+        "generated_at": "2026-12-05T03:24:29.540210+00:00",
+        "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+        "period_start": "2026-12-04T03:15:27.494963Z",
+        "period_end": "2026-12-05T03:15:27.494963Z",
         "content": {
-          "headline": "Gemini App 更新实时语音，Google Labs 推出独立游戏创作工具",
-          "summary": "Gemini App 增加新版 Live 与地区口音。Pillowfort 另以网页工具提供局部修改、分享、改编和项目导出，七市场先行。",
+          "headline": "Gemini Tasks 扩大免费后台交办",
+          "summary": "Google 确认中东和北非可免费使用，当前帮助列成年个人账号、活动记录要求，并列明 EEA、英国、瑞士和尼日利亚例外。",
           "evidence_ids": [
+            "gem-mena",
+            "gem-scope",
+            "gem-old",
             "gem-live",
-            "pillowfort"
+            "gem-auto"
           ]
         },
         "evidence": [
           {
-            "id": "gem-live",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-            "title": "Gemini 4 Live 进入 Gemini 应用",
-            "source": "Google",
-            "published_at": "2026-12-02T17:00:00Z",
-            "event_at": "2026-12-02T17:00:00Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "gem-mena",
+            "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+            "title": "Gemini Tasks 在中东和北非新增免费入口",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-03",
+            "event_at": "2026-12-03",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "google-gemini"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "Google 公告时确认 Gemini 应用可用，新口音在语音选择器内设置。翻译模型在 Translate 和 Meet 另行推出。"
+            "note": "原文确认阿拉伯地区合资格用户可免费交办后台任务，具体动作以当地可用范围为准。"
           },
           {
-            "id": "pillowfort",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-            "title": "Google Labs 发布实验性游戏画布 Pillowfort",
-            "source": "Google",
-            "published_at": "2026-12-03T18:00:00Z",
-            "event_at": "2026-12-03T18:00:00Z",
-            "verified_at": "2026-12-04T03:26:32.123712+00:00",
+            "id": "gem-scope",
+            "url": "https://support.google.com/gemini/answer/17094507",
+            "title": "Gemini Tasks 资格及适用入口",
+            "source": "Google Gemini 帮助",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "当前帮助要求 18 岁以上、个人账号并开启活动记录；EEA、英国、瑞士和尼日利亚除外。"
+          },
+          {
+            "id": "gem-old",
+            "url": "https://gemini.google/release-notes/",
+            "title": "Gemini Tasks 首批六个免费市场及 Mac 操作",
+            "source": "Gemini App 发布日志",
+            "published_at": "2026-11-17",
+            "event_at": "2026-11-17",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
             "company_ids": [
               "google-gemini"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "官方页面 datePublished 与当天开放公告，七市场 18+ 优先推出，其他地区候补。与 Gemini 主 App 分开。"
+            "note": "11 月 17 日列出六首发市场，11 月 19 日另列 Mac Computer use 的美国成年人和订阅资格。"
+          },
+          {
+            "id": "gem-live",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+            "title": "Gemini App Live 新增地区口音",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-02",
+            "event_at": "2026-12-02",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "Gemini App 的语音选择器有新口音；开发端语音库和视频预览是另外的范围。"
+          },
+          {
+            "id": "gem-auto",
+            "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+            "title": "Android Auto 中通过 Gemini 处理邮件和日程",
+            "source": "Google 官方博客",
+            "published_at": "2026-12-01",
+            "event_at": "2026-12-01",
+            "verified_at": "2026-12-05T03:24:29.540210+00:00",
+            "company_ids": [
+              "google-gemini"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "支持地区及设备可通过语音总结邮件、加星或改期，要求 Android 11 或更新。"
           }
         ]
       },
@@ -1776,9 +1988,9 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-04T03:26:32.123712+00:00",
+      "last_checked_at": "2026-12-05T03:24:29.540210+00:00",
       "state": "updated",
-      "reason": "原正文已有跨端交办、车载和家庭的应用入口。本期纳入 Gemini App 的 Live 语音和语音选择器，保留各端开放范围。Google 翻译与 Meet 的部署单独释义。"
+      "reason": "新增免费覆盖越过首发六市场，按官方公告与当前帮助改写。继续保留 Live、Android Auto 与设备和账号条件。"
     },
     "meta-llama": {
       "judgment": {
@@ -1941,68 +2153,65 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-04T03:26:32.123712+00:00",
-      "state": "updated",
-      "reason": "对照此前美国对话内订购，本期补入 Meta Lab 门店现货入口及初批库存条件。继续保留设备交办和 Walmart 授权购物边界。"
+      "last_checked_at": "2026-12-05T03:24:29.540210+00:00",
+      "state": "unchanged",
+      "reason": "官方新闻页的对话订购与门店购买和上期已归档的同一事件一致。复读 Walmart 授权流程，维持随身交办和商家授权边界。"
     }
   },
   "overview": {
-    "generated_at": "2026-12-04T03:26:32.123712+00:00",
-    "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
+    "generated_at": "2026-12-05T03:24:29.540210+00:00",
+    "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
     "kind": "daily",
-    "period_start": "2026-12-03T03:17:38.660440Z",
-    "period_end": "2026-12-04T03:17:38.660440Z",
+    "period_start": "2026-12-04T03:15:27.494963Z",
+    "period_end": "2026-12-05T03:15:27.494963Z",
     "content": {
-      "reason": "团队持续任务增加正式的企业开通和个人套餐入口，可编辑交付增加原文件的实时共编。交易继续取决于商家和授权。",
-      "lead": "常驻助手扩大部署。飞书企业可按岗位配置团队共用的 AI 同事，支持地区的 ChatGPT Plus 用户可使用 Dots。交付物继续进入专业工具，结账仍按服务商和授权方式走。",
+      "reason": "对照企业团队审批、个人订阅和免费任务覆盖，更新持续任务的进入条件。复核编辑器交接和交易授权，保留可核的典型流程。Flyme 工作模式体现了移动入口变化，目前先在公司页记录。",
+      "lead": "飞书企业仍可按岗位部署 AI 同事，Gemini Tasks 则在更多市场免订阅交办后台任务。生成结果可交给专业工具继续改，交易仍按服务商和用户授权方式走。",
       "themes": [
         {
-          "headline": "常驻任务开始通过更多企业和个人入口部署",
-          "summary": "飞书企业可审批 AI 同事加入团队，千问办公小Q的连接器可按公共或个人身份调用。ChatGPT Dots 扩到部分地区的 Plus，Grok Bot 可等符合条件的邮件到达再执行。",
-          "evidence_ids": [
-            "dou-launch",
-            "dou-help",
-            "qwen-240",
-            "dots",
-            "grok-log"
-          ],
           "company_ids": [
             "doubao",
             "qwen",
             "openai",
-            "xai"
+            "google-gemini"
+          ],
+          "headline": "持续任务进一步扩大到更多企业和个人入口",
+          "summary": "飞书企业按岗位审批 AI 同事，小Q按公共或个人身份调用连接器。海外一边是支持地区的 ChatGPT Plus 和 Pro 可用 Dots，一边是 Gemini Tasks 在更多地区免订阅交办。",
+          "evidence_ids": [
+            "dou-launch",
+            "qwen240",
+            "dots",
+            "gem-mena",
+            "gem-scope",
+            "gem-old"
           ]
         },
         {
-          "headline": "生成结果可以交回编辑器，也可直接打开原文件共编",
-          "summary": "豆包工作将粗剪交给剪映，或在即梦画布继续改。Figma Design 可在 ChatGPT 内打开已有设计文件，与原团队在同一画布调整。",
-          "evidence_ids": [
-            "dou-edit",
-            "jimeng",
-            "figma",
-            "figma-release"
-          ],
           "company_ids": [
             "doubao",
             "openai"
+          ],
+          "headline": "生成结果可以交回编辑器，也可直接打开原文件共编",
+          "summary": "豆包工作生成的粗剪可在剪映多轨草稿继续改。Figma Design 可在 ChatGPT 内打开已有设计，与原团队在同一画布调整。",
+          "evidence_ids": [
+            "dou-edit",
+            "figma"
           ]
         },
         {
-          "headline": "交易仍按具体服务商和授权方式走",
-          "summary": "豆包购物灰测关联抖音账号。ChatGPT 查电影后跳转票务商，美国合资格 Dot 可用 Wallet 逐笔批准；Muse 可按 Walmart 限额代购，Grok Bot 可按例行任务授权。",
-          "evidence_ids": [
-            "mall",
-            "tickets",
-            "dots-announce",
-            "dots-wallet",
-            "walmart",
-            "grok-log"
-          ],
           "company_ids": [
             "doubao",
             "openai",
             "meta-llama",
             "xai"
+          ],
+          "headline": "交易仍按具体服务商和授权方式走",
+          "summary": "豆包购物灰测关联抖音账号。美国合资格 Dot 可用 Wallet 逐笔批准，Muse 可按 Walmart 限额代购，Grok Bot 可按例行任务授权。",
+          "evidence_ids": [
+            "dou-mall",
+            "wallet",
+            "walmart",
+            "grok140"
           ]
         }
       ]
@@ -2011,1671 +2220,1338 @@
       {
         "id": "dou-launch",
         "url": "https://www.ithome.com/1/036/224.htm",
-        "title": "豆包工作向企业开放 AI 同事",
+        "title": "豆包工作向飞书企业客户开放 AI 同事",
         "source": "IT之家",
         "published_at": "2026-12-03T12:06:27+08:00",
         "event_at": "2026-12-03",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "doubao"
         ],
         "level": "media",
         "date_basis": "original_page",
-        "note": "记者确认当天上午正式宣布开放，具体时刻未披露。功能由九月工作伙伴升级更名。"
-      },
-      {
-        "id": "dou-help",
-        "url": "https://www.feishu.cn/hc/zh-CN/articles/265490945728",
-        "title": "了解豆包工作 AI 同事",
-        "source": "飞书",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "飞书帮助区分团队成员与个人助理，列明集中启停、创建权限和协作。"
+        "note": "报道当日上午的发布，列明组织身份、管理员审批和团队任务入口。"
       },
       {
         "id": "dou-edit",
         "url": "https://www.ithome.com/1/033/208.htm",
-        "title": "豆包工作接入剪映插件",
+        "title": "豆包工作接入剪映官方插件",
         "source": "IT之家",
         "published_at": "2026-11-27T10:33:51+08:00",
         "event_at": "2026-11-27",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "doubao"
         ],
         "level": "media",
         "date_basis": "original_page",
-        "note": "原报道展示对话剪辑后打开多轨草稿。"
+        "note": "电脑端对话可以生成可继续编辑的多轨草稿，精修使用适用剪映客户端。"
       },
       {
-        "id": "jimeng",
-        "url": "https://www.sina.cn/news/detail/5370956262409896.html",
-        "title": "即梦专业画布与短剧插件",
-        "source": "即梦AI",
-        "published_at": "2026-11-30T14:13:00+08:00",
-        "event_at": "2026-11-30T14:13:00+08:00",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "id": "dou-mall",
+        "url": "https://www.jiemian.com/article/15366926.html",
+        "title": "豆包购物灰测关联抖音账号",
+        "source": "界面新闻",
+        "published_at": "2026-11-24T12:04:00+08:00",
+        "event_at": null,
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "doubao"
         ],
-        "level": "official",
+        "level": "media",
         "date_basis": "original_page",
-        "note": "认证官方微博，列首次授权、画布修改和短剧分段返修。"
+        "note": "记者核对灰测界面，查看完整价格和库存以及下单前需关联抖音账号。"
       },
       {
-        "id": "qwen-240",
+        "id": "qwen240",
         "url": "https://docs.qwenwork.cn/release-notes/desktop",
-        "title": "千问办公 2.4.0 协作空间连接器",
+        "title": "千问办公 2.4.0 日志",
         "source": "千问办公",
         "published_at": "2026-12-01",
         "event_at": "2026-12-01",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "qwen"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "版本条目列公共与个人两种授权，个人授权跟随请求者。"
+        "note": "小Q连接器区分管理员配置的公共授权与发起人个人授权；日志按日标注。"
       },
       {
         "id": "dots",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "title": "ChatGPT Dots 扩到 Plus 并新增欧洲 Pro 覆盖",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "title": "OpenAI 扩大 Dots 的个人开放范围",
         "source": "OpenAI",
         "published_at": "2026-12-02",
         "event_at": "2026-12-02",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "openai"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "日志列成年用户、支持地区及活动查看、云电脑监看与需批准的登录。没有精确开放时刻。"
+        "note": "发布文与帮助中心对照，支持地区的成年 Plus 和 Pro 为本轮确认范围，12 月 4 日社媒线索未单列。"
       },
       {
         "id": "figma",
-        "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT",
-        "title": "Figma Design 在 ChatGPT 内编辑共用画布",
+        "url": "https://www.figma.com/release-notes/",
+        "title": "Figma Design 可在 ChatGPT 内实时共编",
         "source": "Figma",
+        "published_at": "2026-12-03",
+        "event_at": "2026-12-03",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "日志说明可在内嵌的同一画布观察团队修改并调整文字、形状和布局。"
+      },
+      {
+        "id": "wallet",
+        "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "title": "美国合资格 Dots 的 Wallet 逐笔确认",
+        "source": "OpenAI 帮助中心",
         "published_at": null,
         "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "openai"
         ],
         "level": "official",
         "date_basis": "undated_document",
-        "note": "合作方帮助确认在 ChatGPT 打开真实文件，选中元素并编辑。部分高级功能需 Figma 网页或桌面。"
+        "note": "仅美国合资格 Plus 和 Pro 的 Dot 会话，需对每次付款确认。"
       },
       {
-        "id": "tickets",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "title": "ChatGPT 美国电影场次搜索",
-        "source": "OpenAI",
-        "published_at": "2026-12-01",
-        "event_at": "2026-12-01",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "购票跳转票务方，电影入口按账户与地区分批。"
-      },
-      {
-        "id": "grok-log",
+        "id": "grok140",
         "url": "https://grok.com/product/bot/changelog#v1.4.0",
-        "title": "Grok Bot 事件触发及购买授权",
-        "source": "Grok",
+        "title": "Grok Bot 事件触发和例行任务购买授权",
+        "source": "Grok Bot 更新日志",
         "published_at": "2026-11-30",
         "event_at": "2026-11-30",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "xai"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "官方日志列事件过滤、例行授权以及付款上限。"
+        "note": "规定来源事件筛选、单个例行任务的购买上限与授权条件。"
+      },
+      {
+        "id": "gem-mena",
+        "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+        "title": "Gemini Tasks 在中东和北非新增免费入口",
+        "source": "Google 官方博客",
+        "published_at": "2026-12-03",
+        "event_at": "2026-12-03",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "google-gemini"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "原文确认阿拉伯地区合资格用户可免费交办后台任务，具体动作以当地可用范围为准。"
+      },
+      {
+        "id": "gem-scope",
+        "url": "https://support.google.com/gemini/answer/17094507",
+        "title": "Gemini Tasks 资格及适用入口",
+        "source": "Google Gemini 帮助",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "google-gemini"
+        ],
+        "level": "official",
+        "date_basis": "undated_document",
+        "note": "当前帮助要求 18 岁以上、个人账号并开启活动记录；EEA、英国、瑞士和尼日利亚除外。"
+      },
+      {
+        "id": "gem-old",
+        "url": "https://gemini.google/release-notes/",
+        "title": "Gemini Tasks 首批六个免费市场及 Mac 操作",
+        "source": "Gemini App 发布日志",
+        "published_at": "2026-11-17",
+        "event_at": "2026-11-17",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "google-gemini"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "11 月 17 日列出六首发市场，11 月 19 日另列 Mac Computer use 的美国成年人和订阅资格。"
       },
       {
         "id": "walmart",
         "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
-        "title": "Walmart 与 Muse 的结账方式",
+        "title": "Walmart 的 Muse 授权购物流程",
         "source": "Walmart",
         "published_at": "2026-11-24",
         "event_at": "2026-11-24",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "meta-llama"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "零售方列已存卡、限额和订单记录。"
-      },
+        "note": "用户在 Walmart 账户设置专用授权与限额，可继续从 Muse 交办。"
+      }
+    ]
+  },
+  "daily": {
+    "input_id": "09f5e341377899da88afcf07099c69ce04e7e9e3aca30b6844354b9bf7a9384f",
+    "kind": "daily",
+    "period_start": "2026-12-04T03:15:27.494963Z",
+    "period_end": "2026-12-05T03:15:27.494963Z",
+    "source_snapshot_at": "2026-12-05T03:15:27.494963Z",
+    "previous_report_id": "a5c8e6c785e0a86d0129da6b2f67546b4a0024e6785b905ba91bd9035b05e7b4",
+    "schema": "radar_trend_report_v1",
+    "generated_at": "2026-12-05T03:24:29.540210+00:00",
+    "evidence": [
       {
-        "id": "figma-release",
-        "url": "https://www.figma.com/release-notes/",
-        "title": "Figma 发布 ChatGPT 内实时共编",
-        "source": "Figma",
-        "published_at": "2026-12-03",
+        "id": "dou-launch",
+        "url": "https://www.ithome.com/1/036/224.htm",
+        "title": "豆包工作向飞书企业客户开放 AI 同事",
+        "source": "IT之家",
+        "published_at": "2026-12-03T12:06:27+08:00",
         "event_at": "2026-12-03",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "产品更新页标日，说明可看同事即时修改、精确调整和审阅反馈。"
-      },
-      {
-        "id": "dots-announce",
-        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-        "title": "OpenAI 公告 Dots 扩围与逐笔支付",
-        "source": "OpenAI",
-        "published_at": "2026-12-02",
-        "event_at": "2026-12-02",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "公告列方案扩围、活动和 Wallet，个人可用条件与发布日志交叉核对。"
-      },
-      {
-        "id": "dots-wallet",
-        "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
-        "title": "ChatGPT Wallet 可用资格与逐笔确认",
-        "source": "OpenAI",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "现行专项帮助明确美国合资格 Plus 或 Pro、已有 Dot 并逐笔批准。"
-      },
-      {
-        "id": "mall",
-        "url": "https://www.jiemian.com/article/15366926.html",
-        "title": "豆包购物入口灰测",
-        "source": "界面新闻",
-        "published_at": "2026-11-24T12:04:00+08:00",
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
         "company_ids": [
           "doubao"
         ],
         "level": "media",
         "date_basis": "original_page",
-        "note": "记者及截图确认关联抖音账号后查看库存或下单，仍为灰测。"
+        "note": "报道当日上午的发布，列明组织身份、管理员审批和团队任务入口。"
+      },
+      {
+        "id": "dou-edit",
+        "url": "https://www.ithome.com/1/033/208.htm",
+        "title": "豆包工作接入剪映官方插件",
+        "source": "IT之家",
+        "published_at": "2026-11-27T10:33:51+08:00",
+        "event_at": "2026-11-27",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "doubao"
+        ],
+        "level": "media",
+        "date_basis": "original_page",
+        "note": "电脑端对话可以生成可继续编辑的多轨草稿，精修使用适用剪映客户端。"
+      },
+      {
+        "id": "dou-mall",
+        "url": "https://www.jiemian.com/article/15366926.html",
+        "title": "豆包购物灰测关联抖音账号",
+        "source": "界面新闻",
+        "published_at": "2026-11-24T12:04:00+08:00",
+        "event_at": null,
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "doubao"
+        ],
+        "level": "media",
+        "date_basis": "original_page",
+        "note": "记者核对灰测界面，查看完整价格和库存以及下单前需关联抖音账号。"
+      },
+      {
+        "id": "flyme",
+        "url": "https://www.ithome.com/1/037/120.htm",
+        "title": "Flyme AI 助手工作模式接入千问办公和 WorkBuddy",
+        "source": "IT之家",
+        "published_at": "2026-12-04T17:16:44+08:00",
+        "event_at": "2026-12-04",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "qwen",
+          "hunyuan"
+        ],
+        "level": "media",
+        "date_basis": "original_page",
+        "note": "记者报道魅族当日发布并列出 v13.2.0 更新日志及 Flyme 12.7 的升级入口；具体推送时刻与机型覆盖无披露。"
+      },
+      {
+        "id": "qwen240",
+        "url": "https://docs.qwenwork.cn/release-notes/desktop",
+        "title": "千问办公 2.4.0 日志",
+        "source": "千问办公",
+        "published_at": "2026-12-01",
+        "event_at": "2026-12-01",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "qwen"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "小Q连接器区分管理员配置的公共授权与发起人个人授权；日志按日标注。"
+      },
+      {
+        "id": "qwen243",
+        "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月03日-2",
+        "title": "千问办公修复云任务批量移入项目",
+        "source": "千问办公",
+        "published_at": "2026-12-03",
+        "event_at": "2026-12-03",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "qwen"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "同页 2.4.3 节列出云任务批量归项目修复。"
+      },
+      {
+        "id": "qwen245",
+        "url": "https://docs.qwenwork.cn/release-notes/desktop#2026年12月04日",
+        "title": "千问办公 2.4.5 日志",
+        "source": "千问办公",
+        "published_at": "2026-12-04",
+        "event_at": "2026-12-04",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "qwen"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "修复对话模板加载及电商素材生成中途跳回首页；日期精度到日。"
+      },
+      {
+        "id": "yuan296",
+        "url": "https://apps.apple.com/cn/app/id6480446430",
+        "title": "腾讯元宝 2.96.0 中国区版本记录",
+        "source": "腾讯元宝 App Store",
+        "published_at": "2026-12-04T04:11:19Z",
+        "event_at": "2026-12-04T04:11:19Z",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "hunyuan"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "原页结构化时间及 Apple Lookup 一致，2.96.0 只写体验优化。桌面小组件是 2.95.0 上一条记录。"
+      },
+      {
+        "id": "dots",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "title": "OpenAI 扩大 Dots 的个人开放范围",
+        "source": "OpenAI",
+        "published_at": "2026-12-02",
+        "event_at": "2026-12-02",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "发布文与帮助中心对照，支持地区的成年 Plus 和 Pro 为本轮确认范围，12 月 4 日社媒线索未单列。"
+      },
+      {
+        "id": "plugin-editor",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "title": "ChatGPT 发布日志新增插件编辑和 Tax Checkup",
+        "source": "OpenAI 帮助中心",
+        "published_at": "2026-12-03",
+        "event_at": "2026-12-03",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "12 月 3 日条目按日注明编辑器和税务预估推出；未给账号实际开通时间。"
+      },
+      {
+        "id": "plugin-help",
+        "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+        "title": "ChatGPT 插件视觉编辑器与权限",
+        "source": "OpenAI 帮助中心",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "undated_document",
+        "note": "有编辑权限的作者和管理员可改名称、技能、说明和文件；外部管理插件沿原更新流程。"
+      },
+      {
+        "id": "figma",
+        "url": "https://www.figma.com/release-notes/",
+        "title": "Figma Design 可在 ChatGPT 内实时共编",
+        "source": "Figma",
+        "published_at": "2026-12-03",
+        "event_at": "2026-12-03",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "日志说明可在内嵌的同一画布观察团队修改并调整文字、形状和布局。"
+      },
+      {
+        "id": "codex174",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+        "title": "Codex 从终端开启和恢复 Cloud 会话",
+        "source": "OpenAI GitHub Releases",
+        "published_at": "2026-12-04T02:05:06Z",
+        "event_at": "2026-12-04T02:05:06Z",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "发布记录及公开 API 一致。终端可新开与恢复 Cloud，断线可补回回复。"
+      },
+      {
+        "id": "wallet",
+        "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
+        "title": "美国合资格 Dots 的 Wallet 逐笔确认",
+        "source": "OpenAI 帮助中心",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "undated_document",
+        "note": "仅美国合资格 Plus 和 Pro 的 Dot 会话，需对每次付款确认。"
+      },
+      {
+        "id": "cc337",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+        "title": "Claude Code 2.1.337 发布",
+        "source": "Anthropic GitHub Releases",
+        "published_at": "2026-12-04T19:25:32Z",
+        "event_at": "2026-12-04T19:25:32Z",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "anthropic"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "GitHub 发布页和公开 API 交叉核到时间；新增终端插件安装路径与运行中技能转后台，第三方提供方除外。"
+      },
+      {
+        "id": "projects",
+        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+        "title": "Claude 组织 Projects 进入测试",
+        "source": "Anthropic",
+        "published_at": "2026-11-30",
+        "event_at": "2026-11-30",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "anthropic"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "主会话分派并行线程，适用 Team 与 Enterprise beta；兼容范围有条件。"
+      },
+      {
+        "id": "cc335",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+        "title": "Claude Code 2.1.335 终端与网页连接器交接",
+        "source": "Anthropic GitHub Releases",
+        "published_at": "2026-12-03T00:17:36Z",
+        "event_at": "2026-12-03T00:17:36Z",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "anthropic"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "终端可添加远程连接器供网页使用，云端会话加载仓库技能。"
+      },
+      {
+        "id": "claude-watch",
+        "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+        "title": "Claude 手表端设置和语音续接",
+        "source": "Claude 帮助中心",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "anthropic"
+        ],
+        "level": "official",
+        "date_basis": "undated_document",
+        "note": "需和适用 iPhone 配对完成设置，联网后可在手机不在身边时使用。"
+      },
+      {
+        "id": "grok170",
+        "url": "https://grok.com/product/bot/changelog#v1.7.0",
+        "title": "Grok Bot 1.7.0 例行任务对话框和已保存登录",
+        "source": "Grok Bot 更新日志",
+        "published_at": "2026-12-03",
+        "event_at": "2026-12-03",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "xai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "官方版本日志只到日；自动填登录限本人未共享的 Bot 和保存该登录的网站。团队分析增加用户计数卡片。"
+      },
+      {
+        "id": "grok140",
+        "url": "https://grok.com/product/bot/changelog#v1.4.0",
+        "title": "Grok Bot 事件触发和例行任务购买授权",
+        "source": "Grok Bot 更新日志",
+        "published_at": "2026-11-30",
+        "event_at": "2026-11-30",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "xai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "规定来源事件筛选、单个例行任务的购买上限与授权条件。"
+      },
+      {
+        "id": "grok-smb",
+        "url": "https://grok.com/news/grok-bot-small-business-connectors",
+        "title": "Grok Bot 小企业营销与经营连接器",
+        "source": "Grok",
+        "published_at": "2026-12-03",
+        "event_at": null,
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "xai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "列出分析、广告、财务和店铺连接器；各连接器上线时间和厂商案例的普遍效果未确认。"
+      },
+      {
+        "id": "grok-build",
+        "url": "https://grok.com/news/cursor-is-now-grok-build",
+        "title": "Grok Build 桌面与终端入口",
+        "source": "Grok",
+        "published_at": "2026-11-30",
+        "event_at": "2026-11-30",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "xai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "桌面承接旧 IDE 和会话，终端为配套工具。"
+      },
+      {
+        "id": "gem-mena",
+        "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+        "title": "Gemini Tasks 在中东和北非新增免费入口",
+        "source": "Google 官方博客",
+        "published_at": "2026-12-03",
+        "event_at": "2026-12-03",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "google-gemini"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "原文确认阿拉伯地区合资格用户可免费交办后台任务，具体动作以当地可用范围为准。"
+      },
+      {
+        "id": "gem-scope",
+        "url": "https://support.google.com/gemini/answer/17094507",
+        "title": "Gemini Tasks 资格及适用入口",
+        "source": "Google Gemini 帮助",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "google-gemini"
+        ],
+        "level": "official",
+        "date_basis": "undated_document",
+        "note": "当前帮助要求 18 岁以上、个人账号并开启活动记录；EEA、英国、瑞士和尼日利亚除外。"
+      },
+      {
+        "id": "gem-old",
+        "url": "https://gemini.google/release-notes/",
+        "title": "Gemini Tasks 首批六个免费市场及 Mac 操作",
+        "source": "Gemini App 发布日志",
+        "published_at": "2026-11-17",
+        "event_at": "2026-11-17",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "google-gemini"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "11 月 17 日列出六首发市场，11 月 19 日另列 Mac Computer use 的美国成年人和订阅资格。"
+      },
+      {
+        "id": "gem-live",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "title": "Gemini App Live 新增地区口音",
+        "source": "Google 官方博客",
+        "published_at": "2026-12-02",
+        "event_at": "2026-12-02",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "google-gemini"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "Gemini App 的语音选择器有新口音；开发端语音库和视频预览是另外的范围。"
+      },
+      {
+        "id": "gem-auto",
+        "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+        "title": "Android Auto 中通过 Gemini 处理邮件和日程",
+        "source": "Google 官方博客",
+        "published_at": "2026-12-01",
+        "event_at": "2026-12-01",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "google-gemini"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "支持地区及设备可通过语音总结邮件、加星或改期，要求 Android 11 或更新。"
+      },
+      {
+        "id": "meta-store",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+        "title": "Muse Charm 的美国对话订购和门店购买",
+        "source": "Meta Newsroom",
+        "published_at": "2026-12-03",
+        "event_at": "2026-12-03",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "meta-llama"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "美区 18 岁以上用户可购买，官方发布文与昨日已归档的门店事件相同。"
+      },
+      {
+        "id": "walmart",
+        "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
+        "title": "Walmart 的 Muse 授权购物流程",
+        "source": "Walmart",
+        "published_at": "2026-11-24",
+        "event_at": "2026-11-24",
+        "verified_at": "2026-12-05T03:24:29.540210+00:00",
+        "company_ids": [
+          "meta-llama"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "用户在 Walmart 账户设置专用授权与限额，可继续从 Muse 交办。"
       }
-    ]
-  },
-  "daily": {
-    "kind": "daily",
-    "period_start": "2026-12-03T03:17:38.660440Z",
-    "period_end": "2026-12-04T03:17:38.660440Z",
-    "source_snapshot_at": "2026-12-04T03:17:38.660440Z",
-    "input_id": "c3431baf172d09166b8fc11194449274eb70ea8e0869fda94c1914e1f743b708",
-    "previous_report_id": "e3dbea38442e2d45b4e45aa2788035e0bae65211a9a1d8fbcea1e1989a0115ec",
-    "schema": "radar_trend_report_v1",
-    "generated_at": "2026-12-04T03:26:32.123712+00:00",
+    ],
     "companies": {
       "doubao": {
-        "state": "updated",
-        "reason": "原正文关注专业工作台和编辑器交接。本期补入既有工作伙伴升级后的企业开放、入职审批与协作范围，保留医护和视频入口。企业可开通的范围从共创扩大，持续采用尚待观察。",
-        "judgment": {
-          "headline": "豆包工作 AI 同事开放飞书企业客户，团队可按岗位交办",
-          "summary": "九月推出的工作伙伴升级更名后向飞书企业客户开放。团队成员型 AI 经授权创建和入职审批后，按设定范围在群聊和文档等场景协作。个人工作台继续提供医护技能，视频可进入即梦画布或剪映多轨草稿。",
-          "evidence_ids": [
-            "dou-launch",
-            "dou-help",
-            "medical",
-            "jimeng",
-            "dou-edit"
-          ]
-        },
-        "changes": [
-          {
-            "headline": "团队智能体由共创走向企业开放",
-            "summary": "飞书企业可开通团队成员型 AI，由管理员控制创建和管理，团队可按组织权限交办。",
-            "evidence_ids": [
-              "dou-launch",
-              "dou-help"
-            ]
-          },
-          {
-            "headline": "专业工作进入可继续修改的工具",
-            "summary": "医生工作台集中提供文献等技能，即梦可承接专业创作与短剧，剪映可接收多轨草稿。",
-            "evidence_ids": [
-              "medical",
-              "jimeng",
-              "dou-edit"
-            ]
-          },
-          {
-            "headline": "个人入口继续按任务和资格开放",
-            "summary": "TRAE 宝只在设备在线并授权时操作本机；小豆公测需邀请码。",
-            "evidence_ids": [
-              "trae",
-              "xiaodou"
-            ]
-          }
-        ],
-        "events": [
-          {
-            "event_id": "doubao-feishu-ai-colleague-enterprise-opening",
-            "status": "supplement",
-            "headline": "豆包工作 AI 同事向飞书企业客户开放",
-            "summary": "原工作伙伴升级更名，企业可按管理员授权和审批创建独立团队成员。共创编辑部记录了群聊交办并发布内部网页的过程。",
-            "evidence_ids": [
-              "dou-launch",
-              "dou-help",
-              "dou-use"
-            ]
-          }
-        ],
-        "digest": {
-          "headline": "豆包工作 AI 同事向飞书企业客户开放",
-          "summary": "原工作伙伴升级更名，企业可按管理员授权和审批创建独立团队成员。共创编辑部记录了群聊交办并发布内部网页的过程。",
-          "evidence_ids": [
-            "dou-launch",
-            "dou-help",
-            "dou-use"
-          ]
-        }
+        "state": "unchanged",
+        "reason": "团队创建、审批和群内交办已经进入上期正文。复读企业开放与剪映多轨交接；本期 Seedance API 转售声明属于渠道事件，未改变豆包应用流程。",
+        "judgment": null,
+        "changes": null,
+        "digest": null,
+        "events": []
       },
       "qwen": {
         "state": "updated",
-        "reason": "原正文覆盖跨端任务目录和电商验证。本期加入小Q的公共与个人连接授权，并记录批量归项目的修复。组织身份的选择更清楚，现有办公协作方向延续。",
+        "reason": "上期已覆盖小Q两种授权和云端项目归档。补入 Flyme 工作模式入口与 2.4.5 修复，保留厂商资格和实机覆盖待核边界。",
         "judgment": {
-          "headline": "千问办公小Q可按公共凭证或发起人身份调用连接器",
-          "summary": "协作空间可由管理员给小Q配置公共连接器。个人授权则由发起人自行完成，小Q按该成员身份调用。桌面端修复云端任务批量归项目；国内商家体验权益仍按验店和原档位发放。",
+          "headline": "千问办公进入 Flyme 工作模式，小Q仍按授权身份运行",
+          "summary": "Flyme AI 助手 13.2.0 的工作模式可把对话切换到千问办公。千问办公自身的协作空间中，小Q仍可使用管理员配置的公共凭证或发起人自己的授权，云端任务可批量归项目。",
           "evidence_ids": [
-            "qwen-240",
-            "qwen-243",
-            "qwen-offer"
+            "flyme",
+            "qwen240",
+            "qwen243"
           ]
         },
         "changes": [
           {
-            "headline": "协作空间同时支持两种授权",
-            "summary": "团队共用的凭证由管理员配置；个人授权跟随请求发起者。",
+            "headline": "千问办公增加手机系统入口",
+            "summary": "Flyme 12.7 用户可查询 AI 助手版本更新，进入工作模式后可选择千问办公。",
             "evidence_ids": [
-              "qwen-240"
+              "flyme"
             ]
           },
           {
-            "headline": "跨设备任务可批量归项目",
-            "summary": "2.4.3 修复批量移动旧问题，2.4.0 增加新任务页的手机 App 入口。",
+            "headline": "协作空间保留公共与个人授权",
+            "summary": "管理员配置公共授权，个人授权则由调用的成员分别完成。",
             "evidence_ids": [
-              "qwen-240",
-              "qwen-243"
+              "qwen240"
             ]
           },
           {
-            "headline": "电商认证按资格发放权益",
-            "summary": "国内个人版合资格商家可经电商模式认证。",
+            "headline": "云端归档和电商制作流程补修",
+            "summary": "2.4.3 修复云端任务批量归项目，2.4.5 修复电商素材制作中途跳回首页。",
             "evidence_ids": [
-              "qwen-offer"
-            ]
-          }
-        ],
-        "events": [
-          {
-            "event_id": "qwenwork-240-space-assistant-connector-identity",
-            "status": "supplement",
-            "headline": "小Q提供公共和个人连接授权",
-            "summary": "团队可在协作空间配置共享连接器，个人凭证则按发起者身份使用。",
-            "evidence_ids": [
-              "qwen-240"
-            ]
-          },
-          {
-            "event_id": "qwenwork-243-batch-cloud-task-project-move",
-            "status": "supplement",
-            "headline": "批量移入项目可处理多项云端任务",
-            "summary": "2.4.3 修复批量移动及已就绪命令行连接器被误判的问题。",
-            "evidence_ids": [
-              "qwen-243"
+              "qwen243",
+              "qwen245"
             ]
           }
         ],
         "digest": {
-          "headline": "小Q提供公共和个人连接授权",
-          "summary": "团队可在协作空间配置共享连接器，个人凭证则按发起者身份使用。",
+          "headline": "Flyme 工作模式新增千问办公等三个入口",
+          "summary": "记者核到 Flyme AI 助手 13.2.0 可从对话切到千问办公、WorkBuddy 或百度搭子，实际推送时间仍待核。 2.4.5 修复电商素材流程中途返回首页及较长模板的加载问题。",
           "evidence_ids": [
-            "qwen-240"
+            "flyme",
+            "qwen240",
+            "qwen243",
+            "qwen245"
           ]
-        }
+        },
+        "events": [
+          {
+            "event_id": "flyme-work-mode-assistant-routing",
+            "status": "supplement",
+            "headline": "Flyme 工作模式新增千问办公等三个入口",
+            "summary": "记者核到 Flyme AI 助手 13.2.0 可从对话切到千问办公、WorkBuddy 或百度搭子，实际推送时间仍待核。",
+            "evidence_ids": [
+              "flyme"
+            ]
+          },
+          {
+            "event_id": "qwenwork-245-commerce-flow-fixes",
+            "status": "supplement",
+            "headline": "千问办公修复电商素材流程跳转",
+            "summary": "2.4.5 修复电商素材流程中途返回首页及较长模板的加载问题。",
+            "evidence_ids": [
+              "qwen245"
+            ]
+          }
+        ]
       },
       "hunyuan": {
         "state": "unchanged",
-        "reason": "商店最新仍为 2.95.0，桌面小组件和录音追问已进入正文。混元候选为模型和榜单信息，吐司属于独立创作产品，保留元宝正文和原判断日期。",
+        "reason": "独立核对元宝 2.96.0，版本只写体验优化，桌面小组件仍归 2.95.0。Flyme 接入的是腾讯另一个产品 WorkBuddy，与元宝区分后保留正文。",
         "judgment": null,
         "changes": null,
-        "events": [],
-        "digest": null
+        "digest": null,
+        "events": []
       },
       "openai": {
         "state": "updated",
-        "reason": "原正文以票务和 Codex 云端操作为例。本期加入 Dots 的个人访问范围和活动控制、Figma 共用画布，保留票务跳转及剪辑交接。Dots 从较高门槛进入 Plus 并扩大 Pro 地区。",
+        "reason": "已发布 Dots、Wallet 和 Figma 回读一致。新增插件可视编辑与美国税务预估入口，分别写清编辑权限和渐进开放。",
         "judgment": {
-          "headline": "ChatGPT Dots 扩到 Plus，常驻任务可回看进展",
-          "summary": "支持地区的成年 Plus 用户可使用 Dots，EEA、英国和瑞士的成年 Pro 用户也获入口。活动视图和云电脑过程逐步可见，使用已存登录时须批准。Figma Design 可在 ChatGPT 打开项目画布并与原团队共编。 美国合资格的 Plus 或 Pro 可使用逐笔批准的 Wallet。 Codex CLI 可开启或恢复云端会话。",
+          "headline": "ChatGPT 的 Dots 继续扩围，插件作者可直接改技能与文件",
+          "summary": "支持地区的成年 Plus 和 Pro 用户可使用 Dots，合资格美国用户可用 Wallet 逐笔确认。Figma Design 可在原画布共编，拥有权限的插件编辑者也可从 Plugins 菜单修改技能、说明和引用文件。美国合资格用户的 Chat 正分批提供 Tax Checkup。",
           "evidence_ids": [
             "dots",
-            "dots-control",
+            "plugin-editor",
+            "plugin-help",
             "figma",
-            "dots-wallet",
-            "codex174"
+            "wallet"
           ]
         },
         "changes": [
           {
-            "headline": "Dots 扩大个人使用范围",
-            "summary": "常驻任务可从活动视图回看进度，敏感操作有批准或移交流程。",
+            "headline": "常驻任务和结账继续按资格开放",
+            "summary": "支持地区的成年 Plus 和 Pro 可用 Dots，美国合资格用户的 Wallet 付款须逐笔批准。",
             "evidence_ids": [
               "dots",
-              "dots-control"
+              "wallet"
             ]
           },
           {
-            "headline": "文件进入原有编辑工具",
-            "summary": "ChatGPT 内可打开 Figma Design 文件并定位元素，CapCut 粗剪可交给编辑器继续改。",
+            "headline": "插件与设计文件都可在界面继续维护",
+            "summary": "拥有权限的插件编辑者可调整技能和引用文件，Figma 团队仍可在原画布共编。",
             "evidence_ids": [
-              "figma",
-              "capcut"
+              "plugin-editor",
+              "plugin-help",
+              "figma"
             ]
           },
           {
-            "headline": "票务外跳和 Wallet 是两条支付路径",
-            "summary": "美国场次搜索转入票务方。美国合资格 Plus 或 Pro 用户可让 Dot 调用 Wallet，用户逐笔批准。",
+            "headline": "普通聊天分批开放税务准备入口",
+            "summary": "美国合资格 Free、Go、Plus 和 Pro 用户可整理报税信息并预估税额，报税提交和付款仍由用户处理。",
             "evidence_ids": [
-              "tickets",
-              "dots-announce",
-              "dots-wallet"
+              "plugin-editor"
             ]
           },
           {
             "headline": "Codex 终端可开启和恢复 Cloud 会话",
-            "summary": "任务中心可同看本地及已连接的云端工作，浏览器和桌面操作仍取决于任务及工作区。Chat 与 Work 的统一入口此前向部分 Pro 灰度。",
-            "evidence_ids": [
-              "codex174",
-              "cloud",
-              "chat-work"
-            ]
-          }
-        ],
-        "events": [
-          {
-            "event_id": "chatgpt-dots-plus-and-europe-pro",
-            "status": "supplement",
-            "headline": "Dots 扩到 Plus 和欧洲三个 Pro 区域",
-            "summary": "支持地区的成年 Plus 和 EEA、英国、瑞士的成年 Pro 可用，活动视图分批推出。",
-            "evidence_ids": [
-              "dots",
-              "dots-control",
-              "dots-announce",
-              "dots-wallet"
-            ]
-          },
-          {
-            "event_id": "chatgpt-figma-design-shared-canvas",
-            "status": "supplement",
-            "headline": "Figma Design 文件可在 ChatGPT 内共编",
-            "summary": "由更新后的插件打开共享画布，支持指向元素和直接编辑，文件权限由 Figma 管理。",
-            "evidence_ids": [
-              "figma",
-              "figma-release"
-            ]
-          },
-          {
-            "event_id": "codex-cli-0174-start-resume-cloud-chat",
-            "status": "new",
-            "headline": "Codex CLI 可开启和恢复 Cloud 会话",
-            "summary": "终端可选择 Cloud 环境并启动或恢复对话，任务中心可同看本地及已连接的云端任务。新版改善云端断线后回补回复和保留草稿。",
+            "summary": "终端可新开和恢复 Cloud 会话，断线后补回消息。",
             "evidence_ids": [
               "codex174"
             ]
           }
         ],
         "digest": {
-          "headline": "ChatGPT Dots 扩围，Codex CLI 可接续 Cloud 会话",
-          "summary": "合资格 Plus 与新增 Pro 地区可用 Dots；Figma 支持共享画布共编。CLI 0.174.0 可在终端开启和恢复云端会话。",
+          "headline": "ChatGPT 插件可直接在视觉编辑器维护",
+          "summary": "有编辑权限的用户可从插件菜单进入，调整名称、说明、技能及引用文件。 合资格的 Free、Go、Plus 和 Pro 账号可从 Chat 整理报税信息并估算税额。",
           "evidence_ids": [
             "dots",
+            "plugin-editor",
+            "plugin-help",
             "figma",
+            "wallet",
             "codex174"
           ]
-        }
+        },
+        "events": [
+          {
+            "event_id": "chatgpt-plugin-visual-editor-dec03",
+            "status": "supplement",
+            "headline": "ChatGPT 插件可直接在视觉编辑器维护",
+            "summary": "有编辑权限的用户可从插件菜单进入，调整名称、说明、技能及引用文件。",
+            "evidence_ids": [
+              "plugin-editor",
+              "plugin-help"
+            ]
+          },
+          {
+            "event_id": "chatgpt-tax-checkup-us-dec03",
+            "status": "supplement",
+            "headline": "ChatGPT 在美国分批开放 Tax Checkup",
+            "summary": "合资格的 Free、Go、Plus 和 Pro 账号可从 Chat 整理报税信息并估算税额。",
+            "evidence_ids": [
+              "plugin-editor"
+            ]
+          }
+        ]
       },
       "anthropic": {
         "state": "updated",
-        "reason": "正文已有组织项目和手表语音。补上付费终端用户把远程连接器交给网页，以及云会话加载仓库技能的路径。个人理财候选原文刊于 11 月 5 日，未发现本期新开放。",
+        "reason": "保留组织 Projects 与连接器跨端主线，补入 2.1.337 终端安装插件及运行中技能转后台。个人理财是十一月已刊事件。",
         "judgment": {
-          "headline": "Claude Code 增加终端到网页的连接器交接",
-          "summary": "付费用户可从 Claude Code 终端添加远程连接器供 claude.ai 使用，云端会话可加载仓库内的技能。组织 Projects 仍按资格测试，主会话可分派并行线程，Apple Watch 可续接语音。",
+          "headline": "Claude Code 可把运行中的技能转到后台",
+          "summary": "Desktop、Cloud 和远程控制会话可把已经运行的技能转入后台，第三方提供方除外。终端也可通过 Git 地址安装插件。组织 Projects 仍按资格测试，由主会话分派并行线程。",
           "evidence_ids": [
-            "cc335",
-            "projects",
-            "watch"
+            "cc337",
+            "projects"
           ]
         },
         "changes": [
           {
-            "headline": "组织项目承接并行任务",
-            "summary": "新版 Projects 支持主会话协调并行线程，由组织控制开通。",
+            "headline": "项目主会话分派并行线程",
+            "summary": "合资格 Team 和 Enterprise 测试新版项目，经典项目并存，升级有适用条件。",
             "evidence_ids": [
               "projects"
             ]
           },
           {
-            "headline": "终端和云端可接续工具配置",
-            "summary": "2.1.335 支持从终端添加网页连接器及云端加载仓库技能，同时增加 Linux 桌面跳转。",
+            "headline": "技能可在支持的会话转入后台",
+            "summary": "终端增加 Git 插件安装，云会话可加载仓库技能，付费用户也可将远程连接器交接至网页端。",
             "evidence_ids": [
+              "cc337",
               "cc335"
             ]
           },
           {
-            "headline": "手表语音依赖配对手机",
-            "summary": "需要 watchOS 26、配对 iPhone 及新版 Claude。",
+            "headline": "手表可续接语音并批准操作",
+            "summary": "需要配对适用的 iPhone 完成设置，手表已联网时可以在手机不在身边的情况下交谈。",
             "evidence_ids": [
-              "watch"
-            ]
-          }
-        ],
-        "events": [
-          {
-            "event_id": "claude-code-21335-web-connector-and-cloud-skills",
-            "status": "supplement",
-            "headline": "Claude Code 打通部分终端和网页连接配置",
-            "summary": "付费方案支持从终端添加网页远程连接器，云会话可加载仓库技能。",
-            "evidence_ids": [
-              "cc335"
+              "claude-watch"
             ]
           }
         ],
         "digest": {
-          "headline": "Claude Code 打通部分终端和网页连接配置",
-          "summary": "付费方案支持从终端添加网页远程连接器，云会话可加载仓库技能。",
+          "headline": "Claude Code 允许把运行中的技能转到后台",
+          "summary": "2.1.337 支持 Desktop、Cloud 和远程控制中的技能在运行时转后台，并新增终端 Git 地址安装插件。第三方提供方不在后台切换范围。",
           "evidence_ids": [
-            "cc335"
+            "cc337",
+            "projects",
+            "cc335",
+            "claude-watch"
           ]
-        }
+        },
+        "events": [
+          {
+            "event_id": "claude-code-21337-skill-background-and-git-install",
+            "status": "new",
+            "headline": "Claude Code 允许把运行中的技能转到后台",
+            "summary": "2.1.337 支持 Desktop、Cloud 和远程控制中的技能在运行时转后台，并新增终端 Git 地址安装插件。第三方提供方不在后台切换范围。",
+            "evidence_ids": [
+              "cc337"
+            ]
+          }
+        ]
       },
       "xai": {
         "state": "updated",
-        "reason": "在事件触发与例行购买之外纳入商家可用的营销工具与经营任务。连接器各自开通日期未明，且 QuickBooks 有先例，厂商案例只说明单一业务路径。",
+        "reason": "小企业连接器和事件筛选仍成立。新增日志显示本人未共享的 Bot 可在例行任务中使用该网站已保存的登录，并补入例行任务管理和团队统计卡片。",
         "judgment": {
-          "headline": "Grok Bot 补充经营连接器，事件触发仍需筛选与授权",
-          "summary": "小企业公告列出近期接入的 Search Console、Analytics 和 Ads，可与现有财务、销售及店铺工具一起使用。例行任务仍按事件过滤，获授权的购买按额度执行。Grok Build 承接编程项目。",
+          "headline": "Grok Bot 例行任务可在本人未共享的 Bot 中接续已保存登录",
+          "summary": "1.7.0 把暂停、恢复和编辑集中到例行任务详情。本人未共享的 Bot 可为任务填入对应站点已保存的登录。事件筛选、例行购买额度、小企业经营连接器仍各有独立配置。",
           "evidence_ids": [
-            "grok-smb",
-            "grok-log",
-            "grok-build"
+            "grok170",
+            "grok140",
+            "grok-smb"
           ]
         },
         "changes": [
           {
-            "headline": "经营工具组合覆盖营销与账务",
-            "summary": "官方列 Google 营销连接器及现有 QuickBooks 等工具，披露一例对账和经营计划的交接。",
+            "headline": "例行任务增加可管理的登录和开关",
+            "summary": "任务可查看状态并按权限暂停或恢复。自动填入已保存登录限本人未共享的 Bot。",
             "evidence_ids": [
-              "grok-smb"
+              "grok170"
             ]
           },
           {
-            "headline": "外部事件与例行购买分别配置",
-            "summary": "邮件等事件满足条件后启动，例行购买按任务批准并设限。",
+            "headline": "事件触发与购买分别授权",
+            "summary": "邮件和协作事件可以触发任务，购买仍依单个任务的上限和授权。",
             "evidence_ids": [
-              "grok-log"
+              "grok140"
             ]
           },
           {
-            "headline": "编程工具维持桌面和终端入口",
-            "summary": "Grok Build 的桌面版由 Cursor 延续，通用 Bot 单独承接日常运营。",
+            "headline": "经营连接器覆盖账务、营销和店铺",
+            "summary": "小企业组合包含 QuickBooks、Google Analytics、Search Console 和 Ads 等。团队分析界面新增独立使用者和新使用者卡片。",
+            "evidence_ids": [
+              "grok-smb",
+              "grok170"
+            ]
+          },
+          {
+            "headline": "编程继续沿桌面和终端入口",
+            "summary": "Grok Build 桌面端承接 Cursor 的 IDE 与会话，终端为配套编程入口。",
             "evidence_ids": [
               "grok-build"
             ]
           }
         ],
+        "digest": {
+          "headline": "Grok Bot 增加例行任务状态与已保存登录",
+          "summary": "1.7.0 把例行任务控制集中到详情，允许本人未共享的 Bot 在对应站点填入已保存的登录。团队统计新增用户计数卡片。",
+          "evidence_ids": [
+            "grok170",
+            "grok140",
+            "grok-smb",
+            "grok-build"
+          ]
+        },
         "events": [
           {
-            "event_id": "grok-bot-small-business-google-marketing-connectors",
+            "event_id": "grok-bot-170-routine-controls-and-saved-logins",
             "status": "supplement",
-            "headline": "Grok Bot 公布小企业连接器组合",
-            "summary": "近期接入 Search Console、Analytics 和 Ads。QuickBooks 沿用旧入口，公告未列新工具各自首发时间。",
+            "headline": "Grok Bot 增加例行任务状态与已保存登录",
+            "summary": "1.7.0 把例行任务控制集中到详情，允许本人未共享的 Bot 在对应站点填入已保存的登录。团队统计新增用户计数卡片。",
             "evidence_ids": [
-              "grok-smb"
+              "grok170"
             ]
           }
-        ],
-        "digest": {
-          "headline": "Grok Bot 公布小企业连接器组合",
-          "summary": "近期接入 Search Console、Analytics 和 Ads。QuickBooks 沿用旧入口，公告未列新工具各自首发时间。",
-          "evidence_ids": [
-            "grok-smb"
-          ]
-        }
+        ]
       },
       "google-gemini": {
         "state": "updated",
-        "reason": "原正文已有跨端交办、车载和家庭的应用入口。本期纳入 Gemini App 的 Live 语音和语音选择器，保留各端开放范围。Google 翻译与 Meet 的部署单独释义。",
+        "reason": "新增免费覆盖越过首发六市场，按官方公告与当前帮助改写。继续保留 Live、Android Auto 与设备和账号条件。",
         "judgment": {
-          "headline": "Gemini App 更新 Live 语音，车载和 Mac 各有操作入口",
-          "summary": "Gemini App 已接入新版 Live，用户可在语音选择器更换新口音。六市场免费 Tasks 和合资格美国 Mac 的操作能力仍分批推出，Android Auto 可通过语音处理邮件和日程。",
+          "headline": "Gemini Tasks 的免费后台交办扩大到更多市场",
+          "summary": "Google 已确认中东和北非的合资格用户可免费使用 Tasks。当前帮助要求个人账号、成年且开启活动记录，并列出暂未支持的地区。Gemini App 仍可切换 Live 口音，支持地区的 Android Auto 可处理邮件和日程。",
           "evidence_ids": [
+            "gem-mena",
+            "gem-scope",
             "gem-live",
-            "gem-tasks",
             "gem-auto"
           ]
         },
         "changes": [
           {
-            "headline": "实时语音进入应用与设备",
-            "summary": "Gemini App 可选新口音，Android Auto 和家庭早期体验分别改进语音操作。",
+            "headline": "后台任务扩大免订阅体验",
+            "summary": "从 Gemini 的 Chat 切到 Task 后可交办后台工作。个人账号、年龄、活动记录及地区要求以官方帮助为准。",
+            "evidence_ids": [
+              "gem-mena",
+              "gem-scope",
+              "gem-old"
+            ]
+          },
+          {
+            "headline": "实时语音和车载操作各有入口",
+            "summary": "App 的语音选择器新增地区口音。符合地区和设备条件的 Android Auto 可处理邮件和日程。",
             "evidence_ids": [
               "gem-live",
-              "gem-auto",
-              "gem-home"
+              "gem-auto"
             ]
           },
           {
-            "headline": "免费 Tasks 与 Mac 操作分批开放",
-            "summary": "六市场灰度免费 Tasks，合资格美国 Mac 用户可交办网页和应用操作。",
+            "headline": "Mac 操作沿用设备和账户要求",
+            "summary": "美国合资格成年 Google AI 订阅用户可配置允许 Gemini 使用的 Mac 应用。",
             "evidence_ids": [
-              "gem-tasks"
-            ]
-          },
-          {
-            "headline": "记忆摘要继续支持个人更正",
-            "summary": "开通历史与记忆的成年个人账号可查看、修改或删除摘要。",
-            "evidence_ids": [
-              "gem-memory"
-            ]
-          },
-          {
-            "headline": "Google Labs 试推出可修改、分享与导出的游戏画布",
-            "summary": "Pillowfort 支持在预览中圈选调整，作品可分享、复制改编或导出项目。七市场优先向成年人推出。",
-            "evidence_ids": [
-              "pillowfort"
-            ]
-          }
-        ],
-        "events": [
-          {
-            "event_id": "gemini-4-live-app-voices-and-latency",
-            "status": "supplement",
-            "headline": "Gemini App 的实时语音加入新口音",
-            "summary": "新版 Live 在应用内可用，语音选择器增加多个地区口音；Google Translate 与 Meet 分别推出实时翻译。",
-            "evidence_ids": [
-              "gem-live"
-            ]
-          },
-          {
-            "event_id": "google-labs-pillowfort-regional-rollout",
-            "status": "new",
-            "headline": "Google Labs 推出 Pillowfort 游戏创作实验",
-            "summary": "可圈选正在预览的游戏局部交给 AI 修改，可用浏览器链接分享或导出项目。七市场先行，其余地区候补。",
-            "evidence_ids": [
-              "pillowfort"
+              "gem-old"
             ]
           }
         ],
         "digest": {
-          "headline": "Gemini App 更新实时语音，Google Labs 推出独立游戏创作工具",
-          "summary": "Gemini App 增加新版 Live 与地区口音。Pillowfort 另以网页工具提供局部修改、分享、改编和项目导出，七市场先行。",
+          "headline": "Gemini Tasks 扩大免费后台交办",
+          "summary": "Google 确认中东和北非可免费使用，当前帮助列成年个人账号、活动记录要求，并列明 EEA、英国、瑞士和尼日利亚例外。",
           "evidence_ids": [
+            "gem-mena",
+            "gem-scope",
+            "gem-old",
             "gem-live",
-            "pillowfort"
-          ]
-        }
-      },
-      "meta-llama": {
-        "state": "updated",
-        "reason": "对照此前美国对话内订购，本期补入 Meta Lab 门店现货入口及初批库存条件。继续保留设备交办和 Walmart 授权购物边界。",
-        "judgment": {
-          "headline": "Muse Charm 在对话订购之外增加美国 Meta Lab 门店",
-          "summary": "Meta 宣布美国成年用户可在 Meta Lab 门店购买 299 美元的 Muse Charm，首批库存有限。已设置的设备可在手机之外交办任务；Walmart 的代购仍按商家账户已存卡和限额执行。",
-          "evidence_ids": [
-            "meta-store",
-            "walmart"
+            "gem-auto"
           ]
         },
-        "changes": [
-          {
-            "headline": "专用随身设备增加门店购买",
-            "summary": "美国 18 岁以上用户可到 Meta Lab 购买，也可在 Muse 内订购。设备支持 Wi-Fi 和覆盖地区的蜂窝网络。",
-            "evidence_ids": [
-              "meta-store"
-            ]
-          },
-          {
-            "headline": "商家代购按账户授权",
-            "summary": "Walmart 设置专属预算及付款方式，在商家账户查看代理订单。",
-            "evidence_ids": [
-              "walmart"
-            ]
-          }
-        ],
         "events": [
           {
-            "event_id": "muse-charm-us-meta-lab-retail-opening",
-            "status": "new",
-            "headline": "Muse Charm 增加美国门店购买渠道",
-            "summary": "Meta 确认 Meta Lab 门店开始销售，首批库存有限。对话内销售在本周较早开启，沿用此前归档。",
+            "event_id": "gemini-tasks-free-expansion-dec03",
+            "status": "supplement",
+            "headline": "Gemini Tasks 扩大免费后台交办",
+            "summary": "Google 确认中东和北非可免费使用，当前帮助列成年个人账号、活动记录要求，并列明 EEA、英国、瑞士和尼日利亚例外。",
             "evidence_ids": [
-              "meta-store"
+              "gem-mena",
+              "gem-scope",
+              "gem-old"
             ]
           }
-        ],
-        "digest": {
-          "headline": "Muse Charm 增加美国门店购买渠道",
-          "summary": "Meta 确认 Meta Lab 门店开始销售，首批库存有限。对话内销售在本周较早开启，沿用此前归档。",
-          "evidence_ids": [
-            "meta-store"
-          ]
-        }
+        ]
+      },
+      "meta-llama": {
+        "state": "unchanged",
+        "reason": "官方新闻页的对话订购与门店购买和上期已归档的同一事件一致。复读 Walmart 授权流程，维持随身交办和商家授权边界。",
+        "judgment": null,
+        "changes": null,
+        "digest": null,
+        "events": []
       }
     },
-    "evidence": [
-      {
-        "id": "dou-launch",
-        "url": "https://www.ithome.com/1/036/224.htm",
-        "title": "豆包工作向企业开放 AI 同事",
-        "source": "IT之家",
-        "published_at": "2026-12-03T12:06:27+08:00",
-        "event_at": "2026-12-03",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "media",
-        "date_basis": "original_page",
-        "note": "记者确认当天上午正式宣布开放，具体时刻未披露。功能由九月工作伙伴升级更名。"
-      },
-      {
-        "id": "dou-help",
-        "url": "https://www.feishu.cn/hc/zh-CN/articles/265490945728",
-        "title": "了解豆包工作 AI 同事",
-        "source": "飞书",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "飞书帮助区分团队成员与个人助理，列明集中启停、创建权限和协作。"
-      },
-      {
-        "id": "dou-use",
-        "url": "https://www.ifanr.com/1698035",
-        "title": "爱范儿编辑部的豆包工作 AI 同事实测",
-        "source": "爱范儿",
-        "published_at": "2026-12-03T12:41:31+08:00",
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "media",
-        "date_basis": "original_page",
-        "note": "编辑部为共创试用方，记录重新办入职及群聊交办发布网页。没有对照组或通用效率统计。"
-      },
-      {
-        "id": "dou-edit",
-        "url": "https://www.ithome.com/1/033/208.htm",
-        "title": "豆包工作接入剪映插件",
-        "source": "IT之家",
-        "published_at": "2026-11-27T10:33:51+08:00",
-        "event_at": "2026-11-27",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "media",
-        "date_basis": "original_page",
-        "note": "原报道展示对话剪辑后打开多轨草稿。"
-      },
-      {
-        "id": "jimeng",
-        "url": "https://www.sina.cn/news/detail/5370956262409896.html",
-        "title": "即梦专业画布与短剧插件",
-        "source": "即梦AI",
-        "published_at": "2026-11-30T14:13:00+08:00",
-        "event_at": "2026-11-30T14:13:00+08:00",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "认证官方微博，列首次授权、画布修改和短剧分段返修。"
-      },
-      {
-        "id": "medical",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34600631",
-        "title": "豆包工作医护专项计划",
-        "source": "澎湃号·媒体",
-        "published_at": "2026-12-01T07:09:00Z",
-        "event_at": "2026-12-01",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "media",
-        "date_basis": "original_page",
-        "note": "医护认证与专项工作台。"
-      },
-      {
-        "id": "qwen-240",
-        "url": "https://docs.qwenwork.cn/release-notes/desktop",
-        "title": "千问办公 2.4.0 协作空间连接器",
-        "source": "千问办公",
-        "published_at": "2026-12-01",
-        "event_at": "2026-12-01",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "qwen"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "版本条目列公共与个人两种授权，个人授权跟随请求者。"
-      },
-      {
-        "id": "qwen-243",
-        "url": "https://docs.qwenwork.cn/release-notes/desktop",
-        "title": "千问办公 2.4.3 云端任务批量移入项目",
-        "source": "千问办公",
-        "published_at": "2026-12-03",
-        "event_at": "2026-12-03",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "qwen"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "修复多个云端任务移入项目时只有首项成功，以及连接器就绪状态误判。原文只有日。"
-      },
-      {
-        "id": "qwen-offer",
-        "url": "https://docs.qwenwork.cn/activity/ecommerce-certification-benefit",
-        "title": "千问办公电商认证权益",
-        "source": "千问办公",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "qwen"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "国内个人版电商入口，按账户原档位适用。"
-      },
-      {
-        "id": "yuan",
-        "url": "https://apps.apple.com/cn/app/id6480446430",
-        "title": "元宝 iOS 桌面小组件与录音问答",
-        "source": "腾讯 · 中国区 App Store",
-        "published_at": "2026-11-27T03:16:47Z",
-        "event_at": "2026-11-27T03:16:47Z",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "hunyuan"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "商店和 Apple Lookup 对到 2.95.0，历史列表仍显示录音升级和商品列表。"
-      },
-      {
-        "id": "dots",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "title": "ChatGPT Dots 扩到 Plus 并新增欧洲 Pro 覆盖",
-        "source": "OpenAI",
-        "published_at": "2026-12-02",
-        "event_at": "2026-12-02",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "日志列成年用户、支持地区及活动查看、云电脑监看与需批准的登录。没有精确开放时刻。"
-      },
-      {
-        "id": "dots-control",
-        "url": "https://openai.com/security-and-privacy/dots-privacy/",
-        "title": "Dots 隐私与控制",
-        "source": "OpenAI",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "说明活动视图、逐项授权和敏感步骤接管。"
-      },
-      {
-        "id": "figma",
-        "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT",
-        "title": "Figma Design 在 ChatGPT 内编辑共用画布",
-        "source": "Figma",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "合作方帮助确认在 ChatGPT 打开真实文件，选中元素并编辑。部分高级功能需 Figma 网页或桌面。"
-      },
-      {
-        "id": "tickets",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "title": "ChatGPT 美国电影场次搜索",
-        "source": "OpenAI",
-        "published_at": "2026-12-01",
-        "event_at": "2026-12-01",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "购票跳转票务方，电影入口按账户与地区分批。"
-      },
-      {
-        "id": "capcut",
-        "url": "https://www.capcut.com/mcp/chatgpt",
-        "title": "ChatGPT 的 CapCut 剪辑插件",
-        "source": "CapCut",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai",
-          "doubao"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "在聊天侧发起剪辑或交给编辑器修改时间线。"
-      },
-      {
-        "id": "cc335",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-        "title": "Claude Code 2.1.335 添加网页连接器与云端技能",
-        "source": "Anthropic",
-        "published_at": "2026-12-03T00:17:36Z",
-        "event_at": "2026-12-03T00:17:36Z",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "anthropic"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "GitHub Release 的 published_at。付费用户可从终端添加远程网页连接器，云会话可加载仓库内技能。"
-      },
-      {
-        "id": "projects",
-        "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-        "title": "新版 Claude Projects 组织测试",
-        "source": "Anthropic",
-        "published_at": "2026-11-30",
-        "event_at": "2026-11-30",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "anthropic"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "组织按资格和管理员配置启用，并行线程由主会话协调。"
-      },
-      {
-        "id": "watch",
-        "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
-        "title": "Claude for Apple Watch 设置条件",
-        "source": "Anthropic",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "anthropic"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "需配对 iPhone 和 watchOS 26；组织开关依帮助文档。"
-      },
-      {
-        "id": "grok-smb",
-        "url": "https://grok.com/news/grok-bot-small-business-connectors",
-        "title": "Grok Bot 公布小企业连接器",
-        "source": "Grok",
-        "published_at": "2026-12-02",
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "xai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "列近期加入的 Google Search Console、Analytics 和 Ads。各自开放日期未列；QuickBooks 已有。案例由厂商刊载。"
-      },
-      {
-        "id": "grok-log",
-        "url": "https://grok.com/product/bot/changelog#v1.4.0",
-        "title": "Grok Bot 事件触发及购买授权",
-        "source": "Grok",
-        "published_at": "2026-11-30",
-        "event_at": "2026-11-30",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "xai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "官方日志列事件过滤、例行授权以及付款上限。"
-      },
-      {
-        "id": "grok-build",
-        "url": "https://grok.com/news/cursor-is-now-grok-build",
-        "title": "Cursor 成为 Grok Build 桌面版",
-        "source": "Grok",
-        "published_at": "2026-11-30",
-        "event_at": "2026-11-30",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "xai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "编程工具和通用知识工作 Bot 并行，桌面延续 Cursor IDE。"
-      },
-      {
-        "id": "gem-live",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-        "title": "Gemini 4 Live 进入 Gemini 应用",
-        "source": "Google",
-        "published_at": "2026-12-02T17:00:00Z",
-        "event_at": "2026-12-02T17:00:00Z",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "google-gemini"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "Google 公告时确认 Gemini 应用可用，新口音在语音选择器内设置。翻译模型在 Translate 和 Meet 另行推出。"
-      },
-      {
-        "id": "gem-tasks",
-        "url": "https://gemini.google/release-notes/",
-        "title": "Gemini Tasks 与 Mac 操作日志",
-        "source": "Google",
-        "published_at": "2026-11-19",
-        "event_at": "2026-11-19",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "google-gemini"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "同页分别列 Mac 操作及 Tasks 灰度。"
-      },
-      {
-        "id": "gem-auto",
-        "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
-        "title": "Android Auto 邮件和日程语音操作",
-        "source": "Google",
-        "published_at": "2026-12-01T19:00:00Z",
-        "event_at": "2026-12-01T19:00:00Z",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "google-gemini"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "覆盖支持 Gemini 和 Android Auto 的市场与 Android 11 或更高版本。"
-      },
-      {
-        "id": "gem-home",
-        "url": "https://support.google.com/googlehome/answer/15962877",
-        "title": "Gemini for Home 早期体验日志",
-        "source": "Google",
-        "published_at": "2026-11-25",
-        "event_at": "2026-11-25",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "google-gemini"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "记录连续对话内的灯光、计时等操作。"
-      },
-      {
-        "id": "meta-store",
-        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-        "title": "Muse Charm 在美国 Meta Lab 门店发售",
-        "source": "Meta",
-        "published_at": "2026-12-03T14:00:27Z",
-        "event_at": "2026-12-03T14:00:27Z",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "meta-llama"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "Meta 在公告时确认新增门店购买渠道。精确时间为公告发布，门店开门时间按店。首批库存有限，仅美国成年人。"
-      },
-      {
-        "id": "walmart",
-        "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
-        "title": "Walmart 与 Muse 的结账方式",
-        "source": "Walmart",
-        "published_at": "2026-11-24",
-        "event_at": "2026-11-24",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "meta-llama"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "零售方列已存卡、限额和订单记录。"
-      },
-      {
-        "id": "figma-release",
-        "url": "https://www.figma.com/release-notes/",
-        "title": "Figma 发布 ChatGPT 内实时共编",
-        "source": "Figma",
-        "published_at": "2026-12-03",
-        "event_at": "2026-12-03",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "产品更新页标日，说明可看同事即时修改、精确调整和审阅反馈。"
-      },
-      {
-        "id": "trae",
-        "url": "https://docs.trae.cn/ide_important-notes-for-using-trae-personal-assistant",
-        "title": "TRAE 宝云端与本地执行条件",
-        "source": "TRAE",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "帮助区分设备在线、连接和授权条件。"
-      },
-      {
-        "id": "xiaodou",
-        "url": "https://www.sina.cn/news/detail/5368723595591761.html",
-        "title": "小豆邀请制公测",
-        "source": "豆包",
-        "published_at": "2026-11-24T10:21:00+08:00",
-        "event_at": "2026-11-24T10:21:00+08:00",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "认证账号原帖说明邀请码和主 App 后续计划。"
-      },
-      {
-        "id": "cloud",
-        "url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
-        "title": "Codex 云端操作的可用环境",
-        "source": "OpenAI",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "支持的任务和工作区可用浏览器或电脑环境。"
-      },
-      {
-        "id": "chat-work",
-        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-        "title": "Chat 与 Work 的统一入口正在试推",
-        "source": "TechCrunch",
-        "published_at": "2026-11-25T12:03:00-08:00",
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "media",
-        "date_basis": "original_page",
-        "note": "媒体引述负责人，初期覆盖部分 Pro。"
-      },
-      {
-        "id": "gem-memory",
-        "url": "https://support.google.com/gemini/answer/18617127",
-        "title": "Gemini 记忆摘要管理",
-        "source": "Google",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "google-gemini"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "需成年个人账号开启 History 与 Memory，支持网页和移动端。"
-      },
-      {
-        "id": "pillowfort",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-        "title": "Google Labs 发布实验性游戏画布 Pillowfort",
-        "source": "Google",
-        "published_at": "2026-12-03T18:00:00Z",
-        "event_at": "2026-12-03T18:00:00Z",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "google-gemini"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "官方页面 datePublished 与当天开放公告，七市场 18+ 优先推出，其他地区候补。与 Gemini 主 App 分开。"
-      },
-      {
-        "id": "dots-announce",
-        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-        "title": "OpenAI 公告 Dots 扩围与逐笔支付",
-        "source": "OpenAI",
-        "published_at": "2026-12-02",
-        "event_at": "2026-12-02",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "公告列方案扩围、活动和 Wallet，个人可用条件与发布日志交叉核对。"
-      },
-      {
-        "id": "dots-wallet",
-        "url": "https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet",
-        "title": "ChatGPT Wallet 可用资格与逐笔确认",
-        "source": "OpenAI",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "现行专项帮助明确美国合资格 Plus 或 Pro、已有 Dot 并逐笔批准。"
-      },
-      {
-        "id": "codex174",
-        "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-        "title": "Codex CLI 0.174.0 支持开启与恢复 Cloud 会话",
-        "source": "OpenAI",
-        "published_at": "2026-12-04T02:05:06Z",
-        "event_at": "2026-12-04T02:05:06Z",
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "GitHub Release published_at 对到发行日志。CLI 可开、续 Cloud 会话，与本地任务一起查看。断线后改进回复和草稿恢复。"
-      },
-      {
-        "id": "mall",
-        "url": "https://www.jiemian.com/article/15366926.html",
-        "title": "豆包购物入口灰测",
-        "source": "界面新闻",
-        "published_at": "2026-11-24T12:04:00+08:00",
-        "event_at": null,
-        "verified_at": "2026-12-04T03:26:32.123712+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "media",
-        "date_basis": "original_page",
-        "note": "记者及截图确认关联抖音账号后查看库存或下单，仍为灰测。"
-      }
-    ],
     "evolution": {
       "companies": {
         "doubao": {
-          "type": "strengthened",
-          "reason": "原正文关注专业工作台和编辑器交接。本期补入既有工作伙伴升级后的企业开放、入职审批与协作范围，保留医护和视频入口。企业可开通的范围从共创扩大，持续采用尚待观察。",
+          "type": "continued",
+          "reason": "团队创建、审批和群内交办已经进入上期正文。复读企业开放与剪映多轨交接；本期 Seedance API 转售声明属于渠道事件，未改变豆包应用流程。",
           "evidence_ids": [
             "dou-launch",
-            "dou-help",
-            "dou-use",
-            "dou-edit",
-            "jimeng"
+            "dou-edit"
           ],
           "signals": [
             {
               "direction_id": "enterprise-rollout",
               "type": "continued",
               "stage": "available",
-              "summary": "团队共用的 AI 同事开放给飞书企业客户，创建和协作受企业管理。",
+              "summary": "飞书企业可设置共享 AI 同事，由组织审批后进入群聊等协作环境。",
               "evidence_ids": [
-                "dou-launch",
-                "dou-help",
-                "dou-use"
-              ]
-            },
-            {
-              "direction_id": "shared-deliverables",
-              "type": "continued",
-              "stage": "available",
-              "summary": "粗剪可接力剪映时间线，即梦画布支持继续修改。",
-              "evidence_ids": [
-                "dou-edit",
-                "jimeng"
-              ]
-            }
-          ],
-          "content_review": {
-            "decision": "revised",
-            "reason": "原正文关注专业工作台和编辑器交接。本期补入既有工作伙伴升级后的企业开放、入职审批与协作范围，保留医护和视频入口。企业可开通的范围从共创扩大，持续采用尚待观察。",
-            "event_ids": [
-              "doubao-feishu-ai-colleague-enterprise-opening"
-            ]
-          },
-          "strengthening": {
-            "basis": "deployment_scope",
-            "baseline": "九月团队工作伙伴处于既有发布与企业共创阶段。",
-            "material_delta": "正式向飞书企业客户开放团队成员型 AI，企业可走创建、审批和协作授权流程。",
-            "significance": "更多飞书企业有正式部署路径，范围变化区别于现成组织的日常采用。",
-            "evidence_ids": [
-              "dou-launch",
-              "dou-help"
-            ]
-          }
-        },
-        "qwen": {
-          "type": "continued",
-          "reason": "原正文覆盖跨端任务目录和电商验证。本期加入小Q的公共与个人连接授权，并记录批量归项目的修复。组织身份的选择更清楚，现有办公协作方向延续。",
-          "evidence_ids": [
-            "qwen-240",
-            "qwen-243"
-          ],
-          "signals": [
-            {
-              "direction_id": "enterprise-rollout",
-              "type": "continued",
-              "stage": "available",
-              "summary": "小Q连接器可按公共凭证或个人发起者身份执行。",
-              "evidence_ids": [
-                "qwen-240"
-              ]
-            },
-            {
-              "direction_id": "ongoing-assistance",
-              "type": "continued",
-              "stage": "available",
-              "summary": "修复多个云端任务批量归项目。",
-              "evidence_ids": [
-                "qwen-243"
-              ]
-            }
-          ],
-          "content_review": {
-            "decision": "revised",
-            "reason": "原正文覆盖跨端任务目录和电商验证。本期加入小Q的公共与个人连接授权，并记录批量归项目的修复。组织身份的选择更清楚，现有办公协作方向延续。",
-            "event_ids": [
-              "qwenwork-240-space-assistant-connector-identity",
-              "qwenwork-243-batch-cloud-task-project-move"
-            ]
-          }
-        },
-        "hunyuan": {
-          "type": "continued",
-          "reason": "商店最新仍为 2.95.0，桌面小组件和录音追问已进入正文。混元候选为模型和榜单信息，吐司属于独立创作产品，保留元宝正文和原判断日期。",
-          "evidence_ids": [
-            "yuan"
-          ],
-          "signals": [
-            {
-              "direction_id": "mobile-entry",
-              "type": "continued",
-              "stage": "available",
-              "summary": "元宝 iOS 可从桌面小组件进入常用功能。",
-              "evidence_ids": [
-                "yuan"
+                "dou-launch"
               ]
             }
           ],
           "content_review": {
             "decision": "retained",
-            "reason": "商店最新仍为 2.95.0，桌面小组件和录音追问已进入正文。混元候选为模型和榜单信息，吐司属于独立创作产品，保留元宝正文和原判断日期。",
+            "reason": "团队创建、审批和群内交办已经进入上期正文。复读企业开放与剪映多轨交接；本期 Seedance API 转售声明属于渠道事件，未改变豆包应用流程。",
             "event_ids": []
           }
         },
-        "openai": {
-          "type": "strengthened",
-          "reason": "原正文以票务和 Codex 云端操作为例。本期加入 Dots 的个人访问范围和活动控制、Figma 共用画布，保留票务跳转及剪辑交接。Dots 从较高门槛进入 Plus 并扩大 Pro 地区。",
+        "qwen": {
+          "type": "continued",
+          "reason": "上期已覆盖小Q两种授权和云端项目归档。补入 Flyme 工作模式入口与 2.4.5 修复，保留厂商资格和实机覆盖待核边界。",
           "evidence_ids": [
-            "dots",
-            "dots-control",
-            "figma",
-            "figma-release",
-            "dots-announce",
-            "dots-wallet",
-            "codex174"
+            "flyme",
+            "qwen240",
+            "qwen243",
+            "qwen245"
           ],
           "signals": [
             {
-              "direction_id": "ongoing-assistance",
+              "direction_id": "mobile-entry",
               "type": "continued",
               "stage": "available",
-              "summary": "Dots 扩到合资格 Plus 和新增 Pro 地区，活动可回看。",
+              "summary": "Flyme AI 助手工作模式可选千问办公。",
               "evidence_ids": [
-                "dots",
-                "dots-control",
-                "codex174"
-              ]
-            },
-            {
-              "direction_id": "shared-deliverables",
-              "type": "continued",
-              "stage": "available",
-              "summary": "Figma Design 共用画布可在 ChatGPT 内打开。",
-              "evidence_ids": [
-                "figma",
-                "figma-release"
-              ]
-            },
-            {
-              "direction_id": "merchant-operations",
-              "type": "continued",
-              "stage": "available",
-              "summary": "美国合资格 Plus 或 Pro 用户可让 Dot 使用 Wallet，用户逐笔批准。",
-              "evidence_ids": [
-                "dots-announce",
-                "dots-wallet"
+                "flyme"
               ]
             }
           ],
           "content_review": {
             "decision": "revised",
-            "reason": "原正文以票务和 Codex 云端操作为例。本期加入 Dots 的个人访问范围和活动控制、Figma 共用画布，保留票务跳转及剪辑交接。Dots 从较高门槛进入 Plus 并扩大 Pro 地区。 Codex CLI 现可开启和恢复云端对话，已补入跨端任务路径。",
+            "reason": "上期已覆盖小Q两种授权和云端项目归档。补入 Flyme 工作模式入口与 2.4.5 修复，保留厂商资格和实机覆盖待核边界。",
             "event_ids": [
-              "chatgpt-dots-plus-and-europe-pro",
-              "chatgpt-figma-design-shared-canvas",
-              "codex-cli-0174-start-resume-cloud-chat"
+              "flyme-work-mode-assistant-routing",
+              "qwenwork-245-commerce-flow-fixes"
             ]
-          },
-          "strengthening": {
-            "basis": "deployment_scope",
-            "baseline": "此前归档覆盖美国 Business Standard 和更高档个人方案的部分市场。",
-            "material_delta": "支持地区的成年 Plus 增加 Dots，EEA、英国和瑞士新增成年 Pro 开放。",
-            "significance": "持续交办助手增加实际可访问的方案和地区。",
-            "evidence_ids": [
-              "dots"
+          }
+        },
+        "hunyuan": {
+          "type": "continued",
+          "reason": "独立核对元宝 2.96.0，版本只写体验优化，桌面小组件仍归 2.95.0。Flyme 接入的是腾讯另一个产品 WorkBuddy，与元宝区分后保留正文。",
+          "evidence_ids": [
+            "yuan296",
+            "flyme"
+          ],
+          "signals": [
+            {
+              "direction_id": "mobile-entry",
+              "type": "continued",
+              "stage": "available",
+              "summary": "上版 iOS 桌面小组件继续提供常用功能入口。",
+              "evidence_ids": [
+                "yuan296"
+              ]
+            }
+          ],
+          "content_review": {
+            "decision": "retained",
+            "reason": "独立核对元宝 2.96.0，版本只写体验优化，桌面小组件仍归 2.95.0。Flyme 接入的是腾讯另一个产品 WorkBuddy，与元宝区分后保留正文。",
+            "event_ids": []
+          }
+        },
+        "openai": {
+          "type": "continued",
+          "reason": "已发布 Dots、Wallet 和 Figma 回读一致。新增插件可视编辑与美国税务预估入口，分别写清编辑权限和渐进开放。",
+          "evidence_ids": [
+            "dots",
+            "plugin-editor",
+            "plugin-help",
+            "figma",
+            "wallet",
+            "codex174"
+          ],
+          "signals": [
+            {
+              "direction_id": "shared-deliverables",
+              "type": "continued",
+              "stage": "available",
+              "summary": "有权限的编辑者可直接修改插件中的具体技能说明或引用文件。",
+              "evidence_ids": [
+                "plugin-editor",
+                "plugin-help"
+              ]
+            }
+          ],
+          "content_review": {
+            "decision": "revised",
+            "reason": "已发布 Dots、Wallet 和 Figma 回读一致。新增插件可视编辑与美国税务预估入口，分别写清编辑权限和渐进开放。",
+            "event_ids": [
+              "chatgpt-plugin-visual-editor-dec03",
+              "chatgpt-tax-checkup-us-dec03"
             ]
           }
         },
         "anthropic": {
           "type": "continued",
-          "reason": "正文已有组织项目和手表语音。补上付费终端用户把远程连接器交给网页，以及云会话加载仓库技能的路径。个人理财候选原文刊于 11 月 5 日，未发现本期新开放。",
+          "reason": "保留组织 Projects 与连接器跨端主线，补入 2.1.337 终端安装插件及运行中技能转后台。个人理财是十一月已刊事件。",
           "evidence_ids": [
+            "cc337",
+            "projects",
             "cc335",
-            "projects"
+            "claude-watch"
           ],
           "signals": [
             {
               "direction_id": "ongoing-assistance",
               "type": "continued",
               "stage": "available",
-              "summary": "云会话可载入仓库技能，付费用户可跨终端和网页添加连接器。",
+              "summary": "技能启动后可从支持的会话切换为后台执行。",
               "evidence_ids": [
-                "cc335"
-              ]
-            },
-            {
-              "direction_id": "enterprise-rollout",
-              "type": "continued",
-              "stage": "preview",
-              "summary": "Team 和 Enterprise 的合资格成员可试用新版项目。",
-              "evidence_ids": [
-                "projects"
+                "cc337"
               ]
             }
           ],
           "content_review": {
             "decision": "revised",
-            "reason": "正文已有组织项目和手表语音。补上付费终端用户把远程连接器交给网页，以及云会话加载仓库技能的路径。个人理财候选原文刊于 11 月 5 日，未发现本期新开放。",
+            "reason": "保留组织 Projects 与连接器跨端主线，补入 2.1.337 终端安装插件及运行中技能转后台。个人理财是十一月已刊事件。",
             "event_ids": [
-              "claude-code-21335-web-connector-and-cloud-skills"
+              "claude-code-21337-skill-background-and-git-install"
             ]
           }
         },
         "xai": {
           "type": "continued",
-          "reason": "在事件触发与例行购买之外纳入商家可用的营销工具与经营任务。连接器各自开通日期未明，且 QuickBooks 有先例，厂商案例只说明单一业务路径。",
+          "reason": "小企业连接器和事件筛选仍成立。新增日志显示本人未共享的 Bot 可在例行任务中使用该网站已保存的登录，并补入例行任务管理和团队统计卡片。",
           "evidence_ids": [
+            "grok170",
+            "grok140",
             "grok-smb",
-            "grok-log"
+            "grok-build"
           ],
           "signals": [
-            {
-              "direction_id": "merchant-operations",
-              "type": "continued",
-              "stage": "available",
-              "summary": "小企业可用近期接入的 Google 营销连接器及既有经营工具。",
-              "evidence_ids": [
-                "grok-smb"
-              ]
-            },
             {
               "direction_id": "ongoing-assistance",
               "type": "continued",
               "stage": "available",
-              "summary": "支持外部事件触发与按任务授权购买。",
+              "summary": "符合范围的个人例行任务可接续对应站点登录，用户可按权限暂停和恢复。",
               "evidence_ids": [
-                "grok-log"
+                "grok170"
               ]
             }
           ],
           "content_review": {
             "decision": "revised",
-            "reason": "在事件触发与例行购买之外纳入商家可用的营销工具与经营任务。连接器各自开通日期未明，且 QuickBooks 有先例，厂商案例只说明单一业务路径。",
+            "reason": "小企业连接器和事件筛选仍成立。新增日志显示本人未共享的 Bot 可在例行任务中使用该网站已保存的登录，并补入例行任务管理和团队统计卡片。",
             "event_ids": [
-              "grok-bot-small-business-google-marketing-connectors"
+              "grok-bot-170-routine-controls-and-saved-logins"
             ]
           }
         },
         "google-gemini": {
-          "type": "continued",
-          "reason": "原正文已有跨端交办、车载和家庭的应用入口。本期纳入 Gemini App 的 Live 语音和语音选择器，保留各端开放范围。Google 翻译与 Meet 的部署单独释义。",
+          "type": "strengthened",
+          "reason": "新增免费覆盖越过首发六市场，按官方公告与当前帮助改写。继续保留 Live、Android Auto 与设备和账号条件。",
           "evidence_ids": [
+            "gem-mena",
+            "gem-scope",
+            "gem-old",
             "gem-live",
-            "gem-auto",
-            "gem-tasks",
-            "pillowfort"
+            "gem-auto"
           ],
           "signals": [
             {
-              "direction_id": "mobile-entry",
-              "type": "continued",
-              "stage": "available",
-              "summary": "Gemini App 使用新版实时语音并提供新口音选择。",
-              "evidence_ids": [
-                "gem-live",
-                "gem-auto"
-              ]
-            },
-            {
               "direction_id": "ongoing-assistance",
-              "type": "continued",
-              "stage": "preview",
-              "summary": "Tasks 免费灰度和 Mac 操作分地区与账号推进。",
+              "type": "strengthened",
+              "stage": "available",
+              "summary": "免费后台交办越过六个首发市场，中东及北非在本期核到地区公告。",
               "evidence_ids": [
-                "gem-tasks"
-              ]
-            },
-            {
-              "direction_id": "shared-deliverables",
-              "type": "continued",
-              "stage": "preview",
-              "summary": "Google Labs 七市场试推可编辑、分享及导出项目的游戏画布。",
-              "evidence_ids": [
-                "pillowfort"
-              ]
+                "gem-mena",
+                "gem-scope",
+                "gem-old"
+              ],
+              "strengthening": {
+                "basis": "deployment_scope",
+                "baseline": "上一版正文仍写免费 Tasks 限六个首发市场。",
+                "material_delta": "Google 地区公告确认中东和北非的合资格个人用户现可免费使用，当前官方帮助已按支持市场及例外列资格。",
+                "significance": "免订阅的后台交办从首发市场进入更多地区，用户可以先验证后台委托；购买和电话等动作仍有各自地区限制。",
+                "evidence_ids": [
+                  "gem-mena",
+                  "gem-scope",
+                  "gem-old"
+                ]
+              }
             }
           ],
           "content_review": {
             "decision": "revised",
-            "reason": "原正文已有跨端交办、车载和家庭的应用入口。本期纳入 Gemini App 的 Live 语音和语音选择器，保留各端开放范围。Google 翻译与 Meet 的部署单独释义。 另把 Google Labs 的独立游戏画布归入机构近30天变化。",
+            "reason": "新增免费覆盖越过首发六市场，按官方公告与当前帮助改写。继续保留 Live、Android Auto 与设备和账号条件。",
             "event_ids": [
-              "gemini-4-live-app-voices-and-latency",
-              "google-labs-pillowfort-regional-rollout"
+              "gemini-tasks-free-expansion-dec03"
+            ]
+          },
+          "strengthening": {
+            "basis": "deployment_scope",
+            "baseline": "上一版正文仍写免费 Tasks 限六个首发市场。",
+            "material_delta": "Google 地区公告确认中东和北非的合资格个人用户现可免费使用，当前官方帮助已按支持市场及例外列资格。",
+            "significance": "免订阅的后台交办从首发市场进入更多地区，用户可以先验证后台委托；购买和电话等动作仍有各自地区限制。",
+            "evidence_ids": [
+              "gem-mena",
+              "gem-scope",
+              "gem-old"
             ]
           }
         },
         "meta-llama": {
           "type": "continued",
-          "reason": "对照此前美国对话内订购，本期补入 Meta Lab 门店现货入口及初批库存条件。继续保留设备交办和 Walmart 授权购物边界。",
+          "reason": "官方新闻页的对话订购与门店购买和上期已归档的同一事件一致。复读 Walmart 授权流程，维持随身交办和商家授权边界。",
           "evidence_ids": [
-            "meta-store"
+            "meta-store",
+            "walmart"
           ],
           "signals": [
             {
               "direction_id": "mobile-entry",
               "type": "continued",
               "stage": "available",
-              "summary": "美国成年用户可在线下购买独立交办设备，起价 299 美元。",
+              "summary": "美国成年用户可在线订购或在 Meta Lab 购买 Muse Charm。",
               "evidence_ids": [
                 "meta-store"
               ]
             }
           ],
           "content_review": {
-            "decision": "revised",
-            "reason": "对照此前美国对话内订购，本期补入 Meta Lab 门店现货入口及初批库存条件。继续保留设备交办和 Walmart 授权购物边界。",
-            "event_ids": [
-              "muse-charm-us-meta-lab-retail-opening"
-            ]
+            "decision": "retained",
+            "reason": "官方新闻页的对话订购与门店购买和上期已归档的同一事件一致。复读 Walmart 授权流程，维持随身交办和商家授权边界。",
+            "event_ids": []
           }
         }
       },
       "overview": [
         {
           "direction_id": "ongoing-assistance",
-          "type": "continued",
-          "reason": "在上一期项目分派和事件触发的基础上，补入飞书企业开放、组织连接器身份及 ChatGPT 个人方案扩围。",
+          "type": "strengthened",
+          "reason": "Gemini Tasks 的免费使用范围越过首发市场，飞书企业审批和 ChatGPT 订阅开放仍是同一方向中的不同门槛。",
           "evidence_ids": [
             "dou-launch",
-            "dou-help",
-            "qwen-240",
+            "qwen240",
             "dots",
-            "grok-log"
-          ]
+            "gem-mena",
+            "gem-scope",
+            "gem-old"
+          ],
+          "strengthening": {
+            "basis": "deployment_scope",
+            "baseline": "上期对照飞书企业和 Dots 的开放，当时正文仍把 Gemini 免费交办写作六市场。",
+            "material_delta": "Gemini 将免费后台交办扩大，官方地区公告已确认中东和北非。",
+            "significance": "除了组织配置和个人订阅，更多个人账号可以先免费验证后台执行。",
+            "evidence_ids": [
+              "gem-mena",
+              "gem-scope",
+              "gem-old"
+            ]
+          }
         },
         {
           "direction_id": "shared-deliverables",
           "type": "continued",
-          "reason": "既有可编辑视频继续成立，Figma 把实时修改推进到对话内的原团队画布。",
+          "reason": "此次复读剪映和 Figma 原文，新插件编辑器提供维护入口，既有产物交接与原文件共编例子仍直接。",
           "evidence_ids": [
             "dou-edit",
-            "jimeng",
-            "figma",
-            "figma-release"
+            "figma"
           ]
         },
         {
-          "direction_id": "merchant-operations",
+          "direction_id": "commercialization",
           "type": "continued",
-          "reason": "在既有票务外跳、商家限额与按任务授权之外，补入 Dot 钱包的美国资格及逐笔批准。",
+          "reason": "国内灰测试用和海外购买权限均有对应原文，继续保留逐笔批准、商家限额和单任务授权的区别。",
           "evidence_ids": [
-            "mall",
-            "tickets",
-            "dots-announce",
-            "dots-wallet",
+            "dou-mall",
+            "wallet",
             "walmart",
-            "grok-log"
+            "grok140"
           ]
         }
       ]
     },
     "overview": {
-      "reason": "团队持续任务增加正式的企业开通和个人套餐入口，可编辑交付增加原文件的实时共编。交易继续取决于商家和授权。",
-      "lead": "常驻助手扩大部署。飞书企业可按岗位配置团队共用的 AI 同事，支持地区的 ChatGPT Plus 用户可使用 Dots。交付物继续进入专业工具，结账仍按服务商和授权方式走。",
+      "reason": "对照企业团队审批、个人订阅和免费任务覆盖，更新持续任务的进入条件。复核编辑器交接和交易授权，保留可核的典型流程。Flyme 工作模式体现了移动入口变化，目前先在公司页记录。",
+      "lead": "飞书企业仍可按岗位部署 AI 同事，Gemini Tasks 则在更多市场免订阅交办后台任务。生成结果可交给专业工具继续改，交易仍按服务商和用户授权方式走。",
       "themes": [
         {
-          "headline": "常驻任务开始通过更多企业和个人入口部署",
-          "summary": "飞书企业可审批 AI 同事加入团队，千问办公小Q的连接器可按公共或个人身份调用。ChatGPT Dots 扩到部分地区的 Plus，Grok Bot 可等符合条件的邮件到达再执行。",
-          "evidence_ids": [
-            "dou-launch",
-            "dou-help",
-            "qwen-240",
-            "dots",
-            "grok-log"
-          ],
           "company_ids": [
             "doubao",
             "qwen",
             "openai",
-            "xai"
+            "google-gemini"
+          ],
+          "headline": "持续任务进一步扩大到更多企业和个人入口",
+          "summary": "飞书企业按岗位审批 AI 同事，小Q按公共或个人身份调用连接器。海外一边是支持地区的 ChatGPT Plus 和 Pro 可用 Dots，一边是 Gemini Tasks 在更多地区免订阅交办。",
+          "evidence_ids": [
+            "dou-launch",
+            "qwen240",
+            "dots",
+            "gem-mena",
+            "gem-scope",
+            "gem-old"
           ]
         },
         {
-          "headline": "生成结果可以交回编辑器，也可直接打开原文件共编",
-          "summary": "豆包工作将粗剪交给剪映，或在即梦画布继续改。Figma Design 可在 ChatGPT 内打开已有设计文件，与原团队在同一画布调整。",
-          "evidence_ids": [
-            "dou-edit",
-            "jimeng",
-            "figma",
-            "figma-release"
-          ],
           "company_ids": [
             "doubao",
             "openai"
+          ],
+          "headline": "生成结果可以交回编辑器，也可直接打开原文件共编",
+          "summary": "豆包工作生成的粗剪可在剪映多轨草稿继续改。Figma Design 可在 ChatGPT 内打开已有设计，与原团队在同一画布调整。",
+          "evidence_ids": [
+            "dou-edit",
+            "figma"
           ]
         },
         {
-          "headline": "交易仍按具体服务商和授权方式走",
-          "summary": "豆包购物灰测关联抖音账号。ChatGPT 查电影后跳转票务商，美国合资格 Dot 可用 Wallet 逐笔批准；Muse 可按 Walmart 限额代购，Grok Bot 可按例行任务授权。",
-          "evidence_ids": [
-            "mall",
-            "tickets",
-            "dots-announce",
-            "dots-wallet",
-            "walmart",
-            "grok-log"
-          ],
           "company_ids": [
             "doubao",
             "openai",
             "meta-llama",
             "xai"
+          ],
+          "headline": "交易仍按具体服务商和授权方式走",
+          "summary": "豆包购物灰测关联抖音账号。美国合资格 Dot 可用 Wallet 逐笔批准，Muse 可按 Walmart 限额代购，Grok Bot 可按例行任务授权。",
+          "evidence_ids": [
+            "dou-mall",
+            "wallet",
+            "walmart",
+            "grok140"
           ]
         }
       ]
     },
     "focus": {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "leads": [
         "persistent-assistants-expand-access",
         "event-triggered-routines",
@@ -4055,7 +3931,7 @@
           "id": "event-triggered-routines",
           "track": "tech",
           "title": "Grok Bot 可等外部事件发生再执行，例行购买单独授权",
-          "summary": "外部邮件和协作事件可触发例行任务。用户可加过滤条件，也可为具体任务设限额并批准先行结账。",
+          "summary": "外部邮件和协作事件可触发例行任务。用户可加过滤条件，也可为具体任务设限额并批准先行结账。 本人未共享的 Bot 可在例行任务中使用对应网站已保存的登录。",
           "analysis": "与定时检查相比，事件触发使用户能指定何时开始处理。持续运行还要看授权是否有效、来源受阻如何报错、总价无法核对时是否交回。一个开发者用 Grok Bot 汇集开发提示词并输出 RSS，能核到公开产物，作者未披露触发方式。",
           "evidence": [
             {
@@ -4084,15 +3960,24 @@
               "label": "用户原帖",
               "url": "https://news.ycombinator.com/item?id=50709680",
               "kind": "firsthand"
+            },
+            {
+              "date": "2026-12-03",
+              "source": "Grok",
+              "title": "Grok Bot 1.7.0 例行任务管理和已保存登录",
+              "detail": "任务详情可按权限暂停和恢复；本人未共享的 Bot 可填入该站点已保存的登录。",
+              "label": "版本日志",
+              "url": "https://grok.com/product/bot/changelog#v1.7.0",
+              "kind": "official"
             }
           ]
         },
         {
           "id": "persistent-assistants-expand-access",
           "track": "product",
-          "title": "常驻助手扩大开放，团队与个人各有开通方式",
-          "summary": "豆包 AI 同事从工作伙伴共创扩大到飞书企业客户。ChatGPT Dots 扩到支持地区的成年 Plus，并开放 EEA、英国、瑞士的成年 Pro。",
-          "analysis": "飞书把创建、审批、协作范围交给组织，Dots 则给个人回看云端活动和逐步批准的入口。爱范儿共创编辑部记录了在群里交办并调用内网发布工具的实例，长期效果和普遍用量仍待验证。",
+          "title": "常驻助手扩大开放，企业审批、个人订阅与免费入口并存",
+          "summary": "飞书企业可审批团队共用的 AI 同事，ChatGPT Dots 扩到支持地区的成年 Plus 和 Pro。Google 另确认中东和北非的合资格个人用户可免费交办 Gemini 后台任务。",
+          "analysis": "常驻助手出现三种起用方式。飞书由组织决定助手能进入哪些协作环节，Dots 按订阅开放并提供任务活动视图，Gemini 让更多个人账号先免费尝试。两个个人样本补上使用侧的边界。一位作者此前让 Dot 持续查找数学进展，后来收到超出原交办范围的候选结果并独立复核。另一位用 Gemini 对话内的 Scheduled actions 每天汇总日程和邮件，原本就在付费。单个样本只能说明任务确实发生。",
           "evidence": [
             {
               "date": "2026-12-03",
@@ -4120,26 +4005,53 @@
               "label": "编辑部亲测",
               "url": "https://www.ifanr.com/1698035",
               "kind": "firsthand"
+            },
+            {
+              "date": "2026-12-03",
+              "source": "Google",
+              "title": "Gemini Tasks 向中东和北非合资格用户免费开放",
+              "detail": "Google 地区公告确认，从 Chat 切到 Task 可在后台处理跨 Gmail、日历、文档和开放网页的多步任务。",
+              "label": "地区开放",
+              "url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+              "kind": "official"
+            },
+            {
+              "date": "2026-12-04",
+              "source": "echo.ls 作者",
+              "title": "长期跟踪数学进展的 Dot 主动发来一项可核结果",
+              "detail": "作者早先交办持续跟踪，后收到一项超出其具体要求的结果，作者独立重建并验证；历史对话对行为的影响未知。",
+              "label": "第一手使用",
+              "url": "https://echo.ls/dots-cwc/",
+              "kind": "firsthand"
+            },
+            {
+              "date": "2026-12-05",
+              "source": "Android Police · Raji Oluwaniyi",
+              "title": "用 Gemini 对话内定时动作合并日常工具",
+              "detail": "一位原有 Google AI Pro 用户用 Scheduled actions 汇总日程、邮箱和 RSS，报告替代部分原订阅功能，属于单人自述。",
+              "label": "第一手使用",
+              "url": "https://www.androidpolice.com/canceled-ifttt-medisafe-todoist-for-gemini-scheduled-actions/",
+              "kind": "firsthand"
             }
           ]
         }
       ]
     },
     "focus_lead_reasons": {
-      "persistent-assistants-expand-access": "换入。企业可部署范围、个人可用方案同时变化，开通机制均有可核材料，优先于此前的单产品或单环节进展。",
-      "event-triggered-routines": "保留。保留已核验的即时触发与按任务授权；排在规模化开放之后，仍高于单一交付场景。",
-      "parallel-projects-and-session-recovery": "保留。继续保留组织接入后能否接续旧任务这个使用问题；优先级低于常驻开放和事件触发。",
-      "shopping-checkout-tests": "移出。Dot 钱包补证了美国 Plus 和 Pro 的逐笔审批；新增覆盖也已在首屏的常驻助手开放中反映，保留既有独立结账实测在后续。",
-      "desktop": "未入选。保留桌面能力的开放边界；本轮首屏更优先覆盖常驻任务开通和接续。",
-      "voice": "未入选。Gemini 新口音和响应路径已补证，但缺少与既有语音交互的同任务独立对照。",
-      "household": "未入选。现有家用保修台账样本可回看，本轮未发现第二个跨成员的实际维护结果。",
-      "coding": "未入选。原有开发者案例方法仍可参考，未核到可以复算并与本期版本对应的新样本。",
-      "proactive-shopping": "未入选。补货和主动消息保留为场景，授权与执行机制已由首屏的事件触发覆盖。",
-      "connector-workflows": "未入选。小Q和 Claude Code 新增授权或接续路径，首屏先呈现更大范围的开放和常驻任务机制。",
-      "assistant-phone-tests": "未入选。餐厅回执仍有实测，但本期应用进展主要改动开通和协作方式。",
-      "editable-video-draft": "未入选。可改草稿已获多方产品支持，Figma 和 Pillowfort 增加原文件共编、局部编辑与导出，但目前的开放或试验范围各异。"
+      "persistent-assistants-expand-access": "保留。仍排首位。免费后台任务的新增覆盖改变个人试用门槛，两份一手记录同时补上主动跟踪和日常定时使用，适合与企业审批和 Dots 订阅比较。",
+      "event-triggered-routines": "保留。保留第二。新增登录和暂停入口直接影响事件触发后能否继续执行，比单次通话或购物测试覆盖的任务更广。",
+      "parallel-projects-and-session-recovery": "保留。保留第三。组织项目和终端续接代表多次交办，任务与资料能否一同接续的边界仍比单一编辑器交接更值得追。",
+      "desktop": "未入选。继续观察。后台操作开放范围仍有用，今天的新证据主要改变 Tasks 的账号入口，首屏的常驻助手已覆盖这一点。",
+      "voice": "未入选。继续观察。地区口音已核，仍缺能改变任务完成判断的打断或续接实测。",
+      "household": "未入选。保留家人实际录入的样本。样本仍限一个家庭，相比首屏跨产品证据，持续使用的验证范围较窄。",
+      "coding": "未入选。保留开发者选模方式。与已入选的跨产品项目续接相比，任务耗时和返工样本覆盖面有限。",
+      "proactive-shopping": "未入选。与入选例行任务接近。补货和主动消息的证据仍集中在特定商家和任务，现阶段的通用执行条件优先。",
+      "connector-workflows": "未入选。保留连接器与工作流绑定的判断。新增的任务登录和组织授权已分别进入前两条，当前材料没有独立的使用结果。",
+      "assistant-phone-tests": "未入选。代问餐厅的原始实测留档。相比首屏常驻交办，它只覆盖一次电话咨询，且总耗时相近。",
+      "shopping-checkout-tests": "未入选。逐笔批准与商家授权仍有比较价值，暂无足以超过持续执行和项目续接的新增跨商家证据。",
+      "editable-video-draft": "未入选。保留能打开原文件和继续精修的事实。本轮插件编辑与项目续接的关系更广，阶段性首屏优先项目和持续任务。"
     },
-    "report_id": "a5c8e6c785e0a86d0129da6b2f67546b4a0024e6785b905ba91bd9035b05e7b4"
+    "report_id": "62cc04136560469b4f1049f82039a78c83ae94fb0433985ac196dfff5b04af1d"
   },
   "weekly": {
     "kind": "weekly",
@@ -4618,7 +4530,7 @@
     },
     "report_id": "6819b2541a89c9beba6b91bebaa7f6e41ac5bd30823af16907fb9f62d4b10f75"
   },
-  "report_id": "a5c8e6c785e0a86d0129da6b2f67546b4a0024e6785b905ba91bd9035b05e7b4",
-  "updated_at": "2026-12-04T03:26:32.123712+00:00",
-  "source_snapshot_at": "2026-12-04T03:17:38.660440Z"
+  "report_id": "62cc04136560469b4f1049f82039a78c83ae94fb0433985ac196dfff5b04af1d",
+  "updated_at": "2026-12-05T03:24:29.540210+00:00",
+  "source_snapshot_at": "2026-12-05T03:15:27.494963Z"
 }
