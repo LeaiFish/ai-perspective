@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "generated_at": "2026-12-04T19:48:06.764796Z",
+  "generated_at": "2026-12-04T23:58:48.896482Z",
   "daily_dates": [
     "2026-11-30",
     "2026-12-01",
@@ -13,46 +13,46 @@
     "2026-12-04",
     "2026-12-05"
   ],
-  "story_count": 1863,
-  "unique_story_count": 1637,
+  "story_count": 1856,
+  "unique_story_count": 1675,
   "counts": {
     "by_company_topic": {
-      "anthropic": 281,
+      "anthropic": 275,
       "apple": 21,
-      "cursor": 23,
-      "deepseek": 25,
+      "cursor": 22,
+      "deepseek": 23,
       "doubao": 23,
       "google-gemini": 150,
       "huggingface": 31,
       "hunyuan": 10,
-      "kimi": 16,
+      "kimi": 17,
       "meta-llama": 6,
       "microsoft": 20,
-      "minimax": 23,
-      "nvidia": 77,
-      "openai": 232,
+      "minimax": 21,
+      "nvidia": 72,
+      "openai": 229,
       "openrouter": 27,
-      "perplexity": 4,
+      "perplexity": 5,
       "qwen": 38,
-      "xai": 39,
+      "xai": 38,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 332,
+      "agent-ecosystem": 320,
       "monetization": 57,
-      "product-entry": 52,
+      "product-entry": 51,
       "workplace": 67
     },
     "by_importance_label": {
-      "值得关注": 1481,
-      "多源热议": 36,
+      "值得关注": 1485,
+      "多源热议": 35,
       "官方更新": 141,
-      "行业动态": 205
+      "行业动态": 195
     },
     "by_source_count_bucket": {
-      "1": 1762,
-      "2": 65,
-      "3+": 36
+      "1": 1753,
+      "2": 68,
+      "3+": 35
     }
   },
   "top_stories": [
@@ -74,7 +74,7 @@
       "story_id": "story_2e8b8dd0c797",
       "title": "Multiverse Computing 发布紧凑型机器人模型 Ash-Droid 与 Ash-Libero / Ash: a leading Physical AI model built for the edge",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "importance_score": 0.8742,
+      "importance_score": 0.8643,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-05",
@@ -98,6 +98,21 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d693488d2fd6",
+      "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "importance_score": 0.8486,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-05",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_f4feb45302ef",
       "title": "Tether AI Research 发布 VisionPsy2 系列 sub-1B 端侧多模态模型 / VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
@@ -109,6 +124,21 @@
         "huggingface"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_6823ca6b5e4f",
+      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "importance_score": 0.8442,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-05",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
     },
     {
       "story_id": "story_88467ca27c09",
@@ -154,19 +184,6 @@
       ]
     },
     {
-      "story_id": "story_8a6a6f3c1aee",
-      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise / Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "importance_score": 0.8424,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-05",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_08b13831b2dc",
       "title": "Codex CLI 0.174.0",
       "url": "https://developers.openai.com/codex/changelog",
@@ -174,6 +191,19 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-04",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8a6a6f3c1aee",
+      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise / Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "importance_score": 0.8324,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-05",
       "company_topics": [
         "openai"
       ],
@@ -202,19 +232,6 @@
       "archive_date": "2026-12-01",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_d18999ea5aac",
-      "title": "合作伙伴如何在 Azure Databricks 上使用 Lakebase Postgres 分支 / How partners use Lakebase Postgres branching on Azure Databricks",
-      "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
-      "importance_score": 0.8294,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-05",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_a714eb25c18c",
@@ -404,6 +421,19 @@
       ]
     },
     {
+      "story_id": "story_d18999ea5aac",
+      "title": "合作伙伴如何在 Azure Databricks 上使用 Lakebase Postgres 分支 / How partners use Lakebase Postgres branching on Azure Databricks",
+      "url": "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks",
+      "importance_score": 0.8191,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-05",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_cfb68dc83f58",
       "title": "NVIDIA 开源失败分析工具 AutoFA，用自顶向下分类加自底向上发现解释模型为何失败 / AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
@@ -582,35 +612,6 @@
       ],
       "lens_topics": [
         "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_d45fc061eee4",
-      "title": "对前沿情报的需求 / The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "importance_score": 0.8116,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-03",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a2d44ec5bb33",
-      "title": "将 Azure DevOps、Trello、Cypress 等连接到 Copilot / Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-      "importance_score": 0.8116,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-04",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
       ]
     }
   ]
