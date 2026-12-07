@@ -4,70 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-07T17:28:17.452797Z",
+  "generated_at": "2026-12-07T20:11:22.649338Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08"
   ],
-  "story_count": 912,
-  "unique_story_count": 769,
+  "story_count": 939,
+  "unique_story_count": 810,
   "counts": {
     "by_company_topic": {
-      "anthropic": 150,
+      "anthropic": 151,
       "apple": 11,
       "cursor": 5,
-      "deepseek": 15,
+      "deepseek": 14,
       "doubao": 8,
-      "google-gemini": 54,
-      "huggingface": 9,
+      "google-gemini": 57,
+      "huggingface": 10,
       "hunyuan": 2,
       "kimi": 6,
       "meta-llama": 5,
-      "microsoft": 11,
-      "minimax": 21,
-      "nvidia": 43,
-      "openai": 126,
+      "microsoft": 12,
+      "minimax": 22,
+      "nvidia": 45,
+      "openai": 129,
       "openrouter": 15,
       "perplexity": 4,
-      "qwen": 15,
+      "qwen": 16,
       "xai": 18
     },
     "by_lens_topic": {
-      "agent-ecosystem": 160,
-      "monetization": 23,
-      "product-entry": 21,
-      "workplace": 21
+      "agent-ecosystem": 166,
+      "monetization": 22,
+      "product-entry": 22,
+      "workplace": 24
     },
     "by_importance_label": {
-      "值得关注": 746,
+      "值得关注": 768,
       "多源热议": 33,
-      "官方更新": 69,
-      "行业动态": 64
+      "官方更新": 70,
+      "行业动态": 68
     },
     "by_source_count_bucket": {
-      "1": 848,
+      "1": 875,
       "2": 31,
       "3+": 33
     }
   },
   "top_stories": [
-    {
-      "story_id": "story_4b04e1b1e3ca",
-      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "importance_score": 0.8505,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "anthropic",
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
     {
       "story_id": "story_1190af39f964",
       "title": "Cursor 云端智能体支持多人协作，@Build 可在 Slack、Teams、Linear、GitHub 和 Jira 中引导 / Multiplayer Agents Everywhere you Work",
@@ -85,18 +68,20 @@
       ]
     },
     {
-      "story_id": "story_148c45039ad9",
-      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-      "importance_score": 0.8352,
+      "story_id": "story_4b04e1b1e3ca",
+      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "importance_score": 0.8437,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-08",
       "company_topics": [
-        "meta-llama"
+        "anthropic",
+        "microsoft"
       ],
       "lens_topics": [
-        "agent-ecosystem"
+        "agent-ecosystem",
+        "workplace"
       ]
     },
     {
@@ -111,6 +96,21 @@
         "deepseek",
         "anthropic",
         "openrouter"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_148c45039ad9",
+      "title": "来认识一下 Muse：您的个人人工智能代理，现已登陆欧盟 / Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "importance_score": 0.8286,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "meta-llama"
       ],
       "lens_topics": [
         "agent-ecosystem"
@@ -152,19 +152,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_07ebae15ecb9",
-      "title": "Hugging Face 团队分享为开源模型训练 harness 适配器的完整方法与实测数据 / Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "importance_score": 0.8199,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_c6d0fec25e92",
       "title": "OpenRouter 实测 28 个视频生成 API 价格，HeyGen 促销价每秒低至 $0.01 / AI Video Generation API Pricing per Second: 28 Models Compared",
       "url": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing",
@@ -181,20 +168,17 @@
       ]
     },
     {
-      "story_id": "story_6cf7807d0a04",
-      "title": "Multiplayer Agents Everywhere you Work",
-      "url": "https://cursor.com/changelog/multiplayer-slack",
-      "importance_score": 0.8119,
+      "story_id": "story_07ebae15ecb9",
+      "title": "Hugging Face 团队分享为开源模型训练 harness 适配器的完整方法与实测数据 / Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "importance_score": 0.8145,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-08",
       "company_topics": [
-        "cursor"
+        "huggingface"
       ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
+      "lens_topics": []
     },
     {
       "story_id": "story_e12f96f29fed",
@@ -210,10 +194,26 @@
       ]
     },
     {
+      "story_id": "story_6cf7807d0a04",
+      "title": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "importance_score": 0.8065,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "cursor"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_354e2ec239fa",
       "title": "Rubrics as Privileged Information for Open-Ended Generation",
       "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
-      "importance_score": 0.8039,
+      "importance_score": 0.7985,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-08",
@@ -226,7 +226,7 @@
       "story_id": "story_323186b6bf1b",
       "title": "法官拒绝封存 ChatGPT 对话记录后，OpenAI 申请驳回校园枪击相关诉讼 / OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-      "importance_score": 0.8023,
+      "importance_score": 0.7955,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-08",
