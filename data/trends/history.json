@@ -1,6 +1,6 @@
 {
   "schema": "radar_trend_history_v1",
-  "latest_report_id": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
+  "latest_report_id": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
   "directions": {
     "ongoing-assistance": "持续任务与主动跟进",
     "shared-deliverables": "成果修改、分享与维护",
@@ -2730,6 +2730,83 @@
           "type": "continued"
         }
       ]
+    },
+    {
+      "report_id": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
+      "kind": "daily",
+      "generated_at": "2026-12-07T03:17:54.626191+00:00",
+      "period_start": "2026-12-06T03:07:33.891251Z",
+      "period_end": "2026-12-07T03:07:33.891251Z",
+      "path": "trends/daily/2026-12-07.json",
+      "companies": {
+        "doubao": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": [
+            "commercialization",
+            "mobile-entry"
+          ]
+        },
+        "qwen": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": [
+            "shared-deliverables"
+          ]
+        },
+        "hunyuan": {
+          "type": "continued",
+          "changed": false,
+          "direction_ids": []
+        },
+        "openai": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": [
+            "merchant-operations"
+          ]
+        },
+        "anthropic": {
+          "type": "continued",
+          "changed": false,
+          "direction_ids": []
+        },
+        "xai": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": [
+            "shared-deliverables"
+          ]
+        },
+        "google-gemini": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": [
+            "ongoing-assistance"
+          ]
+        },
+        "meta-llama": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": [
+            "mobile-entry"
+          ]
+        }
+      },
+      "overview": [
+        {
+          "direction_id": "ongoing-assistance",
+          "type": "continued"
+        },
+        {
+          "direction_id": "shared-deliverables",
+          "type": "continued"
+        },
+        {
+          "direction_id": "merchant-operations",
+          "type": "continued"
+        }
+      ]
     }
   ],
   "latest_signals": {
@@ -2739,7 +2816,7 @@
       "xai": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
       "doubao": "a49c945e3013a16ba97c9f9c0ba969ab0ec07c66a14ce533a15e57f20a5ea953",
       "qwen": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
-      "google-gemini": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
+      "google-gemini": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
       "meta-llama": "fc7053bd67cbcc4af4b9799ff89263cd9698db4d533848b29b61d6ee62c06dec"
     },
     "shared-deliverables": {
@@ -2747,15 +2824,15 @@
       "hunyuan": "8259152fafebebf0cd33c598ccc4a308ac7264118e953a93b34a28978e3f653d",
       "openai": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
       "anthropic": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
-      "xai": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
+      "xai": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
       "meta-llama": "14c5a6c0aac61000480cb589179ac0bfb42ca02ffbad9de3b7a9743f3a68c95b",
       "google-gemini": "a5c8e6c785e0a86d0129da6b2f67546b4a0024e6785b905ba91bd9035b05e7b4",
-      "qwen": "8259152fafebebf0cd33c598ccc4a308ac7264118e953a93b34a28978e3f653d"
+      "qwen": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a"
     },
     "merchant-operations": {
       "qwen": "4198725528cd0658d45022451e9d11386e32d7eb23bb3525f139ce8ad17a9eca",
       "meta-llama": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
-      "openai": "a5c8e6c785e0a86d0129da6b2f67546b4a0024e6785b905ba91bd9035b05e7b4",
+      "openai": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
       "google-gemini": "c0bb1956483f94f948d39ba291da15cf88651effb3b9da49ea184b051b65114c",
       "xai": "a5c8e6c785e0a86d0129da6b2f67546b4a0024e6785b905ba91bd9035b05e7b4",
       "doubao": "8259152fafebebf0cd33c598ccc4a308ac7264118e953a93b34a28978e3f653d"
@@ -2771,11 +2848,11 @@
     },
     "mobile-entry": {
       "qwen": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
-      "meta-llama": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
+      "meta-llama": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
       "openai": "9194d60527f41fb5ac4df3b51430373a9b54cea7fbb4c56ddad88ce00b2907e5",
       "google-gemini": "a5c8e6c785e0a86d0129da6b2f67546b4a0024e6785b905ba91bd9035b05e7b4",
       "hunyuan": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178",
-      "doubao": "f6fa161bd872beb8f7d8541bc7bd28356335df7f6d0fff222d5dc572f7d962ce",
+      "doubao": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
       "xai": "c17723a08ffb2ae569eb8578b3ee9dd96b5a053c4407773bbf7de19595bcd178"
     },
     "enterprise-rollout": {
@@ -2787,7 +2864,7 @@
     },
     "commercialization": {
       "openai": "8259152fafebebf0cd33c598ccc4a308ac7264118e953a93b34a28978e3f653d",
-      "doubao": "8baf69b512b8fadf814432f2cfce902b053995c246d26fcbc3f77d0d2444a966",
+      "doubao": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
       "qwen": "f6fa161bd872beb8f7d8541bc7bd28356335df7f6d0fff222d5dc572f7d962ce"
     }
   }

@@ -1,0 +1,102 @@
+{
+  "report_id": "631d49e4a1a4294a18455ae54c9e996a1446533fec5ac1f138472df7546b280a",
+  "period_end": "2026-12-07T03:07:33.891251Z",
+  "judgments": [
+    {
+      "id": "persistent-assistants-expand-access",
+      "title": "常驻助手扩大开放，企业审批、个人订阅与免费入口并存",
+      "status": "保留",
+      "previous_rank": 1,
+      "current_rank": 1,
+      "reason": "保留首位。两条新的边界是企业能按助手控额，以及巴西用户换到 WhatsApp 仍能接续记忆，影响范围跨四家。"
+    },
+    {
+      "id": "internal-agent-usage-and-permissions",
+      "title": "团队共用助手，需要区分谁执行、谁批准、谁担责",
+      "status": "保留",
+      "previous_rank": 3,
+      "current_rank": 2,
+      "reason": "升到第二。共享入口中新补齐的运行身份和成员审批影响团队如何交接，叠加 Sierra 已有的实际部署证据。"
+    },
+    {
+      "id": "parallel-projects-and-session-recovery",
+      "title": "并行项目上线后，换端和迁移时也要接得回原任务",
+      "status": "保留",
+      "previous_rank": 2,
+      "current_rank": 3,
+      "reason": "保留首屏，移至第三。定时任务的会话策略新增了明确流程，影响单个任务上下文，覆盖小于团队权限变化。"
+    },
+    {
+      "id": "voice",
+      "title": "语音助手处理任务时，也能继续和人说话",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "保留后排。语音打开方式和换设备都在推进，当前更明确的实际体验集中于 Charm 新条。"
+    },
+    {
+      "id": "household",
+      "title": "家庭用 AI 做起保修台账和账单工具，留下的是能直接用的版本",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "家庭工具已做出可用产物，今天没有相同条件下的持续交付证据，优先级低于 Sierra 的持续使用。"
+    },
+    {
+      "id": "proactive-shopping",
+      "title": "小豆可反馈主动消息，Grok Bot 可跟踪补货",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "主动消息仍有产品意义，本轮补录的是触达入口和任务接续，未核到新的监控交付回执。"
+    },
+    {
+      "id": "connector-workflows",
+      "title": "连接器除了提供工具，也开始附带工作流程",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "连接器组合仍具价值，今天更明确的是共享后台如何区分成员授权和输出受众。"
+    },
+    {
+      "id": "assistant-phone-tests",
+      "title": "两款助手都能代问餐厅排队，并留下回执",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "餐厅电话案例仍支持实际流程，本轮没有号码切换或新增服务方的同条件实测。"
+    },
+    {
+      "id": "shopping-checkout-tests",
+      "title": "代购能走到付款，取决于商家的授权与结账方式",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "韩国补充了回商家付款的流程条件。现有实测支撑其他地区的结账边界，本轮没有新增完成订单的独立实测。"
+    },
+    {
+      "id": "editable-video-draft",
+      "title": "AI 生成草稿可以继续修改，部分工具直接打开原文件",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "剪映和 Figma 继续证明文件可接着改，今天新增证据更靠前，发生在执行中的指令接续。"
+    },
+    {
+      "id": "event-triggered-routines",
+      "title": "Grok Bot 可等外部事件发生再执行，例行购买单独授权",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "定时上下文变化已进入项目接续条，触发条件和例行付款本轮沿用既有证据。"
+    },
+    {
+      "id": "wearable-agent-task-access",
+      "title": "随身语音入口能省掉掏手机，也可能与手表重复",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "新收录两条自报，能解释个体是否保留设备。使用时间短，暂排在基于明确权限条件的判断后。"
+    }
+  ]
+}
