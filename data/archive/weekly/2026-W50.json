@@ -4,52 +4,70 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-07T12:03:26.828556Z",
+  "generated_at": "2026-12-07T17:28:17.452797Z",
   "daily_dates": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
-  "story_count": 704,
-  "unique_story_count": 704,
+  "story_count": 912,
+  "unique_story_count": 769,
   "counts": {
     "by_company_topic": {
-      "anthropic": 121,
-      "apple": 6,
-      "cursor": 3,
-      "deepseek": 11,
-      "doubao": 5,
-      "google-gemini": 46,
-      "huggingface": 7,
+      "anthropic": 150,
+      "apple": 11,
+      "cursor": 5,
+      "deepseek": 15,
+      "doubao": 8,
+      "google-gemini": 54,
+      "huggingface": 9,
       "hunyuan": 2,
-      "kimi": 5,
-      "meta-llama": 2,
-      "microsoft": 9,
-      "minimax": 17,
-      "nvidia": 31,
-      "openai": 101,
-      "openrouter": 12,
-      "perplexity": 3,
+      "kimi": 6,
+      "meta-llama": 5,
+      "microsoft": 11,
+      "minimax": 21,
+      "nvidia": 43,
+      "openai": 126,
+      "openrouter": 15,
+      "perplexity": 4,
       "qwen": 15,
-      "xai": 13
+      "xai": 18
     },
     "by_lens_topic": {
-      "agent-ecosystem": 113,
-      "monetization": 19,
-      "product-entry": 19,
-      "workplace": 17
+      "agent-ecosystem": 160,
+      "monetization": 23,
+      "product-entry": 21,
+      "workplace": 21
     },
     "by_importance_label": {
-      "值得关注": 588,
-      "多源热议": 28,
-      "官方更新": 54,
-      "行业动态": 34
+      "值得关注": 746,
+      "多源热议": 33,
+      "官方更新": 69,
+      "行业动态": 64
     },
     "by_source_count_bucket": {
-      "1": 648,
-      "2": 28,
-      "3+": 28
+      "1": 848,
+      "2": 31,
+      "3+": 33
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_4b04e1b1e3ca",
+      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "importance_score": 0.8505,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "anthropic",
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
     {
       "story_id": "story_1190af39f964",
       "title": "Cursor 云端智能体支持多人协作，@Build 可在 Slack、Teams、Linear、GitHub 和 Jira 中引导 / Multiplayer Agents Everywhere you Work",
@@ -64,6 +82,21 @@
       "lens_topics": [
         "agent-ecosystem",
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_148c45039ad9",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "importance_score": 0.8352,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
@@ -119,6 +152,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_07ebae15ecb9",
+      "title": "Hugging Face 团队分享为开源模型训练 harness 适配器的完整方法与实测数据 / Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "importance_score": 0.8199,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c6d0fec25e92",
       "title": "OpenRouter 实测 28 个视频生成 API 价格，HeyGen 促销价每秒低至 $0.01 / AI Video Generation API Pricing per Second: 28 Models Compared",
       "url": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing",
@@ -135,6 +181,22 @@
       ]
     },
     {
+      "story_id": "story_6cf7807d0a04",
+      "title": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "importance_score": 0.8119,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "cursor"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_e12f96f29fed",
       "title": "代理商票务系统有效性不合理 / The unreasonable effectiveness of ticketing systems for agents",
       "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
@@ -146,6 +208,32 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_354e2ec239fa",
+      "title": "Rubrics as Privileged Information for Open-Ended Generation",
+      "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+      "importance_score": 0.8039,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "apple"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_323186b6bf1b",
+      "title": "法官拒绝封存 ChatGPT 对话记录后，OpenAI 申请驳回校园枪击相关诉讼 / OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "importance_score": 0.8023,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_3c66cd4e8f1b",
@@ -469,85 +557,6 @@
       "company_topics": [
         "anthropic"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_95436d88c18c",
-      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频 / here it is. was so short so couldn’t get into open-source AI and other important topics but it was fun",
-      "url": "https://x.com/ClementDelangue/status/2129624519023469036",
-      "importance_score": 0.7546,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "nvidia",
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b75c8c8040e1",
-      "title": "MiniMax 研究：财务期末考试 — Frontier AI 能否经受住 MD 的最终签字？ / MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?",
-      "url": "https://www.minimax.io/blog/finance-last-exam",
-      "importance_score": 0.7539,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "minimax"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_bcb5a3d36f1b",
-      "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-      "url": "https://www.ithome.com/1/037/798.htm",
-      "importance_score": 0.7516,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9b36bb47647c",
-      "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
-      "url": "https://www.aibase.com/news/32732",
-      "importance_score": 0.7487,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "kimi"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1c7f30b9321a",
-      "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
-      "url": "https://www.aibase.com/news/32733",
-      "importance_score": 0.7487,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5ad05afee2d7",
-      "title": "何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-06-ai-deep-signals-weekly-2026-w49",
-      "importance_score": 0.7466,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
       "lens_topics": []
     }
   ]
