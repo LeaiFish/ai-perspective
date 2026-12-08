@@ -4,53 +4,80 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-08T13:40:51.568723Z",
+  "generated_at": "2026-12-08T17:05:55.264085Z",
   "daily_dates": [
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
-  "story_count": 937,
-  "unique_story_count": 937,
+  "story_count": 1184,
+  "unique_story_count": 992,
   "counts": {
     "by_company_topic": {
-      "anthropic": 152,
+      "anthropic": 186,
       "apple": 6,
       "cursor": 3,
-      "deepseek": 13,
-      "doubao": 7,
-      "google-gemini": 58,
-      "huggingface": 12,
+      "deepseek": 16,
+      "doubao": 9,
+      "google-gemini": 77,
+      "huggingface": 16,
       "hunyuan": 2,
-      "kimi": 7,
-      "meta-llama": 5,
-      "microsoft": 12,
-      "minimax": 20,
-      "nvidia": 44,
-      "openai": 132,
-      "openrouter": 16,
-      "perplexity": 5,
-      "qwen": 17,
-      "xai": 23
+      "kimi": 10,
+      "meta-llama": 7,
+      "microsoft": 14,
+      "minimax": 23,
+      "nvidia": 56,
+      "openai": 159,
+      "openrouter": 24,
+      "perplexity": 8,
+      "qwen": 18,
+      "xai": 33
     },
     "by_lens_topic": {
-      "agent-ecosystem": 167,
-      "monetization": 23,
-      "product-entry": 25,
-      "workplace": 25
+      "agent-ecosystem": 220,
+      "monetization": 28,
+      "product-entry": 32,
+      "workplace": 31
     },
     "by_importance_label": {
-      "值得关注": 772,
+      "值得关注": 958,
       "多源热议": 28,
-      "官方更新": 67,
-      "行业动态": 70
+      "官方更新": 83,
+      "行业动态": 115
     },
     "by_source_count_bucket": {
-      "1": 873,
-      "2": 36,
+      "1": 1112,
+      "2": 44,
       "3+": 28
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_71c5f0172b0b",
+      "title": "使用 Gemini Notebook 创作漫画。 / Create comics with Gemini Notebook.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
+      "importance_score": 0.8517,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4ea39fc168a6",
+      "title": "隆重推出 Nano Banana 3 和 Gemini 全新图像体验 / Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
+      "importance_score": 0.8517,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
     {
       "story_id": "story_1190af39f964",
       "title": "Cursor 云端智能体支持多人协作，@Build 可在 Slack、Teams、Linear、GitHub 和 Jira 中引导 / Multiplayer Agents Everywhere you Work",
@@ -81,6 +108,58 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_d42e29bddf97",
+      "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "importance_score": 0.8437,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "product-entry"
+      ]
+    },
+    {
+      "story_id": "story_c4767f1965ca",
+      "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "importance_score": 0.8437,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_0839018ac5e2",
+      "title": "Building Persistent Agents",
+      "url": "https://www.langchain.com/blog/building-persistent-agents",
+      "importance_score": 0.8437,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_17e37fabb18d",
+      "title": "物理世界自动化的 10 个基本节点 / 10 Essential Nodes for Automating the Physical World",
+      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world",
+      "importance_score": 0.8325,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_5a1b9b72071c",
@@ -257,6 +336,19 @@
       ]
     },
     {
+      "story_id": "story_6b8772f3ce77",
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制 / Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "importance_score": 0.7966,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_148c45039ad9",
       "title": "来认识一下 Muse：您的个人人工智能代理，现已登陆欧盟 / Meet Muse: Your Personal AI Agent, Now in the EU",
       "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
@@ -310,6 +402,17 @@
         "openai",
         "anthropic"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c32cec4695d7",
+      "title": "Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools / Bringing Nano Banana 3 to Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
+      "importance_score": 0.7673,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -467,102 +570,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_63aacefe4e22",
-      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-      "url": "https://www.aibase.com/news/32772",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "kimi"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_6385d49deb5a",
-      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-      "url": "https://www.aibase.com/news/32777",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6296b97f7144",
-      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-      "url": "https://www.aibase.com/news/32770",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e637aae87f35",
-      "title": "表情表：如何用AI制作人物表情表 / Expression Sheet: How to Make a Character Expression Sheet With AI",
-      "url": "https://lumalabs.ai/news/expression-sheet",
-      "importance_score": 0.763,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6ac6957815ea",
-      "title": "创意运营：它是什么以及内部团队如何利用人工智能来运行它 / Creative Operations: What It Is and How In-House Teams Run It With AI",
-      "url": "https://lumalabs.ai/news/creative-operations",
-      "importance_score": 0.7626,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_fcd735d7a37d",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "url": "https://www.aibase.com/news/32745",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e5c1ee5b95ec",
-      "title": "创意简介模板：设计团队如何向人们和人工智能介绍简介 / Creative Brief Template: How Design Teams Brief People and AI",
-      "url": "https://lumalabs.ai/news/creative-brief-template",
-      "importance_score": 0.7621,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d0f2fef62216",
-      "title": "剪映插件上线豆包工作一周，使用次数破千万",
-      "url": "https://www.aibase.com/news/32734",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "doubao"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }
