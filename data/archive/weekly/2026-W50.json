@@ -4,50 +4,50 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-08T05:44:09.742511Z",
+  "generated_at": "2026-12-08T11:54:48.680839Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08"
   ],
-  "story_count": 936,
-  "unique_story_count": 867,
+  "story_count": 932,
+  "unique_story_count": 930,
   "counts": {
     "by_company_topic": {
-      "anthropic": 152,
-      "apple": 8,
+      "anthropic": 150,
+      "apple": 7,
       "cursor": 4,
       "deepseek": 13,
-      "doubao": 9,
-      "google-gemini": 60,
-      "huggingface": 11,
+      "doubao": 8,
+      "google-gemini": 58,
+      "huggingface": 12,
       "hunyuan": 2,
-      "kimi": 5,
+      "kimi": 7,
       "meta-llama": 6,
       "microsoft": 12,
       "minimax": 20,
-      "nvidia": 46,
-      "openai": 131,
+      "nvidia": 44,
+      "openai": 129,
       "openrouter": 16,
       "perplexity": 4,
       "qwen": 17,
-      "xai": 20
+      "xai": 24
     },
     "by_lens_topic": {
-      "agent-ecosystem": 163,
-      "monetization": 21,
+      "agent-ecosystem": 165,
+      "monetization": 22,
       "product-entry": 25,
       "workplace": 25
     },
     "by_importance_label": {
-      "值得关注": 774,
-      "多源热议": 31,
-      "官方更新": 63,
-      "行业动态": 68
+      "值得关注": 769,
+      "多源热议": 29,
+      "官方更新": 65,
+      "行业动态": 69
     },
     "by_source_count_bucket": {
-      "1": 872,
-      "2": 33,
-      "3+": 31
+      "1": 869,
+      "2": 34,
+      "3+": 29
     }
   },
   "top_stories": [
@@ -68,41 +68,15 @@
       ]
     },
     {
-      "story_id": "story_e5e1f1c47c3b",
-      "title": "OpenRouter 实测语义缓存：相似度阈值为何送错答案，如何加一步校验修复 / Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer",
-      "url": "https://openrouter.ai/blog/tutorials/semantic-caching",
-      "importance_score": 0.8377,
+      "story_id": "story_b1b2c72f78c9",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "importance_score": 0.8316,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-08",
       "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c62d0b5082de",
-      "title": "OpenRouter 教程：如何检测 LLM 拒答并回退到另一个模型 / LLM Refusal: How to Detect It and Fall Back to Another Model",
-      "url": "https://openrouter.ai/blog/tutorials/llm-refusal-fallback",
-      "importance_score": 0.8377,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8eb4ec643350",
-      "title": "OpenRouter 发布 LLM API Key 泄露处置指南 / LLM API Key Leaked? What to Do Now",
-      "url": "https://openrouter.ai/blog/tutorials/llm-api-key-leaked",
-      "importance_score": 0.8377,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "openrouter"
+        "huggingface"
       ],
       "lens_topics": []
     },
@@ -124,21 +98,54 @@
       ]
     },
     {
-      "story_id": "story_4b04e1b1e3ca",
-      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "importance_score": 0.8216,
+      "story_id": "story_b64af8a95bbf",
+      "title": "为什么企业应该聘请可爱的合作伙伴来构建定制软件 / Why businesses should hire a Lovable partner to build custom software",
+      "url": "https://lovable.dev/blog/why-businesses-should-hire-a-lovable-partner",
+      "importance_score": 0.8241,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e5e1f1c47c3b",
+      "title": "OpenRouter 实测语义缓存：相似度阈值为何送错答案，如何加一步校验修复 / Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer",
+      "url": "https://openrouter.ai/blog/tutorials/semantic-caching",
+      "importance_score": 0.8236,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-08",
       "company_topics": [
-        "anthropic",
-        "microsoft"
+        "openrouter"
       ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c62d0b5082de",
+      "title": "OpenRouter 教程：如何检测 LLM 拒答并回退到另一个模型 / LLM Refusal: How to Detect It and Fall Back to Another Model",
+      "url": "https://openrouter.ai/blog/tutorials/llm-refusal-fallback",
+      "importance_score": 0.8236,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8eb4ec643350",
+      "title": "OpenRouter 发布 LLM API Key 泄露处置指南 / LLM API Key Leaked? What to Do Now",
+      "url": "https://openrouter.ai/blog/tutorials/llm-api-key-leaked",
+      "importance_score": 0.8236,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_fb6842d1cc24",
@@ -205,10 +212,27 @@
       ]
     },
     {
+      "story_id": "story_4b04e1b1e3ca",
+      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "importance_score": 0.8088,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "anthropic",
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_148c45039ad9",
       "title": "来认识一下 Muse：您的个人人工智能代理，现已登陆欧盟 / Meet Muse: Your Personal AI Agent, Now in the EU",
       "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-      "importance_score": 0.8074,
+      "importance_score": 0.7952,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-08",
@@ -247,9 +271,9 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e354a2066964",
-      "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
-      "url": "https://www.aibase.com/news/32765",
+      "story_id": "story_fd39c8fd3837",
+      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+      "url": "https://www.aibase.com/news/32768",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
@@ -260,9 +284,116 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_5a765ecf76af",
-      "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
-      "url": "https://www.aibase.com/news/32764",
+      "story_id": "story_e6cae03bdbbc",
+      "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+      "url": "https://www.aibase.com/news/32771",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_b104c786c3d8",
+      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+      "url": "https://www.aibase.com/news/32776",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8bbe7565fd93",
+      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+      "url": "https://www.aibase.com/news/32769",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_777663919a78",
+      "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+      "url": "https://www.aibase.com/news/32775",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_719b27bb7b62",
+      "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+      "url": "https://www.aibase.com/news/32767",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6a1168e67eea",
+      "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+      "url": "https://www.aibase.com/news/32766",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6602675e5aee",
+      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+      "url": "https://www.aibase.com/news/32773",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_63aacefe4e22",
+      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+      "url": "https://www.aibase.com/news/32772",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "kimi"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_6385d49deb5a",
+      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+      "url": "https://www.aibase.com/news/32777",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6296b97f7144",
+      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+      "url": "https://www.aibase.com/news/32770",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
@@ -424,135 +555,6 @@
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b81f53ae9b04",
-      "title": "担心 AI 破解加密风险，《富爸爸穷爸爸》作者清仓全部加密货币",
-      "url": "https://www.aibase.com/news/32740",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8f687c5125c1",
-      "title": "OpenAI 首尔圣水洞开快闪店，AI 代理 Dots 切入韩流购物日常",
-      "url": "https://www.aibase.com/news/32738",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6c4921a0a21b",
-      "title": "AI 新云厂商支出预期砍四成，数据中心扩建遇融资审批重压",
-      "url": "https://www.aibase.com/news/32746",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_67acc44d805a",
-      "title": "微信 11 月更新 10 项功能，视频号内测“AI 文转视频”",
-      "url": "https://www.aibase.com/news/32741",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_48786290b704",
-      "title": "AI 大模型周榜：Gemini 4 Carbon 居首，GLM 5.4 与 Kling 4.0 亮眼",
-      "url": "https://www.aibase.com/news/32744",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2be30e12aaf9",
-      "title": "李开复:中国 AI 将凭借低成本优势实现大规模普及",
-      "url": "https://www.aibase.com/news/32742",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_23fa9fd1ba39",
-      "title": "全新小米 AI 眼镜 Pro 定档 12 月 10 日，影像大底与 4K 录制迎全面升级",
-      "url": "https://www.aibase.com/news/32737",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1fbbc9f6d117",
-      "title": "不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想",
-      "url": "https://www.aibase.com/news/32735",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_22f082e9a0ad",
-      "title": "人工智能内容的品牌治理：批准、规则和护栏 / Brand Governance for AI Content: Approvals, Rules and Guardrails",
-      "url": "https://lumalabs.ai/news/brand-governance-ai-content",
-      "importance_score": 0.7618,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_626451508e79",
-      "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
-      "url": "https://www.aibase.com/news/32762",
-      "importance_score": 0.7616,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_24f0080f1549",
-      "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-      "url": "https://www.aibase.com/news/32763",
-      "importance_score": 0.7616,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
       "company_topics": [],
       "lens_topics": []
     }
