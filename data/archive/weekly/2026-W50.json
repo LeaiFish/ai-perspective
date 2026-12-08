@@ -4,74 +4,61 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-08T17:05:55.264085Z",
+  "generated_at": "2026-12-08T19:01:46.100867Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08",
     "2026-12-09"
   ],
-  "story_count": 1184,
-  "unique_story_count": 992,
+  "story_count": 1193,
+  "unique_story_count": 1042,
   "counts": {
     "by_company_topic": {
-      "anthropic": 186,
+      "anthropic": 192,
       "apple": 6,
       "cursor": 3,
-      "deepseek": 16,
+      "deepseek": 15,
       "doubao": 9,
-      "google-gemini": 77,
+      "google-gemini": 84,
       "huggingface": 16,
       "hunyuan": 2,
-      "kimi": 10,
-      "meta-llama": 7,
+      "kimi": 11,
+      "meta-llama": 8,
       "microsoft": 14,
-      "minimax": 23,
-      "nvidia": 56,
-      "openai": 159,
-      "openrouter": 24,
-      "perplexity": 8,
+      "minimax": 22,
+      "nvidia": 57,
+      "openai": 156,
+      "openrouter": 25,
+      "perplexity": 9,
       "qwen": 18,
-      "xai": 33
+      "xai": 32
     },
     "by_lens_topic": {
-      "agent-ecosystem": 220,
-      "monetization": 28,
-      "product-entry": 32,
-      "workplace": 31
+      "agent-ecosystem": 223,
+      "monetization": 32,
+      "product-entry": 30,
+      "workplace": 30
     },
     "by_importance_label": {
-      "值得关注": 958,
-      "多源热议": 28,
-      "官方更新": 83,
-      "行业动态": 115
+      "值得关注": 951,
+      "多源热议": 30,
+      "官方更新": 86,
+      "行业动态": 126
     },
     "by_source_count_bucket": {
-      "1": 1112,
-      "2": 44,
-      "3+": 28
+      "1": 1116,
+      "2": 47,
+      "3+": 30
     }
   },
   "top_stories": [
     {
-      "story_id": "story_71c5f0172b0b",
-      "title": "使用 Gemini Notebook 创作漫画。 / Create comics with Gemini Notebook.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
-      "importance_score": 0.8517,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_4ea39fc168a6",
       "title": "隆重推出 Nano Banana 3 和 Gemini 全新图像体验 / Introducing Nano Banana 3 and a fresh new image experience in Gemini",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
-      "importance_score": 0.8517,
+      "importance_score": 0.8718,
       "importance_label": "官方更新",
-      "source_count": 1,
+      "source_count": 2,
       "archive_date": "2026-12-09",
       "company_topics": [
         "google-gemini"
@@ -95,6 +82,19 @@
       ]
     },
     {
+      "story_id": "story_71c5f0172b0b",
+      "title": "使用 Gemini Notebook 创作漫画。 / Create comics with Gemini Notebook.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
+      "importance_score": 0.8468,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_004ddca78168",
       "title": "Bringing QuickBooks Financial Platform into Claude",
       "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
@@ -113,7 +113,7 @@
       "story_id": "story_d42e29bddf97",
       "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "importance_score": 0.8437,
+      "importance_score": 0.8388,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
@@ -128,7 +128,7 @@
       "story_id": "story_c4767f1965ca",
       "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
-      "importance_score": 0.8437,
+      "importance_score": 0.8388,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
@@ -141,7 +141,7 @@
       "story_id": "story_0839018ac5e2",
       "title": "Building Persistent Agents",
       "url": "https://www.langchain.com/blog/building-persistent-agents",
-      "importance_score": 0.8437,
+      "importance_score": 0.8388,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
@@ -151,14 +151,32 @@
       ]
     },
     {
-      "story_id": "story_17e37fabb18d",
-      "title": "物理世界自动化的 10 个基本节点 / 10 Essential Nodes for Automating the Physical World",
-      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world",
-      "importance_score": 0.8325,
+      "story_id": "story_378ffbac10cd",
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "importance_score": 0.8338,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_2ea989d0b28e",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "importance_score": 0.8335,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
-      "company_topics": [],
+      "company_topics": [
+        "openai",
+        "perplexity"
+      ],
       "lens_topics": []
     },
     {
@@ -202,6 +220,17 @@
       "company_topics": [
         "huggingface"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_17e37fabb18d",
+      "title": "物理世界自动化的 10 个基本节点 / 10 Essential Nodes for Automating the Physical World",
+      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world",
+      "importance_score": 0.8275,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -319,6 +348,21 @@
       ]
     },
     {
+      "story_id": "story_c0f1f862ec8e",
+      "title": "Claude Tag is now generally available in Slack",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "importance_score": 0.8088,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_4b04e1b1e3ca",
       "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
@@ -336,19 +380,6 @@
       ]
     },
     {
-      "story_id": "story_6b8772f3ce77",
-      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制 / Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "importance_score": 0.7966,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_148c45039ad9",
       "title": "来认识一下 Muse：您的个人人工智能代理，现已登陆欧盟 / Meet Muse: Your Personal AI Agent, Now in the EU",
       "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
@@ -362,6 +393,45 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_6b8772f3ce77",
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制 / Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "importance_score": 0.7918,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3f0f845d4552",
+      "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
+      "url": "https://www.wheresyoured.at/the-great-siliconspiracy",
+      "importance_score": 0.785,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_42f2d8471063",
+      "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验 / Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and editing experience 🍌",
+      "url": "https://x.com/GeminiApp/status/2130358851186958754",
+      "importance_score": 0.7824,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_3c66cd4e8f1b",
@@ -391,6 +461,17 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_0f6193f226db",
+      "title": "Nano Banana 3 上线 fal 平台 / Nano Banana 3 is now live on fal.",
+      "url": "https://x.com/fal/status/2130367462692512030",
+      "importance_score": 0.7719,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_0bf301bbe00a",
       "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -402,17 +483,6 @@
         "openai",
         "anthropic"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c32cec4695d7",
-      "title": "Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools / Bringing Nano Banana 3 to Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
-      "importance_score": 0.7673,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -439,6 +509,21 @@
       "archive_date": "2026-12-07",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_4db66ce4324a",
+      "title": "Google 图像模型 Nano Banana 3 全球推出，覆盖 Gemini App、Flow、AI Studio 等产品 / Nano Banana 3 is rolling out globally across Google products including @GeminiApp, @FlowbyGoogle, @GoogleAIStudio, @antigravity, the Gemi...",
+      "url": "https://x.com/GoogleAI/status/2130347341739659403",
+      "importance_score": 0.7655,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "monetization"
+      ]
     },
     {
       "story_id": "story_371319454d4a",
@@ -499,76 +584,6 @@
       "source_count": 1,
       "archive_date": "2026-12-08",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b104c786c3d8",
-      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-      "url": "https://www.aibase.com/news/32776",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8bbe7565fd93",
-      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-      "url": "https://www.aibase.com/news/32769",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_777663919a78",
-      "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-      "url": "https://www.aibase.com/news/32775",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_719b27bb7b62",
-      "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
-      "url": "https://www.aibase.com/news/32767",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6a1168e67eea",
-      "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
-      "url": "https://www.aibase.com/news/32766",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6602675e5aee",
-      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-      "url": "https://www.aibase.com/news/32773",
-      "importance_score": 0.7631,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "openai"
-      ],
       "lens_topics": []
     }
   ]
