@@ -4,53 +4,92 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-07T20:11:22.649338Z",
+  "generated_at": "2026-12-08T00:37:08.444406Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08"
   ],
-  "story_count": 939,
-  "unique_story_count": 810,
+  "story_count": 941,
+  "unique_story_count": 837,
   "counts": {
     "by_company_topic": {
-      "anthropic": 151,
-      "apple": 11,
-      "cursor": 5,
-      "deepseek": 14,
+      "anthropic": 150,
+      "apple": 10,
+      "cursor": 4,
+      "deepseek": 13,
       "doubao": 8,
-      "google-gemini": 57,
+      "google-gemini": 58,
       "huggingface": 10,
       "hunyuan": 2,
       "kimi": 6,
       "meta-llama": 5,
-      "microsoft": 12,
-      "minimax": 22,
-      "nvidia": 45,
-      "openai": 129,
-      "openrouter": 15,
+      "microsoft": 11,
+      "minimax": 21,
+      "nvidia": 44,
+      "openai": 130,
+      "openrouter": 16,
       "perplexity": 4,
       "qwen": 16,
-      "xai": 18
+      "xai": 20
     },
     "by_lens_topic": {
-      "agent-ecosystem": 166,
-      "monetization": 22,
-      "product-entry": 22,
+      "agent-ecosystem": 165,
+      "monetization": 21,
+      "product-entry": 25,
       "workplace": 24
     },
     "by_importance_label": {
-      "值得关注": 768,
-      "多源热议": 33,
-      "官方更新": 70,
-      "行业动态": 68
+      "值得关注": 791,
+      "多源热议": 31,
+      "官方更新": 63,
+      "行业动态": 56
     },
     "by_source_count_bucket": {
-      "1": 875,
-      "2": 31,
-      "3+": 33
+      "1": 878,
+      "2": 32,
+      "3+": 31
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_e5e1f1c47c3b",
+      "title": "OpenRouter 实测语义缓存：相似度阈值为何送错答案，如何加一步校验修复 / Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer",
+      "url": "https://openrouter.ai/blog/tutorials/semantic-caching",
+      "importance_score": 0.8504,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c62d0b5082de",
+      "title": "OpenRouter 教程：如何检测 LLM 拒答并回退到另一个模型 / LLM Refusal: How to Detect It and Fall Back to Another Model",
+      "url": "https://openrouter.ai/blog/tutorials/llm-refusal-fallback",
+      "importance_score": 0.8504,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8eb4ec643350",
+      "title": "OpenRouter 发布 LLM API Key 泄露处置指南 / LLM API Key Leaked? What to Do Now",
+      "url": "https://openrouter.ai/blog/tutorials/llm-api-key-leaked",
+      "importance_score": 0.8504,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
     {
       "story_id": "story_1190af39f964",
       "title": "Cursor 云端智能体支持多人协作，@Build 可在 Slack、Teams、Linear、GitHub 和 Jira 中引导 / Multiplayer Agents Everywhere you Work",
@@ -71,7 +110,7 @@
       "story_id": "story_4b04e1b1e3ca",
       "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "importance_score": 0.8437,
+      "importance_score": 0.833,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-08",
@@ -96,21 +135,6 @@
         "deepseek",
         "anthropic",
         "openrouter"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_148c45039ad9",
-      "title": "来认识一下 Muse：您的个人人工智能代理，现已登陆欧盟 / Meet Muse: Your Personal AI Agent, Now in the EU",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-      "importance_score": 0.8286,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "meta-llama"
       ],
       "lens_topics": [
         "agent-ecosystem"
@@ -152,6 +176,21 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_148c45039ad9",
+      "title": "来认识一下 Muse：您的个人人工智能代理，现已登陆欧盟 / Meet Muse: Your Personal AI Agent, Now in the EU",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "importance_score": 0.8184,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_c6d0fec25e92",
       "title": "OpenRouter 实测 28 个视频生成 API 价格，HeyGen 促销价每秒低至 $0.01 / AI Video Generation API Pricing per Second: 28 Models Compared",
       "url": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing",
@@ -168,19 +207,6 @@
       ]
     },
     {
-      "story_id": "story_07ebae15ecb9",
-      "title": "Hugging Face 团队分享为开源模型训练 harness 适配器的完整方法与实测数据 / Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "importance_score": 0.8145,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_e12f96f29fed",
       "title": "代理商票务系统有效性不合理 / The unreasonable effectiveness of ticketing systems for agents",
       "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
@@ -192,48 +218,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_6cf7807d0a04",
-      "title": "Multiplayer Agents Everywhere you Work",
-      "url": "https://cursor.com/changelog/multiplayer-slack",
-      "importance_score": 0.8065,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "cursor"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_354e2ec239fa",
-      "title": "Rubrics as Privileged Information for Open-Ended Generation",
-      "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
-      "importance_score": 0.7985,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "apple"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_323186b6bf1b",
-      "title": "法官拒绝封存 ChatGPT 对话记录后，OpenAI 申请驳回校园枪击相关诉讼 / OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-      "importance_score": 0.7955,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_3c66cd4e8f1b",
@@ -261,6 +245,35 @@
         "huggingface"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_065c76bdc2b2",
+      "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶 / Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "importance_score": 0.7714,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d23a332a3fa1",
+      "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+      "url": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "importance_score": 0.7688,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "anthropic",
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_0bf301bbe00a",
@@ -337,6 +350,19 @@
       "lens_topics": [
         "monetization"
       ]
+    },
+    {
+      "story_id": "story_49f8d34ca3d0",
+      "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录 / OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "importance_score": 0.7641,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_e637aae87f35",
@@ -533,30 +559,6 @@
       "source_count": 1,
       "archive_date": "2026-12-07",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4b081206a3c7",
-      "title": "品牌资产管理：品牌团队如何保持徽标、颜色和字符的一致性 / Brand Asset Management: How Brand Teams Keep Logos, Colors and Characters Consistent",
-      "url": "https://lumalabs.ai/news/brand-asset-management",
-      "importance_score": 0.761,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_18fe6012fcbe",
-      "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金 / Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it",
-      "importance_score": 0.7586,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "anthropic"
-      ],
       "lens_topics": []
     }
   ]

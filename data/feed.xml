@@ -5,8 +5,16 @@
 <link>https://leaifish.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 07 Dec 2026 20:11:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:37:08 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://leaifish.github.io/ai-perspective//data/feed.xml"/>
+<item>
+<title>OpenRouter 发布 LLM API Key 泄露处置指南 / LLM API Key Leaked? What to Do Now</title>
+<link>https://openrouter.ai/blog/tutorials/llm-api-key-leaked</link>
+<guid isPermaLink="true">https://openrouter.ai/blog/tutorials/llm-api-key-leaked</guid>
+<description>If your LLM API key leaked in a public repository, a client-side bundle, or a deployment log, anyone holding that string can spend your credits until the key stops working. On OpenRouter, a key with no credit limit can spend your entire balance, including any auto top-ups.（OpenRouter Blog）</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 <item>
 <title>GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost</title>
 <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</link>
@@ -14,6 +22,14 @@
 <description>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .（GitHub AI &amp; ML）</description>
 <category>官方更新</category>
 <pubDate>Mon, 07 Dec 2026 16:54:29 +0000</pubDate>
+</item>
+<item>
+<title>OpenRouter 实测语义缓存：相似度阈值为何送错答案，如何加一步校验修复 / Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer</title>
+<link>https://openrouter.ai/blog/tutorials/semantic-caching</link>
+<guid isPermaLink="true">https://openrouter.ai/blog/tutorials/semantic-caching</guid>
+<description>Semantic caching lets your app reuse an answer it has already paid for. When a user asks something your bot has answered before in different words, you send back the saved answer instead of calling the model again. The usual way to build it is to turn each question into an embedding, compare it with the questions you have cached, and reuse the answer when the cosine similarity score is above a fixed number, such as 0.8 or 0.9.（OpenRouter Blog）</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>来认识一下 Muse：您的个人人工智能代理，现已登陆欧盟 / Meet Muse: Your Personal AI Agent, Now in the EU</title>
@@ -24,84 +40,44 @@
 <pubDate>Mon, 07 Dec 2026 14:00:55 +0000</pubDate>
 </item>
 <item>
-<title>Hugging Face 团队分享为开源模型训练 harness 适配器的完整方法与实测数据 / Harness Adapters for All, Now!</title>
-<link>https://huggingface.co/blog/harness-adapters-for-all</link>
-<guid isPermaLink="true">https://huggingface.co/blog/harness-adapters-for-all</guid>
-<description>Hugging Face Blog</description>
+<title>OpenRouter 教程：如何检测 LLM 拒答并回退到另一个模型 / LLM Refusal: How to Detect It and Fall Back to Another Model</title>
+<link>https://openrouter.ai/blog/tutorials/llm-refusal-fallback</link>
+<guid isPermaLink="true">https://openrouter.ai/blog/tutorials/llm-refusal-fallback</guid>
+<description>When an LLM refuses a request, your application doesn't always receive an API error. Sometimes the response comes back with HTTP 200 and `finish_reason: "stop"`, but the text says the model can't help. If you're relying on model fallbacks to handle failures, that refusal can still reach your user because the request itself succeeded.（OpenRouter Blog）</description>
 <category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量 / DeepSeek vs Claude: Price, Quality and Real Usage Compared</title>
-<link>https://openrouter.ai/blog/insights/deepseek-vs-claude</link>
-<guid isPermaLink="true">https://openrouter.ai/blog/insights/deepseek-vs-claude</guid>
-<description>If you are weighing DeepSeek vs Claude for a coding agent, we recommend DeepSeek V4.1 Flash 1017 for routine, well-specified agent work and Claude Sonnet 5.5 or Opus 5.5 for ambiguous specs and hard reasoning. In real Claude Code sessions of 10 to 49 turns on OpenRouter, the median cost was $0.027 on DeepSeek V4.1 Flash 1017, $0.043 on Claude Haiku 5.5, $0.53 on Claude Sonnet 5.5 and $1.33 on Claude Opus 5.5. The advice for hard tasks rests on Claude's higher scores on reasoning benchmarks.（OpenRouter Blog）</description>
-<category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Multiplayer Agents Everywhere you Work</title>
-<link>https://cursor.com/changelog/multiplayer-slack</link>
-<guid isPermaLink="true">https://cursor.com/changelog/multiplayer-slack</guid>
-<description>Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.（Cursor Changelog）</description>
-<category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>AI Analysts Deployed Across 200+ Stores: Leveraging Data to Drive Better Business in the Sleep Sector</title>
-<link>https://www.alibabacloud.com/blog/ai-analysts-deployed-across-200%2B-stores-leveraging-data-to-drive-better-business-in-the-sleep-sector_603851</link>
-<guid isPermaLink="true">https://www.alibabacloud.com/blog/ai-analysts-deployed-across-200%2B-stores-leveraging-data-to-drive-better-business-in-the-sleep-sector_603851</guid>
-<description>AI Analysts Deployed Across 200+ Stores: Leveraging Data to Drive Better Business in the Sleep Sector This article introduces Softide's use of Quick BI AIPro to empower retail staff with actionable AI insights. Alibaba Cloud Community December 7, 2026 171（Alibaba Cloud Blog）</description>
-<category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Rubrics as Privileged Information for Open-Ended Generation</title>
-<link>https://machinelearning.apple.com/research/rubrics-privileged-information</link>
-<guid isPermaLink="true">https://machinelearning.apple.com/research/rubrics-privileged-information</guid>
-<description>On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD to open-ended generation using soft PI in the form of rubrics that guide preferences but admit many valid responses. Rubrics have served as scalar rewards for reinforcement learning (RL); we show tha（Apple Machine Learning Research）</description>
-<category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>法官拒绝封存 ChatGPT 对话记录后，OpenAI 申请驳回校园枪击相关诉讼 / OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations</title>
-<link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</guid>
-<description>OpenAI 周一向联邦法院申请驳回与 Tumbler Ridge 校园枪击案相关的诉讼，辩称其没有义务向执法部门预警射手与 ChatGPT 的交互或其犯罪行为，也不承担类似心理治疗师的特殊警示义务。（TechCrunch：AI（RSS））</description>
+<title>Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶 / Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
+<link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up</guid>
+<description>TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。（TechCrunch：AI（RSS））</description>
 <category>行业动态</category>
-<pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 21:23:35 +0000</pubDate>
 </item>
 <item>
-<title>代理商票务系统有效性不合理 / The unreasonable effectiveness of ticketing systems for agents</title>
-<link>https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</link>
-<guid isPermaLink="true">https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents</guid>
-<description>Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.（LangChain Blog）</description>
-<category>官方更新</category>
-<pubDate>Sun, 06 Dec 2026 22:21:11 +0000</pubDate>
-</item>
-<item>
-<title>Alibaba Cloud and Emaar Properties Announce Strategic Collaboration at GITEX GLOBAL 2026 to Accelerate Cloud, AI and Workplace Transformation</title>
-<link>https://www.alibabacloud.com/blog/alibaba-cloud-and-emaar-properties-announce-strategic-collaboration-at-gitex-global-2026-to-accelerate-cloud-ai-and-workplace-transformation_603852</link>
-<guid isPermaLink="true">https://www.alibabacloud.com/blog/alibaba-cloud-and-emaar-properties-announce-strategic-collaboration-at-gitex-global-2026-to-accelerate-cloud-ai-and-workplace-transformation_603852</guid>
-<description>Alibaba Cloud and Emaar Properties Announce Strategic Collaboration at GITEX GLOBAL 2026 to Accelerate Cloud, AI and Workplace Transformation Multi-year collaboration to support Emaar Properties’ cloud modernization, enterprise AI adoption and digital workplace rollout across the Group Alibaba Cloud Community December 7, 2026 328（Alibaba Cloud Blog）</description>
-<category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>如何评估 RAG 管道 / How to Evaluate a RAG Pipeline</title>
-<link>https://openrouter.ai/blog/tutorials/rag-evaluation</link>
-<guid isPermaLink="true">https://openrouter.ai/blog/tutorials/rag-evaluation</guid>
-<description>A user tells you your RAG bot gave a wrong answer, and now you have to work out why. RAG evaluation is how you find out.（OpenRouter Blog）</description>
-<category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元</title>
-<link>https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw</link>
-<guid isPermaLink="true">https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw</guid>
-<description>作者梳理了近期AI与密码学危机的完整时间线。（公众号：数字生命卡兹克）</description>
+<title>卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流</title>
+<link>https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ</link>
+<guid isPermaLink="true">https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ</guid>
+<description>作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。作者用Gemini 4 Neon探索、Claude Fable 5.2独立验证、Codex实现的固定工作流优化AIHOT，合并9个PR上线；并提醒Gemini幻觉多，验证时须让模型直接查看原始代码和数据。（公众号：数字生命卡兹克）</description>
 <category>行业动态</category>
-<pubDate>Sun, 06 Dec 2026 23:56:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 23:56:00 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI Codex 推出 Capture 功能，用文字描述即可生成录屏演示 / Making a good screen recording takes more work than it should, from getting the timing right to making sure the important details are vis...</title>
+<link>https://x.com/OpenAIDevs/status/2130036435915096290</link>
+<guid isPermaLink="true">https://x.com/OpenAIDevs/status/2130036435915096290</guid>
+<description>OpenAI Developers 介绍 Codex 的 Capture 功能：录屏通常需要把控时机并确保关键细节可见，而使用 Capture 只需描述想展示的内容，Codex 会自动处理交互、取景和时机。文档地址见 learn.chatgpt.com 的 code-review 页面。（X：OpenAI Developers (@OpenAIDevs)）</description>
+<category>官方更新</category>
+<pubDate>Mon, 07 Dec 2026 20:27:15 +0000</pubDate>
+</item>
+<item>
+<title>Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单 / here's the last thing i'll say about "software factory" - a term that has been so semantically diffused to become a meaningless weasel wo...</title>
+<link>https://x.com/poteto/status/2130046873268334977</link>
+<guid isPermaLink="true">https://x.com/poteto/status/2130046873268334977</guid>
+<description>Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。（X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)）</description>
+<category>行业动态</category>
+<pubDate>Mon, 07 Dec 2026 21:08:43 +0000</pubDate>
 </item>
 <item>
 <title>蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型 / We're open-sourcing Ling-3.2-flash, a native multimodal MoE with 560B total parameters, 25B active per token, and a 1M-token context window.</title>
@@ -110,6 +86,14 @@
 <description>蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。（X：蚂蚁百灵 (@AntLingAGI)）</description>
 <category>行业动态</category>
 <pubDate>Mon, 07 Dec 2026 16:58:30 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录 / OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
+<link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations</guid>
+<description>OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。（TechCrunch：AI（RSS））</description>
+<category>行业动态</category>
+<pubDate>Mon, 07 Dec 2026 15:47:33 +0000</pubDate>
 </item>
 <item>
 <title>AI 大模型周榜：Gemini 4 Carbon 居首，GLM 5.4 与 Kling 4.0 亮眼</title>
@@ -136,28 +120,12 @@
 <pubDate>Mon, 07 Dec 2026 18:26:12 +0000</pubDate>
 </item>
 <item>
-<title>OpenRouter 实测 28 个视频生成 API 价格，HeyGen 促销价每秒低至 $0.01 / AI Video Generation API Pricing per Second: 28 Models Compared</title>
-<link>https://openrouter.ai/blog/insights/ai-video-generation-api-pricing</link>
-<guid isPermaLink="true">https://openrouter.ai/blog/insights/ai-video-generation-api-pricing</guid>
-<description>HeyGen Video and Grok Imagine Video 1.5 Lite (Grok Lite) tied at $0.02 per second at 480p in our November 18, 2026 snapshot of OpenRouter's video generation API prices. HeyGen’s eligible 50% promotion reduced each tested five-second clip to $0.05, or $0.01 per requested second, giving it the lowest bill in our test.（OpenRouter Blog）</description>
+<title>OpenAI 为 Codex 推出 Capture 插件，可为 PR 自动生成演示视频 / Your next PR can come with its own video walkthrough.</title>
+<link>https://x.com/OpenAIDevs/status/2130036423755780118</link>
+<guid isPermaLink="true">https://x.com/OpenAIDevs/status/2130036423755780118</guid>
+<description>OpenAI 推出 Codex 的 Capture 插件，让 PR 可以附带自己的视频讲解。插件能录制应用或项目的实际运行画面，自动剪辑并生成可分享给评审者、同事或公众的演示视频。（X：OpenAI Developers (@OpenAIDevs)）</description>
 <category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究</title>
-<link>https://www.ithome.com/1/037/798.htm</link>
-<guid isPermaLink="true">https://www.ithome.com/1/037/798.htm</guid>
-<description>据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。（IT之家·人工智能）</description>
-<category>行业动态</category>
-<pubDate>Sun, 06 Dec 2026 22:56:58 +0000</pubDate>
-</item>
-<item>
-<title>加入 Google 和 Kaggle 的新人工智能评估强化课程 / Join Google and Kaggle’s new AI Evaluation Intensive</title>
-<link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027</guid>
-<description>Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.（Google AI Blog）</description>
-<category>官方更新</category>
-<pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 20:27:12 +0000</pubDate>
 </item>
 <item>
 <title>何夕2077 AI 深度信号周报 2026 W49：功能验收、决策记忆与行动授权</title>
@@ -166,6 +134,38 @@
 <description>Daily Digest</description>
 <category>行业动态</category>
 <pubDate>Mon, 07 Dec 2026 03:28:48 +0000</pubDate>
+</item>
+<item>
+<title>AI 新云厂商支出预期砍四成，数据中心扩建遇融资审批重压</title>
+<link>https://www.aibase.com/news/32746</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32746</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Mon, 07 Dec 2026 09:54:56 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI 首尔圣水洞开快闪店，AI 代理 Dots 切入韩流购物日常</title>
+<link>https://www.aibase.com/news/32738</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32738</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Mon, 07 Dec 2026 09:54:56 +0000</pubDate>
+</item>
+<item>
+<title>Cohere 发布 Transcribe 2 开源语音转录模型并推出 4.5 亿参数 Nano 版 / Cohere updates its open source transcription model, launches a nano version</title>
+<link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version</guid>
+<description>Cohere 发布语音转录模型 Transcribe 2，参数量仍为 2B，词错率低于上一代，新增词级时间戳和自动语言检测，并提供 verbatim 和 clean 两种模式。同时推出可在消费级设备上运行的 450M 参数 Nano 版。Cohere 称该模型在 HuggingFace OpenASR 排行榜上位居开源模型首位，且超过 ElevenLabs Scribe v3 等闭源模型。（TechCrunch：AI（RSS））</description>
+<category>值得关注</category>
+<pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+</item>
+<item>
+<title>eBay宣布全球范围内全面禁售儿童AI聊天机器人玩具</title>
+<link>https://www.aibase.com/news/32739</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32739</guid>
+<description>AIbase</description>
+<category>行业动态</category>
+<pubDate>Mon, 07 Dec 2026 09:54:56 +0000</pubDate>
 </item>
 </channel>
 </rss>
