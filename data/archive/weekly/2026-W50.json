@@ -4,54 +4,84 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-09T15:27:37.931973Z",
+  "generated_at": "2026-12-09T19:20:51.998140Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ],
-  "story_count": 1241,
-  "unique_story_count": 1240,
+  "story_count": 1533,
+  "unique_story_count": 1328,
   "counts": {
     "by_company_topic": {
-      "anthropic": 200,
+      "anthropic": 255,
       "apple": 6,
       "cursor": 3,
-      "deepseek": 15,
-      "doubao": 11,
-      "google-gemini": 96,
-      "huggingface": 14,
-      "hunyuan": 3,
-      "kimi": 8,
-      "meta-llama": 9,
-      "microsoft": 17,
-      "minimax": 24,
-      "nvidia": 55,
-      "openai": 157,
-      "openrouter": 25,
-      "perplexity": 6,
-      "qwen": 18,
-      "xai": 28
+      "deepseek": 16,
+      "doubao": 15,
+      "google-gemini": 125,
+      "huggingface": 18,
+      "hunyuan": 4,
+      "kimi": 9,
+      "meta-llama": 13,
+      "microsoft": 23,
+      "minimax": 29,
+      "nvidia": 61,
+      "openai": 194,
+      "openrouter": 30,
+      "perplexity": 9,
+      "qwen": 19,
+      "xai": 32
     },
     "by_lens_topic": {
-      "agent-ecosystem": 231,
-      "monetization": 31,
-      "product-entry": 33,
-      "workplace": 32
+      "agent-ecosystem": 295,
+      "monetization": 33,
+      "product-entry": 41,
+      "workplace": 43
     },
     "by_importance_label": {
-      "值得关注": 1010,
-      "多源热议": 34,
-      "官方更新": 88,
-      "行业动态": 109
+      "值得关注": 1227,
+      "多源热议": 39,
+      "官方更新": 116,
+      "行业动态": 151
     },
     "by_source_count_bucket": {
-      "1": 1162,
-      "2": 45,
-      "3+": 34
+      "1": 1442,
+      "2": 52,
+      "3+": 39
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_59b8c8d3ebb1",
+      "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "importance_score": 0.8597,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-10",
+      "company_topics": [
+        "nvidia",
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_97f61073bbcb",
+      "title": "IBM 讲解 CUGA 智能体如何主动唤醒并在 Discord 汇报结果 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "importance_score": 0.8542,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-10",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
     {
       "story_id": "story_1190af39f964",
       "title": "Cursor 云端智能体支持多人协作，@Build 可在 Slack、Teams、Linear、GitHub 和 Jira 中引导 / Multiplayer Agents Everywhere you Work",
@@ -69,6 +99,19 @@
       ]
     },
     {
+      "story_id": "story_7b1eb5430174",
+      "title": "7 ways to take the stress out of wedding planning with Gemini",
+      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini",
+      "importance_score": 0.846,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-10",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_004ddca78168",
       "title": "Bringing QuickBooks Financial Platform into Claude",
       "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
@@ -82,6 +125,97 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_ad172e4f17dc",
+      "title": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计 / How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "importance_score": 0.8435,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-10",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_e40d6fe2b2b0",
+      "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "importance_score": 0.8418,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-10",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8d4aee48cd6a",
+      "title": "使用 LangSmith 托管代理构建持久代理 / Build persistent agents with LangSmith Managed Agents",
+      "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+      "importance_score": 0.8411,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-10",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_19376923b3ff",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "importance_score": 0.8381,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-10",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_554860ae2956",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "importance_score": 0.838,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-10",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_af77f0941443",
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "importance_score": 0.8331,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-10",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_486924ee7f88",
+      "title": "Find and build on artifacts your coworkers share",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "importance_score": 0.8331,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-10",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_5a1b9b72071c",
@@ -450,137 +584,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_148c45039ad9",
-      "title": "来认识一下 Muse：您的个人人工智能代理，现已登陆欧盟 / Meet Muse: Your Personal AI Agent, Now in the EU",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-      "importance_score": 0.7919,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "meta-llama"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_abc24333b459",
-      "title": "AI辅助投研，中信建投证券把“机构级工具”交给普通投资者",
-      "url": "https://mp.weixin.qq.com/s/7MxMr1Lfzef2-aGCRinM2A",
-      "importance_score": 0.7838,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "doubao"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_17e37fabb18d",
-      "title": "物理世界自动化的 10 个基本节点 / 10 Essential Nodes for Automating the Physical World",
-      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world",
-      "importance_score": 0.7832,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_96844008bd3c",
-      "title": "Alibaba Cloud AgentCore Gets a Major Upgrade: Trusted Agent Operations and Continuous Improvement",
-      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agentcore-gets-a-major-upgrade-trusted-agent-operations-and-continuous-improvement_603859",
-      "importance_score": 0.778,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_3c66cd4e8f1b",
-      "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-      "url": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
-      "importance_score": 0.7777,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2e8b8dd0c797",
-      "title": "Multiverse Computing 发布紧凑型机器人模型 Ash-Droid 与 Ash-Libero / Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "importance_score": 0.7719,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_785a175f15b6",
-      "title": "Google DeepMind 发布 Gemini 4 Live 与 Live Translate，语音首响延迟 0.39 秒 / Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
-      "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release",
-      "importance_score": 0.7698,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0bf301bbe00a",
-      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "importance_score": 0.7674,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_744a5f079271",
-      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "importance_score": 0.7661,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1062b7acf780",
-      "title": "OpenArt 与 Higgsfield：哪种一体式 AI 创意工具更好？ / OpenArt vs Higgsfield: Which All-in-One AI Creative Tool Is Better?",
-      "url": "https://lumalabs.ai/news/openart-vs-higgsfield",
-      "importance_score": 0.7658,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
     }
   ]
 }
