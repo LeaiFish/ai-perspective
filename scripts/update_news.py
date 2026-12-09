@@ -240,7 +240,7 @@ OFFICIAL_AI_FEEDS: tuple[dict[str, Any], ...] = (
         "article_context": {
             "https://blog.comfy.org/p/comfy-desktop-becomes-your-front": {
                 "title_zh": "Comfy Desktop 1.2 新增应用入口，免开节点图运行工作流",
-                "summary": "Comfy Desktop 1.2 将应用放进桌面端，首批六款可直接去背景、扩图、制作商品广告或替换角色与商品。应用可在本地 GPU 或 Comfy Cloud 运行，使用开放模型的应用可在本地免费运行，合作模型会消耗点数。",
+                "summary": "Comfy Desktop 1.2 将应用放进桌面端，首批六款图像编辑和生成应用可直接去背景、扩图、制作商品广告或替换角色与商品。应用可在本地 GPU 或 Comfy Cloud 运行，使用开放模型的应用可在本地免费运行，合作模型会消耗点数。",
             },
         },
     },
