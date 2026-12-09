@@ -4,59 +4,72 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-08T22:29:20.637074Z",
+  "generated_at": "2026-12-09T02:48:26.718301Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08",
     "2026-12-09"
   ],
-  "story_count": 1218,
-  "unique_story_count": 1095,
+  "story_count": 1240,
+  "unique_story_count": 1141,
   "counts": {
     "by_company_topic": {
-      "anthropic": 201,
+      "anthropic": 203,
       "apple": 6,
       "cursor": 3,
       "deepseek": 16,
-      "doubao": 11,
-      "google-gemini": 91,
-      "huggingface": 16,
+      "doubao": 12,
+      "google-gemini": 93,
+      "huggingface": 14,
       "hunyuan": 2,
-      "kimi": 11,
-      "meta-llama": 9,
-      "microsoft": 16,
-      "minimax": 21,
-      "nvidia": 57,
-      "openai": 152,
-      "openrouter": 26,
+      "kimi": 10,
+      "meta-llama": 10,
+      "microsoft": 17,
+      "minimax": 22,
+      "nvidia": 55,
+      "openai": 163,
+      "openrouter": 25,
       "perplexity": 9,
       "qwen": 18,
-      "xai": 32
+      "xai": 31
     },
     "by_lens_topic": {
-      "agent-ecosystem": 225,
+      "agent-ecosystem": 228,
       "monetization": 35,
       "product-entry": 30,
-      "workplace": 32
+      "workplace": 31
     },
     "by_importance_label": {
-      "值得关注": 969,
-      "多源热议": 33,
-      "官方更新": 88,
-      "行业动态": 128
+      "值得关注": 996,
+      "多源热议": 34,
+      "官方更新": 84,
+      "行业动态": 126
     },
     "by_source_count_bucket": {
-      "1": 1138,
-      "2": 47,
-      "3+": 33
+      "1": 1160,
+      "2": 46,
+      "3+": 34
     }
   },
   "top_stories": [
     {
+      "story_id": "story_4edb0195373c",
+      "title": "Codex CLI 0.175.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "importance_score": 0.8588,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_4ea39fc168a6",
       "title": "隆重推出 Nano Banana 3 和 Gemini 全新图像体验 / Introducing Nano Banana 3 and a fresh new image experience in Gemini",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
-      "importance_score": 0.8633,
+      "importance_score": 0.8532,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-09",
@@ -69,7 +82,7 @@
       "story_id": "story_17bb6862bf94",
       "title": "Semantic Scholar 团队发布 SPECTER3 科学与专利嵌入模型及 SPECTER-Bench / SPECTER3: Embeddings for scientific search and patent retrieval",
       "url": "https://huggingface.co/blog/allenai/specter3",
-      "importance_score": 0.8599,
+      "importance_score": 0.8494,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
@@ -95,6 +108,20 @@
       ]
     },
     {
+      "story_id": "story_8d0ee2e795be",
+      "title": "OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token / What Are Claude Skills, and How Do They Work?",
+      "url": "https://openrouter.ai/blog/insights/what-are-claude-skills",
+      "importance_score": 0.8448,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "anthropic",
+        "openrouter"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_004ddca78168",
       "title": "Bringing QuickBooks Financial Platform into Claude",
       "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
@@ -110,41 +137,19 @@
       ]
     },
     {
-      "story_id": "story_30e873c31559",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "importance_score": 0.8407,
+      "story_id": "story_c6fe3adabb29",
+      "title": "OpenRouter 讲解 Subagents 工作原理与省钱条件，附实测数据 / Subagents: How They Work and When They Save Money",
+      "url": "https://openrouter.ai/blog/tutorials/subagents",
+      "importance_score": 0.8368,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
       "company_topics": [
-        "openai"
+        "openrouter"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_71c5f0172b0b",
-      "title": "使用 Gemini Notebook 创作漫画。 / Create comics with Gemini Notebook.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
-      "importance_score": 0.8383,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_72ea22f11ad0",
-      "title": "使用 gh secure 在两分钟内保护您的代码仓库 / Secure your repository in two minutes with gh secure",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-      "importance_score": 0.8379,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_5a1b9b72071c",
@@ -177,25 +182,23 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_d42e29bddf97",
-      "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "importance_score": 0.8303,
+      "story_id": "story_30e873c31559",
+      "title": "扩大对关键漏洞的协调响应 / Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "importance_score": 0.8305,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
       "company_topics": [
-        "google-gemini"
+        "openai"
       ],
-      "lens_topics": [
-        "product-entry"
-      ]
+      "lens_topics": []
     },
     {
-      "story_id": "story_c4767f1965ca",
-      "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
-      "importance_score": 0.8303,
+      "story_id": "story_71c5f0172b0b",
+      "title": "使用 Gemini Notebook 创作漫画。 / Create comics with Gemini Notebook.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic",
+      "importance_score": 0.8282,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
@@ -203,19 +206,6 @@
         "google-gemini"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_0839018ac5e2",
-      "title": "Building Persistent Agents",
-      "url": "https://www.langchain.com/blog/building-persistent-agents",
-      "importance_score": 0.8303,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_b1b2c72f78c9",
@@ -231,47 +221,14 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_c0f1f862ec8e",
-      "title": "Claude Tag is now generally available in Slack",
-      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-      "importance_score": 0.8271,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_378ffbac10cd",
-      "title": "Workload Authorization Grant: an open standard for secure agent access",
-      "url": "https://claude.com/resources/articles/workload-authorization-grant",
-      "importance_score": 0.8271,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_2ea989d0b28e",
-      "title": "Perplexity 使用 Codex 和 Daybreak 构建并保护 AI 搜索 / Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "importance_score": 0.826,
+      "story_id": "story_72ea22f11ad0",
+      "title": "使用 gh secure 在两分钟内保护您的代码仓库 / Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "importance_score": 0.8274,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
-      "company_topics": [
-        "openai",
-        "perplexity"
-      ],
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -308,6 +265,47 @@
       "archive_date": "2026-12-07",
       "company_topics": [],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_d42e29bddf97",
+      "title": "Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "importance_score": 0.8202,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "product-entry"
+      ]
+    },
+    {
+      "story_id": "story_c4767f1965ca",
+      "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "importance_score": 0.8202,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_0839018ac5e2",
+      "title": "Building Persistent Agents",
+      "url": "https://www.langchain.com/blog/building-persistent-agents",
+      "importance_score": 0.8202,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_b64af8a95bbf",
@@ -360,14 +358,17 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_17e37fabb18d",
-      "title": "物理世界自动化的 10 个基本节点 / 10 Essential Nodes for Automating the Physical World",
-      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world",
-      "importance_score": 0.8191,
+      "story_id": "story_2ea989d0b28e",
+      "title": "Perplexity 使用 Codex 和 Daybreak 构建并保护 AI 搜索 / Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "importance_score": 0.8172,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-09",
-      "company_topics": [],
+      "company_topics": [
+        "openai",
+        "perplexity"
+      ],
       "lens_topics": []
     },
     {
@@ -398,6 +399,17 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_17e37fabb18d",
+      "title": "物理世界自动化的 10 个基本节点 / 10 Essential Nodes for Automating the Physical World",
+      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world",
+      "importance_score": 0.8091,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_4b04e1b1e3ca",
@@ -432,10 +444,10 @@
       ]
     },
     {
-      "story_id": "story_6b8772f3ce77",
-      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制 / Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "importance_score": 0.7836,
+      "story_id": "story_31381e8adeb2",
+      "title": "实测Nano Banana 3：长板极长的偏科生图模型",
+      "url": "https://mp.weixin.qq.com/s/OUc5LkN6mSvR8eIYS0Zguw",
+      "importance_score": 0.7786,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-09",
@@ -459,40 +471,16 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_3f0f845d4552",
-      "title": "Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题",
-      "url": "https://www.wheresyoured.at/the-great-siliconspiracy",
-      "importance_score": 0.7764,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_42f2d8471063",
-      "title": "Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验 / Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and editing experience 🍌",
-      "url": "https://x.com/GeminiApp/status/2130358851186958754",
-      "importance_score": 0.7738,
+      "story_id": "story_6b8772f3ce77",
+      "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制 / Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "importance_score": 0.774,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-09",
       "company_topics": [
         "google-gemini"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_42c69b77968e",
-      "title": "微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案 / Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "importance_score": 0.7722,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -509,81 +497,90 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_07fb8aebb91c",
-      "title": "Claude Devs 博文解析限制 Claude 表现的 agent harness 反模式并分享修复技能 / Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find a...",
-      "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
-      "importance_score": 0.7713,
-      "importance_label": "官方更新",
+      "story_id": "story_edcfe83b611d",
+      "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+      "url": "https://www.aibase.com/news/32784",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-09",
       "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_0bf301bbe00a",
-      "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "importance_score": 0.7674,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "openai",
-        "anthropic"
+        "doubao"
       ],
       "lens_topics": []
     },
     {
-      "story_id": "story_744a5f079271",
-      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "importance_score": 0.7661,
-      "importance_label": "官方更新",
+      "story_id": "story_95441fe86545",
+      "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
+      "url": "https://www.aibase.com/news/32783",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1062b7acf780",
-      "title": "OpenArt 与 Higgsfield：哪种一体式 AI 创意工具更好？ / OpenArt vs Higgsfield: Which All-in-One AI Creative Tool Is Better?",
-      "url": "https://lumalabs.ai/news/openart-vs-higgsfield",
-      "importance_score": 0.7658,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_371319454d4a",
-      "title": "Higgsfield 与 Veo：哪个能制作出更好的 AI 视频？ / Higgsfield vs Veo: Which Makes Better AI Video?",
-      "url": "https://lumalabs.ai/news/higgsfield-vs-veo",
-      "importance_score": 0.7655,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-07",
+      "archive_date": "2026-12-09",
       "company_topics": [
         "google-gemini"
       ],
       "lens_topics": []
     },
     {
-      "story_id": "story_a6333a405096",
-      "title": "Adobe Firefly 与 Midjourney：哪个更适合商业工作？ / Adobe Firefly vs Midjourney: Which Is Better for Commercial Work?",
-      "url": "https://lumalabs.ai/news/adobe-firefly-vs-midjourney",
-      "importance_score": 0.7652,
-      "importance_label": "官方更新",
+      "story_id": "story_89a5318f09cc",
+      "title": "苹果加速推进J595桌面AI机器人研发，目标2027年底前正式上市",
+      "url": "https://www.aibase.com/news/32788",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
       "source_count": 1,
-      "archive_date": "2026-12-07",
+      "archive_date": "2026-12-09",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_81ac573804cc",
+      "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+      "url": "https://www.aibase.com/news/32787",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_7b6db2cb0d7b",
+      "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+      "url": "https://www.aibase.com/news/32782",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_74148a84c595",
+      "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
+      "url": "https://www.aibase.com/news/32786",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4c0a21535ba0",
+      "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+      "url": "https://www.aibase.com/news/32781",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-09",
+      "company_topics": [
+        "anthropic"
+      ],
       "lens_topics": []
     }
   ]
