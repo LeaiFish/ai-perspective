@@ -3,12 +3,45 @@
   "name": "MCP 与工具调用",
   "description": "模型连接外部世界：MCP 生态、function calling 与工具链集成。",
   "group": "tech",
-  "item_count": 0,
-  "listed_count": 0,
-  "recent_item_count": 0,
-  "latest_title": "",
-  "latest_published_at": "",
+  "item_count": 2,
+  "listed_count": 2,
+  "recent_item_count": 2,
+  "latest_title": "Claude Managed Agents 异步工具公测",
+  "latest_published_at": "2026-12-09T20:38:02Z",
   "items_url": "data/topics/mcp.json",
-  "generated_at": "2026-12-09T19:20:51.998140Z",
-  "items": []
+  "generated_at": "2026-12-09T21:41:20.046576Z",
+  "items": [
+    {
+      "id": "story_2e281b334f29",
+      "story_id": "story_2e281b334f29",
+      "title": "Claude Managed Agents 异步工具公测",
+      "title_zh": "Claude Managed Agents 异步工具公测",
+      "title_en": "Async tools are in public beta for Claude Managed Agents.",
+      "url": "https://x.com/ClaudeDevs/status/2130763926438822031",
+      "summary": "Claude Managed Agents 的异步工具已进入公开测试。 创建会话时启用 `async_tools`，智能体就能在内置工具、MCP 和自定义工具运行的同时回复你的消息。 文档：https://platform.claude.com/docs/en/managed-agents/async-tools",
+      "recommend_reason_zh": null,
+      "source": "X：Claude Devs (@ClaudeDevs)",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-09T20:38:02Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "story_f1822c1a4270",
+      "story_id": "story_f1822c1a4270",
+      "title": "v2.1.341",
+      "title_zh": null,
+      "title_en": null,
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "summary": "更改内容 添加了 customHeadersHelper ，这是一个将 HTTP 标头添加到模型请求的命令的设置，适用于需要短期令牌的网关 修复了当“defaultMode”：“default”位于托管或用户设置的顶层时以自动模式启动的会话；它们现在以手动模式启动修复了当设置 DISABLE_TELEMETRY 或 DO_NOT_TRACK 或编辑器的遥测功能在 VS Code 中关闭时，claude.ai 帐户中的插件和技能不会同步的问题修复了远程 MCP 服务器询问您的问题",
+      "recommend_reason_zh": null,
+      "source": "Claude Code Releases",
+      "source_name": "Curated Media",
+      "site_id": "curated_media",
+      "published_at": "2026-12-09T20:25:55Z",
+      "source_count": 1,
+      "curated": true
+    }
+  ]
 }
