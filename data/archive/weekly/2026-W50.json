@@ -4,52 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-10T15:27:02.049034Z",
+  "generated_at": "2026-12-10T17:16:20.184608Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
-  "story_count": 1559,
-  "unique_story_count": 1556,
+  "story_count": 1886,
+  "unique_story_count": 1599,
   "counts": {
     "by_company_topic": {
-      "anthropic": 271,
-      "apple": 7,
+      "anthropic": 346,
+      "apple": 9,
       "cursor": 3,
       "deepseek": 15,
-      "doubao": 14,
-      "google-gemini": 134,
-      "huggingface": 20,
+      "doubao": 17,
+      "google-gemini": 178,
+      "huggingface": 27,
       "hunyuan": 3,
-      "kimi": 13,
-      "meta-llama": 14,
-      "microsoft": 21,
-      "minimax": 27,
-      "nvidia": 69,
-      "openai": 210,
-      "openrouter": 27,
-      "perplexity": 11,
-      "qwen": 23,
-      "xai": 29
+      "kimi": 18,
+      "meta-llama": 20,
+      "microsoft": 25,
+      "minimax": 29,
+      "nvidia": 83,
+      "openai": 264,
+      "openrouter": 29,
+      "perplexity": 13,
+      "qwen": 28,
+      "xai": 30
     },
     "by_lens_topic": {
-      "agent-ecosystem": 286,
-      "monetization": 42,
-      "product-entry": 42,
-      "workplace": 45
+      "agent-ecosystem": 340,
+      "monetization": 54,
+      "product-entry": 53,
+      "workplace": 59
     },
     "by_importance_label": {
-      "值得关注": 1239,
-      "多源热议": 41,
-      "官方更新": 126,
-      "行业动态": 153
+      "值得关注": 1475,
+      "多源热议": 47,
+      "官方更新": 165,
+      "行业动态": 199
     },
     "by_source_count_bucket": {
-      "1": 1463,
-      "2": 54,
-      "3+": 42
+      "1": 1774,
+      "2": 63,
+      "3+": 49
     }
   },
   "top_stories": [
@@ -69,6 +70,19 @@
         "product-entry",
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_a11ad079b5dc",
+      "title": "使用 Gemini 中新的互联应用程序处理更多待办事项。 / Hand off more to-dos with new connected apps in Gemini.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
+      "importance_score": 0.8513,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-11",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_f7ef01fbb340",
@@ -141,6 +155,32 @@
       ]
     },
     {
+      "story_id": "story_39e1b97e0bb1",
+      "title": "SynthID 检测器的新更新 / New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "importance_score": 0.8433,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-11",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_101398fc3852",
+      "title": "Playground 正在扩展到世界上更多的国家和语言。 / Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "importance_score": 0.8433,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-11",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c929ec7ac44d",
       "title": "Genie for Financial Services brings proven AI to banks, insurers and capital markets firms, grounded in their own governed data.",
       "url": "https://www.databricks.com/blog/genie-for-financial-services",
@@ -149,6 +189,45 @@
       "source_count": 1,
       "archive_date": "2026-12-10",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_85f62283917f",
+      "title": "Genie Code CLI 全面可用：数据和人工智能的本地编码代理 / Genie Code CLI is Generally Available: A local coding agent for data and AI",
+      "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+      "importance_score": 0.8429,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-11",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_a944fc0d33ef",
+      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia",
+      "importance_score": 0.8408,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-11",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d16a2d465dc1",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "importance_score": 0.8407,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-11",
+      "company_topics": [
+        "google-gemini"
+      ],
       "lens_topics": []
     },
     {
@@ -308,6 +387,32 @@
       "source_count": 1,
       "archive_date": "2026-12-07",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_86ebfce58fd5",
+      "title": "Color 如何用 Hugging Face 开源语音框架优化实时语音管线 / Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "importance_score": 0.8203,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-11",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_5ae0b6d62dac",
+      "title": "Phonon TTS 新增十种语言，端侧小模型支持 15 种语言 / Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "importance_score": 0.8203,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-11",
+      "company_topics": [
+        "huggingface"
+      ],
       "lens_topics": []
     },
     {
@@ -482,117 +587,6 @@
       "source_count": 1,
       "archive_date": "2026-12-10",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_97f61073bbcb",
-      "title": "IBM 讲解 CUGA 智能体如何主动唤醒并在 Discord 汇报结果 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "importance_score": 0.8103,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-10",
-      "company_topics": [
-        "huggingface"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_f374bb046ae1",
-      "title": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频",
-      "url": "https://qwen.ai/blog?id=qwen-svg",
-      "importance_score": 0.808,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-10",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c6fe3adabb29",
-      "title": "OpenRouter 讲解 Subagents 工作原理与省钱条件，附实测数据 / Subagents: How They Work and When They Save Money",
-      "url": "https://openrouter.ai/blog/tutorials/subagents",
-      "importance_score": 0.808,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_7a5d8c4190b2",
-      "title": "Krea Originals 02: RECESS",
-      "url": "https://www.krea.ai/blog/krea-originals-02-recess",
-      "importance_score": 0.808,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4b04e1b1e3ca",
-      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "importance_score": 0.8054,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "anthropic",
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_546526d906a3",
-      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "importance_score": 0.8041,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-10",
-      "company_topics": [
-        "kimi",
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_30e873c31559",
-      "title": "扩大对关键漏洞的协调响应 / Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "importance_score": 0.804,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-09",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7b1eb5430174",
-      "title": "与Gemini一起减轻婚礼策划压力的 7 种方法 / 7 ways to take the stress out of wedding planning with Gemini",
-      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini",
-      "importance_score": 0.8022,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-10",
-      "company_topics": [
-        "google-gemini"
-      ],
       "lens_topics": []
     }
   ]
