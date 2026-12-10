@@ -3,13 +3,13 @@
   "name": "通义千问 / Qwen",
   "description": "阿里通义千问 Qwen 系列：旗舰模型、开源权重、端侧与多模态迭代。",
   "group": "company",
-  "item_count": 185,
-  "listed_count": 185,
-  "recent_item_count": 128,
+  "item_count": 186,
+  "listed_count": 186,
+  "recent_item_count": 129,
   "latest_title": "Qwen-SVG",
   "latest_published_at": "2026-12-10T12:50:21Z",
   "items_url": "data/topics/qwen.json",
-  "generated_at": "2026-12-10T17:16:20.184608Z",
+  "generated_at": "2026-12-10T21:16:01.945915Z",
   "items": [
     {
       "id": "c64852424022596964b93f97c0ad0bd8bf7a8122",
@@ -76,6 +76,22 @@
       "curated": false
     },
     {
+      "id": "story_3f6e1c1c6fa6",
+      "story_id": "story_3f6e1c1c6fa6",
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "title_zh": null,
+      "title_en": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+      "summary": "小语言模型很少运行生产决策，因为它们在没有微调的情况下跟踪大型模型。然而参数计数主要限制了知识，单遍深度限制了多步推理。对于分类、标记和重新排序，0.8B 模型的预训练特征已经足够，只需要监督。",
+      "recommend_reason_zh": null,
+      "source": "Apple Machine Learning Research",
+      "source_name": "Apple Machine Learning Research",
+      "site_id": "official_ai",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
       "id": "story_f374bb046ae1",
       "story_id": "story_f374bb046ae1",
       "title": "Qwen-SVG：以纯代码表示统一生成视觉、语言与音频",
@@ -108,10 +124,10 @@
       "curated": false
     },
     {
-      "id": "story_59b8c8d3ebb1",
-      "story_id": "story_59b8c8d3ebb1",
-      "title": "Dharma 在 Lenovo ThinkStation PGX 上演示 24 小时内训练并部署企业数据防护 AI 网关",
-      "title_zh": "Dharma 在 Lenovo ThinkStation PGX 上演示 24 小时内训练并部署企业数据防护 AI 网关",
+      "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+      "story_id": null,
+      "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+      "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
       "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "summary": "Dharma 在 Lenovo 与 NVIDIA 举办的 24 小时 hackathon 中，基于 ThinkStation PGX（GB10，128 GB 统一内存）搭建了企业敏感数据防护系统：训练 Qwen3.5-2B LoRA 匿名化模型（7,695 份文档 68 分钟）与 d1-600M 决策模型，并将两者量化到 NVFP4。",
@@ -120,7 +136,7 @@
       "source_name": "Hugging Face Blog",
       "site_id": "official_ai",
       "published_at": "2026-12-09T19:14:53Z",
-      "source_count": 2,
+      "source_count": 1,
       "curated": true
     },
     {

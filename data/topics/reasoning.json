@@ -3,13 +3,13 @@
   "name": "推理能力",
   "description": "模型推理与思维链：推理模型、数学/逻辑基准、test-time compute。",
   "group": "tech",
-  "item_count": 2,
-  "listed_count": 2,
-  "recent_item_count": 2,
+  "item_count": 4,
+  "listed_count": 4,
+  "recent_item_count": 4,
   "latest_title": "OpenAI preps GPT-6.3 Astra with persistent reasoning option",
   "latest_published_at": "2026-12-10T09:36:20Z",
   "items_url": "data/topics/reasoning.json",
-  "generated_at": "2026-12-10T17:16:20.184608Z",
+  "generated_at": "2026-12-10T21:16:01.945915Z",
   "items": [
     {
       "id": "story_eb361345ffc8",
@@ -42,6 +42,38 @@
       "published_at": "2026-12-10T07:35:15Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "story_8e438f4984e2",
+      "story_id": "story_8e438f4984e2",
+      "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+      "title_zh": null,
+      "title_en": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+      "url": "https://machinelearning.apple.com/research/astra-bench",
+      "summary": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolvin…",
+      "recommend_reason_zh": null,
+      "source": "Apple Machine Learning Research",
+      "source_name": "Apple Machine Learning Research",
+      "site_id": "official_ai",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "story_3f6e1c1c6fa6",
+      "story_id": "story_3f6e1c1c6fa6",
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "title_zh": null,
+      "title_en": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+      "summary": "小语言模型很少运行生产决策，因为它们在没有微调的情况下跟踪大型模型。然而参数计数主要限制了知识，单遍深度限制了多步推理。对于分类、标记和重新排序，0.8B 模型的预训练特征已经足够，只需要监督。",
+      "recommend_reason_zh": null,
+      "source": "Apple Machine Learning Research",
+      "source_name": "Apple Machine Learning Research",
+      "site_id": "official_ai",
+      "published_at": "2026-12-10T00:00:00Z",
+      "source_count": 1,
+      "curated": true
     }
   ]
 }
