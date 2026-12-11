@@ -1,0 +1,102 @@
+{
+  "report_id": "4da204350893fc66224ec98d998c0c3dac2f044711c53451139e5bd5ae0a2fc3",
+  "period_end": "2026-12-11T03:17:15.981791Z",
+  "judgments": [
+    {
+      "id": "persistent-assistants-expand-access",
+      "title": "办公助手进 Gmail 和飞书，消息与审批成为交办入口",
+      "status": "保留",
+      "previous_rank": 1,
+      "current_rank": 1,
+      "reason": "继续列第一。Duet 取消候补，叠加 Gmail、飞书和 Dot 邮件的入口变化，影响可直接交办工作的用户范围。"
+    },
+    {
+      "id": "research-coding-agent-output",
+      "title": "研究者用编程助手多开了项目，六个月内论文提交量未明显增加",
+      "status": "保留",
+      "previous_rank": 2,
+      "current_rank": 2,
+      "reason": "继续列第二。随机试验同时记录项目启动和六个月论文产出，仍为最有可比性的使用结果。"
+    },
+    {
+      "id": "wearable-agent-task-access",
+      "title": "Gemini 眼镜开售，随身入口是否常用仍看具体任务",
+      "status": "换入",
+      "previous_rank": null,
+      "current_rank": 3,
+      "reason": "换入第三。Gemini 眼镜实际开售，与原有 Muse Charm 用户反馈合读，可区分入口开放与用户是否常用。"
+    },
+    {
+      "id": "internal-agent-usage-and-permissions",
+      "title": "团队共用助手开始获得独立身份，也需要能换负责人",
+      "status": "移出",
+      "previous_rank": 3,
+      "current_rank": null,
+      "reason": "保留完整判断。团队 mini 仍在预览，眼镜已由预订转为零售并有明确美韩账号范围，因此换出原第三。"
+    },
+    {
+      "id": "voice",
+      "title": "语音助手处理任务时，也能继续和人说话",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "原有语音交互机制还成立。眼镜到达实际零售更直接改变哪些人能使用随身入口。"
+    },
+    {
+      "id": "household",
+      "title": "家庭用 AI 做起保修台账和账单工具，留下的是能直接用的版本",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "家庭案例仍体现有可用产物，单户样本不足以替代首屏的跨产品部署或有对照的工作结果。"
+    },
+    {
+      "id": "proactive-shopping",
+      "title": "小豆可反馈主动消息，Grok Bot 可跟踪补货",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "补货订阅与主动消息反馈仍是具体用法，今天新增可核细节主要落在商家如何接手交易。"
+    },
+    {
+      "id": "connector-workflows",
+      "title": "连接器除了提供工具，也开始附带工作流程",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "编排能力的原有依据有效，首屏办公交办同时覆盖明确任务入口、部署范围与账号授权。"
+    },
+    {
+      "id": "assistant-phone-tests",
+      "title": "两款助手都能代问餐厅排队，并留下回执",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "保留一次性测试与回执，拒接名单的版本补证未增加独立重复测试。"
+    },
+    {
+      "id": "shopping-checkout-tests",
+      "title": "代购能走到付款，取决于商家的授权与结账方式",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "图片定制和韩国 CJ ONSTYLE 澄清了结账去向。美国灰度和单商家流程的外推范围比团队交办小。"
+    },
+    {
+      "id": "editable-video-draft",
+      "title": "生成后的成果可以继续编辑，运行过程也能交给同事审阅",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "剪映草稿和 Codex 审阅已验证关键环节，今天更显著的增量发生在工作流续跑和眼镜入口。"
+    },
+    {
+      "id": "parallel-projects-and-session-recovery",
+      "title": "并行项目上线后，换端和迁移时也要接得回原任务",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "Claude Code 续跑机制有实质产品增量。现有证据还无法量化重做减少多少，暂排在有对照结果与实物开售之后。"
+    }
+  ]
+}
