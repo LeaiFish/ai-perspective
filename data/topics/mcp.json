@@ -6,11 +6,27 @@
   "item_count": 2,
   "listed_count": 2,
   "recent_item_count": 2,
-  "latest_title": "OpenRouter 演示用 Gemini 4 Neon、Nano Banana 3 与 Claude Fable 5.2 分工搭建落地页",
-  "latest_published_at": "2026-12-11T14:45:06Z",
+  "latest_title": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+  "latest_published_at": "2026-12-11T19:00:02Z",
   "items_url": "data/topics/mcp.json",
-  "generated_at": "2026-12-11T18:39:47.321090Z",
+  "generated_at": "2026-12-11T22:19:27.796138Z",
   "items": [
+    {
+      "id": "story_9c41cdf28c6e",
+      "story_id": "story_9c41cdf28c6e",
+      "title": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+      "title_zh": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+      "title_en": "It's a built-in MCP server, off by default. Run /mcp, enable computer-use, then grant Accessibility and Screen Recording.",
+      "url": "https://x.com/adocomplete/status/2131464040316805185",
+      "summary": "Ado Kukic 介绍 Claude Code 内置一个默认关闭的 computer-use MCP 服务器：运行 /mcp 启用 computer-use，再授予辅助功能与屏幕录制权限。 Claude 会把它当作最后手段，调用顺序为 MCP server 优先，其次 Bash，再到 Chrome，最后才是屏幕操作。",
+      "recommend_reason_zh": null,
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-11T19:00:02Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_e4928aac56a9",
       "story_id": "story_e4928aac56a9",
@@ -24,22 +40,6 @@
       "source_name": "AI HOT",
       "site_id": "aihot",
       "published_at": "2026-12-11T14:45:06Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_f675f68dacff",
-      "story_id": "story_f675f68dacff",
-      "title": "GitHub Copilot 中的编程工具调用",
-      "title_zh": "GitHub Copilot 中的编程工具调用",
-      "title_en": "Programmatic tool calling in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-      "summary": "您现在可以选择在 GitHub Copilot CLI、GitHub Copilot 应用程序和 Copilot SDK（公共预览版中提供）中调用编程工具。 GitHub Copilot 中调用的编程工具一文首先出现在 GitHub 博客上。",
-      "recommend_reason_zh": null,
-      "source": "GitHub Changelog",
-      "source_name": "GitHub Changelog",
-      "site_id": "official_ai",
-      "published_at": "2026-12-10T19:34:24Z",
       "source_count": 1,
       "curated": true
     }
