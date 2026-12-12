@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-12T17:19:03.267833Z",
+  "generated_at": "2026-12-12T20:59:44.169010Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08",
@@ -14,11 +14,11 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "story_count": 2204,
-  "unique_story_count": 2004,
+  "story_count": 2167,
+  "unique_story_count": 2026,
   "counts": {
     "by_company_topic": {
-      "anthropic": 381,
+      "anthropic": 374,
       "apple": 8,
       "cursor": 3,
       "deepseek": 28,
@@ -28,30 +28,30 @@
       "hunyuan": 4,
       "kimi": 18,
       "meta-llama": 16,
-      "microsoft": 29,
+      "microsoft": 30,
       "minimax": 29,
       "nvidia": 87,
-      "openai": 366,
-      "openrouter": 32,
-      "perplexity": 12,
+      "openai": 346,
+      "openrouter": 30,
+      "perplexity": 13,
       "qwen": 28,
-      "xai": 38,
+      "xai": 37,
       "zhipu": 2
     },
     "by_lens_topic": {
       "agent-ecosystem": 381,
-      "monetization": 69,
-      "product-entry": 55,
-      "workplace": 72
+      "monetization": 67,
+      "product-entry": 54,
+      "workplace": 73
     },
     "by_importance_label": {
-      "值得关注": 1737,
+      "值得关注": 1702,
       "多源热议": 56,
-      "官方更新": 189,
+      "官方更新": 187,
       "行业动态": 222
     },
     "by_source_count_bucket": {
-      "1": 2066,
+      "1": 2029,
       "2": 80,
       "3+": 58
     }
@@ -138,6 +138,21 @@
         "google-gemini"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_c2204d32305e",
+      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "importance_score": 0.8501,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-13",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
     },
     {
       "story_id": "story_f79bc0480dbb",
@@ -246,6 +261,19 @@
       "lens_topics": [
         "agent-ecosystem",
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_829fa6a021c9",
+      "title": "构建第二个情报前沿实际上需要什么 / What It Actually Takes to Build on the Second Frontier of Intelligence",
+      "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+      "importance_score": 0.8379,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-13",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
       ]
     },
     {
@@ -554,32 +582,6 @@
       "source_count": 1,
       "archive_date": "2026-12-08",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e5e1f1c47c3b",
-      "title": "OpenRouter 实测语义缓存：相似度阈值为何送错答案，如何加一步校验修复 / Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer",
-      "url": "https://openrouter.ai/blog/tutorials/semantic-caching",
-      "importance_score": 0.8197,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "openrouter"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c62d0b5082de",
-      "title": "OpenRouter 教程：如何检测 LLM 拒答并回退到另一个模型 / LLM Refusal: How to Detect It and Fall Back to Another Model",
-      "url": "https://openrouter.ai/blog/tutorials/llm-refusal-fallback",
-      "importance_score": 0.8197,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-08",
-      "company_topics": [
-        "openrouter"
-      ],
       "lens_topics": []
     }
   ]
