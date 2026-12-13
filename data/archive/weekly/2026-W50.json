@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-13T03:02:52.622158Z",
+  "generated_at": "2026-12-13T06:57:02.534947Z",
   "daily_dates": [
     "2026-12-07",
     "2026-12-08",
@@ -14,46 +14,46 @@
     "2026-12-12",
     "2026-12-13"
   ],
-  "story_count": 2141,
-  "unique_story_count": 2044,
+  "story_count": 2145,
+  "unique_story_count": 2062,
   "counts": {
     "by_company_topic": {
-      "anthropic": 372,
+      "anthropic": 374,
       "apple": 8,
       "cursor": 3,
-      "deepseek": 28,
+      "deepseek": 25,
       "doubao": 17,
       "google-gemini": 207,
-      "huggingface": 27,
+      "huggingface": 28,
       "hunyuan": 4,
       "kimi": 18,
       "meta-llama": 16,
       "microsoft": 29,
       "minimax": 29,
-      "nvidia": 86,
-      "openai": 334,
+      "nvidia": 85,
+      "openai": 332,
       "openrouter": 30,
       "perplexity": 13,
       "qwen": 28,
       "xai": 36,
-      "zhipu": 2
+      "zhipu": 1
     },
     "by_lens_topic": {
-      "agent-ecosystem": 373,
-      "monetization": 66,
+      "agent-ecosystem": 372,
+      "monetization": 64,
       "product-entry": 54,
       "workplace": 70
     },
     "by_importance_label": {
-      "值得关注": 1688,
-      "多源热议": 57,
+      "值得关注": 1693,
+      "多源热议": 56,
       "官方更新": 179,
       "行业动态": 217
     },
     "by_source_count_bucket": {
-      "1": 2002,
-      "2": 80,
-      "3+": 59
+      "1": 2009,
+      "2": 78,
+      "3+": 58
     }
   },
   "top_stories": [
@@ -262,21 +262,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_c2204d32305e",
-      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "importance_score": 0.8352,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-13",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_47383527e027",
       "title": "Best Creative-as-a-Service Platforms for Brand Teams",
       "url": "https://lumalabs.ai/news/creative-service-platforms-brand-teams",
@@ -471,6 +456,21 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_c2204d32305e",
+      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "importance_score": 0.8262,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-13",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_1e868b2781ed",
       "title": "2026 年 12 月 LangChain Newsletter：代理工程现状研究结果和新版本 / December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
       "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
@@ -491,19 +491,6 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-12",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_829fa6a021c9",
-      "title": "构建第二个情报前沿实际上需要什么 / What It Actually Takes to Build on the Second Frontier of Intelligence",
-      "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
-      "importance_score": 0.8234,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-13",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
@@ -582,6 +569,19 @@
       "source_count": 1,
       "archive_date": "2026-12-08",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e5e1f1c47c3b",
+      "title": "OpenRouter 实测语义缓存：相似度阈值为何送错答案，如何加一步校验修复 / Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer",
+      "url": "https://openrouter.ai/blog/tutorials/semantic-caching",
+      "importance_score": 0.8197,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-08",
+      "company_topics": [
+        "openrouter"
+      ],
       "lens_topics": []
     }
   ]
