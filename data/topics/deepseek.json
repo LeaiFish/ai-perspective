@@ -3,13 +3,13 @@
   "name": "DeepSeek",
   "description": "DeepSeek（深度求索）的模型发布、开源权重、推理成本与技术报告。",
   "group": "company",
-  "item_count": 158,
-  "listed_count": 158,
+  "item_count": 159,
+  "listed_count": 159,
   "recent_item_count": 100,
   "latest_title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
   "latest_published_at": "2026-12-14T02:13:42.769959Z",
   "items_url": "data/topics/deepseek.json",
-  "generated_at": "2026-12-14T03:14:51.687294Z",
+  "generated_at": "2026-12-14T07:06:10.772940Z",
   "items": [
     {
       "id": "story_0a3fc09a84b0",
@@ -42,6 +42,22 @@
       "published_at": "2026-12-14T02:13:42.769959Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "story_c894b4097f5f",
+      "story_id": "story_c894b4097f5f",
+      "title": "使用 vLLM Ascend 在 Atlas 950 SuperPoD 上提供 DeepSeek-V4.1-Flash",
+      "title_zh": "使用 vLLM Ascend 在 Atlas 950 SuperPoD 上提供 DeepSeek-V4.1-Flash",
+      "title_en": "Serving DeepSeek-V4.1-Flash on Atlas 950 SuperPoD with vLLM Ascend",
+      "url": "https://vllm.ai/blog/2026-12-14-atlas-950-superpod-deepseek-v41-flash",
+      "summary": "我们在 64-NPU Atlas 950 SuperPoD 配置上使用 vLLM Ascend 评估了 DeepSeek-V4.1-Flash 解码。 128K/1K 基准测试涵盖六种批量大小。",
+      "recommend_reason_zh": null,
+      "source": "vLLM Blog",
+      "source_name": "vLLM Blog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-14T00:00:00Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "story_e62b42a2a86a",
