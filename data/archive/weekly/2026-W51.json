@@ -4,68 +4,66 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-14T17:59:06.418725Z",
+  "generated_at": "2026-12-14T23:14:52.911147Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15"
   ],
-  "story_count": 953,
-  "unique_story_count": 791,
+  "story_count": 1025,
+  "unique_story_count": 892,
   "counts": {
     "by_company_topic": {
-      "anthropic": 154,
-      "apple": 12,
+      "anthropic": 158,
+      "apple": 22,
       "cursor": 1,
-      "deepseek": 36,
-      "doubao": 13,
-      "google-gemini": 94,
-      "huggingface": 9,
+      "deepseek": 40,
+      "doubao": 14,
+      "google-gemini": 102,
+      "huggingface": 11,
       "hunyuan": 1,
       "kimi": 7,
       "meta-llama": 4,
-      "microsoft": 8,
+      "microsoft": 9,
       "minimax": 6,
-      "nvidia": 28,
-      "openai": 162,
-      "openrouter": 5,
-      "perplexity": 1,
-      "qwen": 8,
-      "xai": 11,
+      "nvidia": 30,
+      "openai": 189,
+      "openrouter": 8,
+      "perplexity": 5,
+      "qwen": 9,
+      "xai": 12,
       "zhipu": 1
     },
     "by_lens_topic": {
-      "agent-ecosystem": 169,
-      "monetization": 32,
-      "product-entry": 17,
-      "workplace": 35
+      "agent-ecosystem": 195,
+      "monetization": 35,
+      "product-entry": 27,
+      "workplace": 37
     },
     "by_importance_label": {
-      "值得关注": 769,
-      "多源热议": 23,
-      "官方更新": 89,
-      "行业动态": 72
+      "值得关注": 812,
+      "多源热议": 22,
+      "官方更新": 109,
+      "行业动态": 82
     },
     "by_source_count_bucket": {
-      "1": 883,
+      "1": 955,
       "2": 45,
       "3+": 25
     }
   },
   "top_stories": [
     {
-      "story_id": "story_6e623f569900",
-      "title": "认识新的 Gemini 代理，旨在保持领先地位 / Meet the new Gemini agent, built to stay steps ahead",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
-      "importance_score": 0.8745,
+      "story_id": "story_9e4504a3e5c8",
+      "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面 / Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "importance_score": 0.8889,
       "importance_label": "官方更新",
-      "source_count": 2,
+      "source_count": 3,
       "archive_date": "2026-12-15",
       "company_topics": [
-        "google-gemini"
+        "openai"
       ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
+      "lens_topics": []
     },
     {
       "story_id": "story_acc79823e0f2",
@@ -83,6 +81,21 @@
       ]
     },
     {
+      "story_id": "story_6e623f569900",
+      "title": "认识新的 Gemini 代理，旨在保持领先地位 / Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+      "importance_score": 0.8615,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_eefa9f54821b",
       "title": "Codex CLI 0.177.4",
       "url": "https://developers.openai.com/codex/changelog",
@@ -96,10 +109,27 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_d9216255a239",
+      "title": "Gemini 4 Carbon is now available on the Perplexity Orchestrator API",
+      "url": "https://community.perplexity.ai/t/gemini-4-carbon-is-now-available-on-the-perplexity-orchestrator-api/7062",
+      "importance_score": 0.8455,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "google-gemini",
+        "perplexity"
+      ],
+      "lens_topics": [
+        "monetization",
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_06b1d5da04a1",
       "title": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "importance_score": 0.852,
+      "importance_score": 0.8438,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -109,26 +139,10 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_a252203a246a",
-      "title": "Gemini Live 迄今为止最大的升级 / The biggest upgrade to Gemini Live yet",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-      "importance_score": 0.8495,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": [
-        "product-entry",
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_40d0d99b5732",
-      "title": "我们如何将 LangSmith Chat 重建为持久代理 / How we rebuilt LangSmith Chat into a persistent agent",
-      "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
-      "importance_score": 0.844,
+      "story_id": "story_a8a0fae8282f",
+      "title": "无论您在 LangSmith 工作的任何地方，Polly 都随叫随到 / Polly is generally available everywhere you work in LangSmith",
+      "url": "https://www.langchain.com/blog/polly-langsmith-ga",
+      "importance_score": 0.8437,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -138,15 +152,30 @@
       ]
     },
     {
-      "story_id": "story_fe24807994e5",
-      "title": "打破电信 AI 玻璃天花板：AT&T 如何在 Databricks 上构建开放电信 (OTel) 2.5 / Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
-      "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
-      "importance_score": 0.8427,
+      "story_id": "story_57397796f03a",
+      "title": "Polly 简介：您的 AI 代理工程师 / Introducing Polly: Your AI Agent Engineer",
+      "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+      "importance_score": 0.8437,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_39c0d773afb6",
+      "title": "使用 LangSmith 调试深度代理 / Debugging Deep Agents with LangSmith",
+      "url": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
+      "importance_score": 0.8404,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_02dc94138f27",
@@ -164,10 +193,25 @@
       ]
     },
     {
-      "story_id": "story_c2935fbe7bd9",
-      "title": "Production AI Playbook: Extending AI Agent capabilities in workflows",
-      "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows",
-      "importance_score": 0.8385,
+      "story_id": "story_e3e01166ddd9",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "importance_score": 0.8389,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_042487b3798f",
+      "title": "生产深度代理背后的运行时 / The Runtime Behind Production Deep Agents",
+      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
+      "importance_score": 0.8377,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -177,10 +221,76 @@
       ]
     },
     {
+      "story_id": "story_a252203a246a",
+      "title": "Gemini Live 迄今为止最大的升级 / The biggest upgrade to Gemini Live yet",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+      "importance_score": 0.8365,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "product-entry",
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_40d0d99b5732",
+      "title": "我们如何将 LangSmith Chat 重建为持久代理 / How we rebuilt LangSmith Chat into a persistent agent",
+      "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+      "importance_score": 0.8308,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_fe24807994e5",
+      "title": "打破电信 AI 玻璃天花板：AT&T 如何在 Databricks 上构建开放电信 (OTel) 2.5 / Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
+      "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
+      "importance_score": 0.8297,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c2935fbe7bd9",
+      "title": "生产 AI 手册：在工作流程中扩展 AI 代理功能 / Production AI Playbook: Extending AI Agent capabilities in workflows",
+      "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows",
+      "importance_score": 0.8258,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_a94e6bc6ad65",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "importance_score": 0.8257,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_73454b88fc2f",
       "title": "Introducing a model router for Claude Enterprise",
       "url": "https://claude.com/resources/articles/auto-model-router",
-      "importance_score": 0.8358,
+      "importance_score": 0.8257,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-15",
@@ -193,7 +303,7 @@
       "story_id": "story_5b9f50beb399",
       "title": "DeepSeek-V4.1-Flash-1214 更新",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "importance_score": 0.8358,
+      "importance_score": 0.8257,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-15",
@@ -208,7 +318,7 @@
       "story_id": "story_32d4534268be",
       "title": "Make your own phone widgets with Claude",
       "url": "https://claude.com/resources/articles/make-widgets",
-      "importance_score": 0.8358,
+      "importance_score": 0.8257,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-15",
@@ -218,6 +328,32 @@
       "lens_topics": [
         "product-entry"
       ]
+    },
+    {
+      "story_id": "story_03f6e3f98054",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "importance_score": 0.825,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4682101ef5bf",
+      "title": "Skydive in the ChatGPT desktop app for Mac",
+      "url": "https://developers.openai.com/codex/changelog",
+      "importance_score": 0.8187,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_141886ae06a5",
@@ -232,6 +368,19 @@
         "agent-ecosystem",
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_efc6b6dd5e58",
+      "title": "Chat and Work are now in one place",
+      "url": "https://developers.openai.com/codex/changelog",
+      "importance_score": 0.8147,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_e62dd7a3ede2",
@@ -271,10 +420,23 @@
       ]
     },
     {
+      "story_id": "story_d97581ab6fb3",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "importance_score": 0.8087,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_ef4632be76a3",
       "title": "Gemini 应用更新：Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation；Talk it out, and watch Gemini get to work",
       "url": "https://gemini.google/release-notes/#:~:text=2026.12.14",
-      "importance_score": 0.8108,
+      "importance_score": 0.8007,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -284,6 +446,36 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_0875de611d17",
+      "title": "OpenRouter 教程：用 Nano Banana 3 与 MCP 构建 2D 游戏生成器 / How to Build an AI 2D Game Generator with Nano Banana 3 and OpenRouter MCP",
+      "url": "https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3",
+      "importance_score": 0.8007,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "qwen",
+        "google-gemini",
+        "openrouter"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_20828b0d1549",
+      "title": "OpenAI 在 ChatGPT 与 Codex 推出实时电脑操控功能 Skydive / You can now control your computer in real time with Skydive in ChatGPT and Codex.",
+      "url": "https://x.com/OpenAIDevs/status/2132559140262416852",
+      "importance_score": 0.8006,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_5efd3a7f521c",
@@ -300,17 +492,6 @@
       ]
     },
     {
-      "story_id": "story_78594df6a22b",
-      "title": "Meta 计划购买并销毁数百万本图书用于 AI 训练 / This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
-      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai",
-      "importance_score": 0.7921,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_0c178ff82876",
       "title": "细节更清晰，生成更可控｜Seed3D 3.0 正式发布",
       "url": "https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
@@ -324,50 +505,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_b430ef47a2a1",
-      "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新 / What's New:",
-      "url": "https://x.com/GeminiApp/status/2132522045238051174",
-      "importance_score": 0.7892,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_ecd87c19ebf2",
-      "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言 / @GeminiApp Voice is quickly becoming one of the easiest, most natural ways to get help, and today we're also launching new agentic capabi...",
-      "url": "https://x.com/Google/status/2132523568323870951",
-      "importance_score": 0.7865,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_16c8a22d66b5",
-      "title": "DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位",
-      "url": "https://mp.weixin.qq.com/s/kp59x8zx02tD3MjdFRezfw",
-      "importance_score": 0.7853,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "deepseek"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_620fe5aec13c",
       "title": "Meta \"Project Vellum\" 法庭文件曝光：曾包揽全球扫描仪供应以扫描 2000 万本书训练模型 / How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
       "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory",
@@ -376,6 +513,30 @@
       "source_count": 1,
       "archive_date": "2026-12-14",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_78594df6a22b",
+      "title": "Meta 计划购买并销毁数百万本图书用于 AI 训练 / This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+      "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai",
+      "importance_score": 0.7794,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_1358dbd26e39",
+      "title": "Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 功能 / Apple Delaying AI Listening Features on Apple Watch After Backlash",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy",
+      "importance_score": 0.778,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "apple"
+      ],
       "lens_topics": []
     },
     {
@@ -405,135 +566,10 @@
       ]
     },
     {
-      "story_id": "story_4fa258fb5d76",
-      "title": "Placer.ai 通过 Databricks 实现实时 / Placer.ai goes real-time with Databricks",
-      "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
-      "importance_score": 0.7734,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0376c6c13094",
-      "title": "诉讼文件披露 Meta Project Vellum 曾计划购买并扫描 2000 万本书训练 AI / Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "importance_score": 0.7731,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_12f3ef645335",
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra / Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "importance_score": 0.7717,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_576d02ae2c89",
-      "title": "千问智能体上新，欢迎新朋友锦江荟！",
-      "url": "https://mp.weixin.qq.com/s/lMk21BQpWwxyXVnxAdfr-A",
-      "importance_score": 0.7715,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_7b0deb33e6c3",
-      "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查 / AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "importance_score": 0.77,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c2204d32305e",
-      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "importance_score": 0.768,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_90e3aaac201d",
-      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-      "url": "https://www.aibase.com/news/32885",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2d13bad573f4",
-      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-      "url": "https://www.aibase.com/news/32886",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "openai",
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_03af7810b76d",
-      "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
-      "url": "https://www.aibase.com/news/32883",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_223fe231049e",
-      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-      "url": "https://www.aibase.com/news/32882",
-      "importance_score": 0.7674,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_4920bc34e626",
-      "title": "Gemini 应用上线 Agent 优先的新体验 / The Gemini app is now live with a new Agent first experience allowing you to:",
-      "url": "https://x.com/OfficialLoganK/status/2132529795909259707",
-      "importance_score": 0.7666,
+      "story_id": "story_b430ef47a2a1",
+      "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新 / What's New:",
+      "url": "https://x.com/GeminiApp/status/2132522045238051174",
+      "importance_score": 0.7762,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -545,23 +581,10 @@
       ]
     },
     {
-      "story_id": "story_ac3dfe6657f3",
-      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-      "url": "https://www.aibase.com/news/32881",
-      "importance_score": 0.7662,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "kimi"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a3d500b226c0",
-      "title": "Gemini 新智能体面向美国等四国用户免费推出 / Ready to try it out? The new Gemini agent is rolling out today and ramping up over the coming days, free of charge for eligible users in ...",
-      "url": "https://x.com/GeminiApp/status/2132522689176973396",
-      "importance_score": 0.7623,
+      "story_id": "story_996005fa37ff",
+      "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务 / Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant",
+      "importance_score": 0.7746,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -569,23 +592,6 @@
         "google-gemini"
       ],
       "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_4bc98d61ef4d",
-      "title": "Google 改版 Gemini 智能体，新增 Agent 标签页 / Gemini AI is getting a Muse-like agentic makeover",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "importance_score": 0.7621,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "google-gemini",
-        "meta-llama"
-      ],
-      "lens_topics": [
-        "product-entry",
         "agent-ecosystem"
       ]
     }
