@@ -3,13 +3,13 @@
   "name": "部署工程",
   "description": "把模型跑起来：推理优化、显存与成本、Serving 与基础设施。",
   "group": "tech",
-  "item_count": 16,
-  "listed_count": 16,
-  "recent_item_count": 16,
+  "item_count": 18,
+  "listed_count": 18,
+  "recent_item_count": 18,
   "latest_title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
   "latest_published_at": "2026-12-14T02:13:42.769959Z",
   "items_url": "data/topics/inference.json",
-  "generated_at": "2026-12-14T07:06:10.772940Z",
+  "generated_at": "2026-12-14T15:47:45.617556Z",
   "items": [
     {
       "id": "story_0a3fc09a84b0",
@@ -28,6 +28,22 @@
       "curated": false
     },
     {
+      "id": "story_02dc94138f27",
+      "story_id": "story_02dc94138f27",
+      "title": "Don't let infrastructure slow down your agent build",
+      "title_zh": null,
+      "title_en": "Don't let infrastructure slow down your agent build",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "summary": "文章 2026 年 12 月 14 日 不要让基础设施减慢您的代理构建速度 企业代理项目很少会因为代理太难构建而延迟。更常见的是，他们在数据、访问和基础设施方面受到阻碍。克劳德·平台",
+      "recommend_reason_zh": null,
+      "source": "Claude Articles",
+      "source_name": "Claude Articles",
+      "site_id": "official_ai",
+      "published_at": "2026-12-14T00:00:00Z",
+      "source_count": 2,
+      "curated": true
+    },
+    {
       "id": "story_c894b4097f5f",
       "story_id": "story_c894b4097f5f",
       "title": "使用 vLLM Ascend 在 Atlas 950 SuperPoD 上提供 DeepSeek-V4.1-Flash",
@@ -39,6 +55,22 @@
       "source": "vLLM Blog",
       "source_name": "vLLM Blog",
       "site_id": "official_ai",
+      "published_at": "2026-12-14T00:00:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "374f0c1b49faea66dd5c3c3ed9ed605cec953c9f",
+      "story_id": null,
+      "title": "Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单",
+      "title_zh": "Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单",
+      "title_en": "Don't let infrastructure slow down your agent build",
+      "url": "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
+      "summary": "Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。",
+      "recommend_reason_zh": null,
+      "source": "Claude：Blog（网页）",
+      "source_name": "Claude：Blog（网页）",
+      "site_id": "aihot",
       "published_at": "2026-12-14T00:00:00Z",
       "source_count": 1,
       "curated": true

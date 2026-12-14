@@ -4,58 +4,73 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-14T07:06:10.772940Z",
+  "generated_at": "2026-12-14T15:47:45.617556Z",
   "daily_dates": [
     "2026-12-14"
   ],
-  "story_count": 651,
-  "unique_story_count": 651,
+  "story_count": 732,
+  "unique_story_count": 732,
   "counts": {
     "by_company_topic": {
-      "anthropic": 114,
-      "apple": 4,
+      "anthropic": 121,
+      "apple": 6,
       "cursor": 1,
-      "deepseek": 15,
-      "doubao": 6,
-      "google-gemini": 68,
+      "deepseek": 23,
+      "doubao": 8,
+      "google-gemini": 70,
       "huggingface": 9,
       "hunyuan": 1,
-      "kimi": 5,
+      "kimi": 6,
       "meta-llama": 3,
       "microsoft": 8,
       "minimax": 4,
-      "nvidia": 18,
-      "openai": 134,
-      "openrouter": 3,
+      "nvidia": 21,
+      "openai": 140,
+      "openrouter": 4,
       "perplexity": 1,
       "qwen": 6,
       "xai": 9,
       "zhipu": 1
     },
     "by_lens_topic": {
-      "agent-ecosystem": 103,
-      "monetization": 24,
-      "product-entry": 10,
-      "workplace": 25
+      "agent-ecosystem": 117,
+      "monetization": 26,
+      "product-entry": 11,
+      "workplace": 29
     },
     "by_importance_label": {
-      "值得关注": 550,
-      "多源热议": 19,
-      "官方更新": 57,
-      "行业动态": 25
+      "值得关注": 617,
+      "多源热议": 20,
+      "官方更新": 65,
+      "行业动态": 30
     },
     "by_source_count_bucket": {
-      "1": 602,
-      "2": 29,
-      "3+": 20
+      "1": 679,
+      "2": 31,
+      "3+": 22
     }
   },
   "top_stories": [
     {
+      "story_id": "story_acc79823e0f2",
+      "title": "DeepSeek-V4.1-Flash-1214 更新",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "importance_score": 0.8653,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "deepseek"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_eefa9f54821b",
       "title": "Codex CLI 0.177.4",
       "url": "https://developers.openai.com/codex/changelog",
-      "importance_score": 0.8672,
+      "importance_score": 0.8576,
       "importance_label": "官方更新",
       "source_count": 5,
       "archive_date": "2026-12-14",
@@ -65,10 +80,39 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_02dc94138f27",
+      "title": "Don't let infrastructure slow down your agent build",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "importance_score": 0.8403,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_141886ae06a5",
+      "title": "New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps",
+      "url": "https://blog.n8n.io/agent-channels",
+      "importance_score": 0.8183,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_e62dd7a3ede2",
       "title": "Apsara Conference |云监控2.0帮助AI智能体了解系统，也帮助您了解系统 / Apsara Conference | Cloud Monitor 2.0 Helps AI Agents Understand Systems, and Helps You Understand Them",
       "url": "https://www.alibabacloud.com/blog/apsara-conference-%7C-cloud-monitor-2-0-helps-ai-agents-understand-systems-and-helps-you-understand-them_603878",
-      "importance_score": 0.8325,
+      "importance_score": 0.8133,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -78,10 +122,72 @@
       ]
     },
     {
+      "story_id": "story_a2c9a71e2740",
+      "title": "EMR Serverless Ray + Ray Serve: Turning Data and AI Capabilities into High-Concurrency Online Services",
+      "url": "https://www.alibabacloud.com/blog/emr-serverless-ray-%2B-ray-serve-turning-data-and-ai-capabilities-into-high-concurrency-online-services_603880",
+      "importance_score": 0.8133,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_348baadad5b6",
       "title": "AI驱动攻击时代：阿里云正式推出AI安全解决方案 / The Era of AI-Driven Attacks: Alibaba Cloud Officially Launches AI Security Solutions",
       "url": "https://www.alibabacloud.com/blog/the-era-of-ai-driven-attacks-alibaba-cloud-officially-launches-ai-security-solutions_603876",
-      "importance_score": 0.8325,
+      "importance_score": 0.8133,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_5efd3a7f521c",
+      "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频 / Kling 4.5 Preview is here! Now open to subscribers, with API access for select enterprise customers and developers, plus MCP and CLI supp...",
+      "url": "https://x.com/Kling_ai/status/2132491106470564172",
+      "importance_score": 0.799,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": [
+        "monetization",
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_0c178ff82876",
+      "title": "细节更清晰，生成更可控｜Seed3D 3.0 正式发布",
+      "url": "https://seed.bytedance.com/zh/blog/%E7%BB%86%E8%8A%82%E6%9B%B4%E6%B8%85%E6%99%B0-%E7%94%9F%E6%88%90%E6%9B%B4%E5%8F%AF%E6%8E%A7-seed3d-3-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+      "importance_score": 0.7917,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "doubao"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_620fe5aec13c",
+      "title": "Meta \"Project Vellum\" 法庭文件曝光：曾包揽全球扫描仪供应以扫描 2000 万本书训练模型 / How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory",
+      "importance_score": 0.7821,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_db7563a0181b",
+      "title": "AgentScope Durable Brings Super-Agent Architecture to Enterprise Distributed Systems",
+      "url": "https://www.alibabacloud.com/blog/agentscope-durable-brings-super-agent-architecture-to-enterprise-distributed-systems_603884",
+      "importance_score": 0.7773,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -94,7 +200,7 @@
       "story_id": "story_8d1347d310cd",
       "title": "AgentCore 身份和访问治理：企业代理的身份传播和访问控制 / AgentCore Identity and Access Governance: Identity Propagation and Access Control for Enterprise Agents",
       "url": "https://www.alibabacloud.com/blog/agentcore-identity-and-access-governance-identity-propagation-and-access-control-for-enterprise-agents_603877",
-      "importance_score": 0.7965,
+      "importance_score": 0.7773,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -107,8 +213,32 @@
       "story_id": "story_4fa258fb5d76",
       "title": "Placer.ai 通过 Databricks 实现实时 / Placer.ai goes real-time with Databricks",
       "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
-      "importance_score": 0.788,
+      "importance_score": 0.7734,
       "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_12f3ef645335",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra / Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "importance_score": 0.7717,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_7b0deb33e6c3",
+      "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查 / AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
+      "importance_score": 0.77,
+      "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
       "company_topics": [],
@@ -118,7 +248,7 @@
       "story_id": "story_c2204d32305e",
       "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "importance_score": 0.7808,
+      "importance_score": 0.768,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -130,15 +260,64 @@
       ]
     },
     {
-      "story_id": "story_12f3ef645335",
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra / Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "importance_score": 0.7806,
-      "importance_label": "官方更新",
-      "source_count": 2,
+      "story_id": "story_90e3aaac201d",
+      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+      "url": "https://www.aibase.com/news/32885",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2d13bad573f4",
+      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+      "url": "https://www.aibase.com/news/32886",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
       "archive_date": "2026-12-14",
       "company_topics": [
-        "openai"
+        "openai",
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_03af7810b76d",
+      "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+      "url": "https://www.aibase.com/news/32883",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_223fe231049e",
+      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+      "url": "https://www.aibase.com/news/32882",
+      "importance_score": 0.7674,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_ac3dfe6657f3",
+      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+      "url": "https://www.aibase.com/news/32881",
+      "importance_score": 0.7662,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "kimi"
       ],
       "lens_topics": []
     },
@@ -146,7 +325,7 @@
       "story_id": "story_829fa6a021c9",
       "title": "构建第二个情报前沿实际上需要什么 / What It Actually Takes to Build on the Second Frontier of Intelligence",
       "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
-      "importance_score": 0.7703,
+      "importance_score": 0.7577,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -156,10 +335,27 @@
       ]
     },
     {
+      "story_id": "story_626c961bc7d6",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "importance_score": 0.7523,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "openai",
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_414442d10e03",
       "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU / quite a very deep analysis here.",
       "url": "https://x.com/rohanpaul_ai/status/2132268402618343702",
-      "importance_score": 0.7687,
+      "importance_score": 0.7495,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -169,10 +365,25 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_617b84619d4e",
+      "title": "Giving defenders the advantage in the AI transition",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "importance_score": 0.7477,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_dac9ec2382c7",
       "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
       "url": "https://www.aibase.com/news/32876",
-      "importance_score": 0.7676,
+      "importance_score": 0.7464,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -183,7 +394,7 @@
       "story_id": "story_bf5088d7c50b",
       "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
       "url": "https://www.aibase.com/news/32877",
-      "importance_score": 0.7676,
+      "importance_score": 0.7464,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -196,7 +407,7 @@
       "story_id": "story_b5b1a16bb0fb",
       "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
       "url": "https://www.aibase.com/news/32874",
-      "importance_score": 0.7676,
+      "importance_score": 0.7464,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -209,7 +420,7 @@
       "story_id": "story_77009aef3d6a",
       "title": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
       "url": "https://www.aibase.com/news/32875",
-      "importance_score": 0.7676,
+      "importance_score": 0.7464,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -224,7 +435,7 @@
       "story_id": "story_42227c125767",
       "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
       "url": "https://www.aibase.com/news/32879",
-      "importance_score": 0.7676,
+      "importance_score": 0.7464,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -235,7 +446,7 @@
       "story_id": "story_26f91deccf27",
       "title": "自家研究员喊 AI 灭绝概率超 10%，Anthropic CEO 反驳：远没那么高",
       "url": "https://www.aibase.com/news/32873",
-      "importance_score": 0.7676,
+      "importance_score": 0.7464,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -248,7 +459,7 @@
       "story_id": "story_21edb05f9e7e",
       "title": "豆包手机核心功能下线，M153和NaviX Ultra用户可申请补偿",
       "url": "https://www.aibase.com/news/32880",
-      "importance_score": 0.7676,
+      "importance_score": 0.7464,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -261,7 +472,7 @@
       "story_id": "story_0892fe5d1bf0",
       "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
       "url": "https://www.aibase.com/news/32878",
-      "importance_score": 0.7676,
+      "importance_score": 0.7464,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -269,15 +480,29 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_626c961bc7d6",
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-      "importance_score": 0.7619,
+      "story_id": "story_60c27bfb5374",
+      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓 / OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "importance_score": 0.7448,
+      "importance_label": "多源热议",
+      "source_count": 3,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "monetization"
+      ]
+    },
+    {
+      "story_id": "story_53456d036290",
+      "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "importance_score": 0.7438,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-14",
       "company_topics": [
-        "openai",
         "microsoft"
       ],
       "lens_topics": [
@@ -289,7 +514,7 @@
       "story_id": "story_687e803e1ba1",
       "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
       "url": "https://www.aibase.com/news/32872",
-      "importance_score": 0.7579,
+      "importance_score": 0.7378,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -302,7 +527,7 @@
       "story_id": "story_33eea6914336",
       "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
       "url": "https://www.aibase.com/news/32869",
-      "importance_score": 0.7579,
+      "importance_score": 0.7378,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
@@ -315,222 +540,18 @@
       "story_id": "story_3290c085c820",
       "title": "苹果 2027 年拟升级云端AI服务器，M5 Ultra芯片或伴随词元限额收紧",
       "url": "https://www.aibase.com/news/32870",
-      "importance_score": 0.7579,
+      "importance_score": 0.7378,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-14",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_60c27bfb5374",
-      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓 / OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "importance_score": 0.7571,
-      "importance_label": "多源热议",
-      "source_count": 3,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "monetization"
-      ]
-    },
-    {
-      "story_id": "story_6359c2589739",
-      "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-      "url": "https://www.aibase.com/news/32868",
-      "importance_score": 0.7562,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_cf07bd7f42a4",
-      "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
-      "url": "https://www.aibase.com/news/32862",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9b57471b6bec",
-      "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-      "url": "https://www.aibase.com/news/32866",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "apple"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8f45306d6d72",
-      "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
-      "url": "https://www.aibase.com/news/32867",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_75835c5b3c60",
-      "title": "谷歌AI编程工具Antigravity曝出日志写入缺陷，单用户最高录得210TB硬盘损耗",
-      "url": "https://www.aibase.com/news/32865",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_477a5ad80a8a",
-      "title": "OpenAI发布GPT-6.3Astra模型:支持原生运动与声音感知，API速度提升25%",
-      "url": "https://www.aibase.com/news/32860",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1e8c1a7cdae4",
-      "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
-      "url": "https://www.aibase.com/news/32861",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0a3fc09a84b0",
-      "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
-      "url": "https://www.aibase.com/news/32864",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "deepseek",
-        "minimax"
-      ],
-      "lens_topics": [
-        "monetization"
-      ]
-    },
-    {
-      "story_id": "story_050a73184851",
-      "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
-      "url": "https://www.aibase.com/news/32863",
-      "importance_score": 0.7554,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "deepseek",
-        "minimax"
-      ],
-      "lens_topics": [
-        "monetization"
-      ]
-    },
-    {
-      "story_id": "story_617b84619d4e",
-      "title": "Giving defenders the advantage in the AI transition",
-      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
-      "importance_score": 0.7544,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_53456d036290",
-      "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
-      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "importance_score": 0.7534,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_1e868b2781ed",
-      "title": "2026 年 12 月 LangChain Newsletter：代理工程现状研究结果和新版本 / December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
-      "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
-      "importance_score": 0.7462,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_0b4b4b1c8439",
-      "title": "2026 年 11 月 LangChain 时事通讯：我们的 3 亿美元 C 轮融资以及代理商的下一步计划 / November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
-      "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
-      "importance_score": 0.7461,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_5bedfc53a3f2",
-      "title": "2026 年纳米香蕉的 14 项热门趋势 / 14 of the top Nano Banana trends of 2026",
-      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
-      "importance_score": 0.7454,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "google-gemini"
-      ],
       "lens_topics": []
     },
     {
       "story_id": "story_ab2efcfb9a7e",
       "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
       "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "importance_score": 0.7453,
+      "importance_score": 0.7373,
       "importance_label": "多源热议",
       "source_count": 4,
       "archive_date": "2026-12-14",
@@ -541,39 +562,15 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_08c07bed7f10",
-      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变 / OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release",
-      "importance_score": 0.7441,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7fbb04c63f6b",
-      "title": "Traackr 如何在 Databricks 上构建 AI 原生创作者营销 / How Traackr built AI-native creator marketing on Databricks",
-      "url": "https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks",
-      "importance_score": 0.7418,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-14",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e17dc7edc6cd",
-      "title": "Hugging Face 发布 hf-s3ream，把 PB 级 S3 数据流式复制到 Buckets / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "importance_score": 0.7374,
+      "story_id": "story_5bedfc53a3f2",
+      "title": "2026 年纳米香蕉的 14 项热门趋势 / 14 of the top Nano Banana trends of 2026",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
+      "importance_score": 0.7368,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-14",
       "company_topics": [
-        "huggingface"
+        "google-gemini"
       ],
       "lens_topics": []
     }
