@@ -302,9 +302,9 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-13T07:06:45.318069+00:00",
+      "last_checked_at": "2026-12-14T03:25:30.917213+00:00",
       "state": "unchanged",
-      "reason": "当前已纳入教师工作台和六个月权益，本期补入认证微博。申领人数的公众号原文未取到，火山知识视频服务也不能据此归为豆包工作更新。"
+      "reason": "中国区商店复核工作和购物入口仍在，头显产品页继续支持豆包视觉问答。购物帮助明确平台分工，本期用于确认既有交易边界。"
     },
     "qwen": {
       "judgment": {
@@ -537,9 +537,9 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-13T07:06:45.318069+00:00",
-      "state": "updated",
-      "reason": "办公迁移和云端触发仍成立。应用内主题与互动入口此前未写入正文，本期补入；共创角色的开放范围按报道表述。"
+      "last_checked_at": "2026-12-14T03:25:30.917213+00:00",
+      "state": "unchanged",
+      "reason": "桌面正式记录仍为 2.5.2。分身份的网页访问设置和旧报表原址更新已收入正文，2.5.0 的飞书与钉钉触发范围仍受能力与授权约束。"
     },
     "hunyuan": {
       "judgment": {
@@ -741,57 +741,29 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-13T07:06:45.318069+00:00",
+      "last_checked_at": "2026-12-14T03:25:30.917213+00:00",
       "state": "unchanged",
-      "reason": "官方商店复核仍为 2.97.0，成果空间与多图视频已在正文和近30天变化。混元模型评测及独立 3D 产品材料未证明元宝入口变化。"
+      "reason": "中国区 iOS 正式版本仍列成果空间、批量管理和多图视频，正文和近30天变化均已覆盖。"
     },
     "openai": {
       "judgment": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
         "content": {
-          "headline": "Codex 可持续处理单次任务，Work 与 Codex 支持分析上传的音视频",
-          "summary": "Dot 可接收所有者转发或抄送的邮件，使用这个入口无需连整个邮箱。Codex 开始提供可选的持续模式，让单次任务运行数小时并反复检验方案，Capture 则把应用运行录屏交给同事审阅。合资格账号可在 Work 或 Codex 分批使用 Astra 分析上传的录音、视频，两个客户端和托管工作区权限可能不同。",
+          "headline": "Codex 可持续处理单次任务，语音与音视频入口各有边界",
+          "summary": "Dot 可接收所有者转发或抄送的邮件。Codex 可开启持续模式，Capture 可把应用运行录屏交给同事审阅；CLI 0.177.3 在 Bedrock 和 Vertex AI 隐藏持续推理选项。合资格账号可在 Work 或 Codex 分批上传录音、视频。ChatGPT 普通语音默认使用 GPT-Live，合资格手机用户实时视频和共享屏幕仍使用 Advanced Voice。",
           "evidence_ids": [
             "dot-mail",
             "astra-persistent",
             "capture-help",
-            "astra-media"
+            "astra-media",
+            "chatgpt-voice-retired-original",
+            "codex-provider-1773"
           ]
         },
         "evidence": [
-          {
-            "id": "astra-persistent",
-            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-            "title": "Codex 开始提供持续模式",
-            "source": "OpenAI",
-            "published_at": "2026-12-11",
-            "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "官网确认可从 Codex 设置开启，单次请求可持续数小时，实际时长因任务而异。"
-          },
-          {
-            "id": "astra-media",
-            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-            "title": "Work 与 Codex 分批提供上传音视频理解",
-            "source": "OpenAI Help Center",
-            "published_at": "2026-12-11",
-            "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "公告列合资格套餐，Work 与 Codex 权限可不同，托管工作区受设置限制。"
-          },
           {
             "id": "dot-mail",
             "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
@@ -799,7 +771,7 @@
             "source": "OpenAI",
             "published_at": null,
             "event_at": null,
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "openai"
             ],
@@ -808,89 +780,121 @@
             "note": "只读所有者邮件，不处理收件人后续回复。回复可回送所有者原始明示收件人，部分发送经自动审查后发出，企业预览由管理员开通。"
           },
           {
+            "id": "astra-persistent",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "title": "Codex 开始提供持续模式",
+            "source": "OpenAI",
+            "published_at": "2026-12-11",
+            "event_at": "2026-12-11",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "官网确认可从 Codex 设置开启，单次请求可持续数小时，实际时长因任务而异。"
+          },
+          {
             "id": "capture-help",
             "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
             "title": "Capture 安装、草稿复核和附件条件",
             "source": "OpenAI 帮助中心",
             "published_at": null,
             "event_at": null,
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "undated_document",
             "note": "可从对话发起或由部分有可见变更的 PR 提示启动本机聊天。用户可先审阅，企业受管理员插件设置约束。"
+          },
+          {
+            "id": "astra-media",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "title": "Work 与 Codex 分批提供上传音视频理解",
+            "source": "OpenAI Help Center",
+            "published_at": "2026-12-11",
+            "event_at": "2026-12-11",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "公告列合资格套餐，Work 与 Codex 权限可不同，托管工作区受设置限制。"
+          },
+          {
+            "id": "chatgpt-voice-retired-original",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "title": "ChatGPT 默认语音迁移及视频边界",
+            "source": "OpenAI Help Center",
+            "published_at": "2026-12-11",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12月11日条目确认普通语音入口默认 GPT-Live，合资格移动端的实时视频和屏幕共享仍使用 Advanced Voice。"
+          },
+          {
+            "id": "codex-provider-1773",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+            "title": "Codex CLI 0.177.3 的云平台功能边界",
+            "source": "OpenAI · GitHub",
+            "published_at": "2026-12-11T23:26:08Z",
+            "event_at": "2026-12-11T23:26:08Z",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "此版本在 Bedrock 和 Vertex AI 隐藏不支持的持续推理选项；与 Codex 自有入口的持续模式区分。"
           }
         ]
       },
       "changes": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
         "content": [
           {
             "headline": "邮箱可以交办 Dot",
-            "summary": "所有者可发信、转发或抄送来指派任务，外部地址可按收件人安排收到回复。",
+            "summary": "所有者可发信、转发或抄送来交办，外部地址可按收件人安排收到回复。",
             "evidence_ids": [
               "dot-mail"
             ]
           },
           {
-            "headline": "Codex 可长时间执行并留下录屏供审阅",
-            "summary": "持续模式按任务给单次请求更多执行时间。Capture 插件可把界面变化录下来交给同事审阅。",
+            "headline": "Codex 可持续执行并留下录屏",
+            "summary": "持续模式为单次复杂任务提供较长执行时间，Capture 可记录运行变化；Bedrock 和 Vertex AI 的 CLI 入口不提供该持续选项。",
             "evidence_ids": [
               "astra-persistent",
-              "capture-help"
+              "capture-help",
+              "codex-provider-1773"
             ]
           },
           {
-            "headline": "Work 与 Codex 分批接受音频和视频文件",
-            "summary": "可围绕录音中的声音与视频中的画面提问，开放随账户、客户端和工作区设置变化。",
+            "headline": "上传音视频与实时通话分开开放",
+            "summary": "Work 与 Codex 的文件分析随账户和工作区变化。普通语音默认使用 GPT-Live，实时视频和共享屏幕仍使用 Advanced Voice。",
             "evidence_ids": [
-              "astra-media"
+              "astra-media",
+              "chatgpt-voice-retired-original"
             ]
           },
           {
-            "headline": "商家履约和健康服务各留有交接入口",
-            "summary": "美国灰度可把对话中新生成的图选品并交 Fourthwall 履约，Health 支持连接化验结果，并跳转服务商完成预约。",
+            "headline": "实物履约和健康预约交给合作方",
+            "summary": "美国分批支持把新图做成定制商品，由 Fourthwall 履约；Health 支持连接化验结果并跳转预约。",
             "evidence_ids": [
-              "astra-media"
+              "chatgpt-handoff-dec14"
             ]
           }
         ],
         "evidence": [
-          {
-            "id": "astra-persistent",
-            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-            "title": "Codex 开始提供持续模式",
-            "source": "OpenAI",
-            "published_at": "2026-12-11",
-            "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "官网确认可从 Codex 设置开启，单次请求可持续数小时，实际时长因任务而异。"
-          },
-          {
-            "id": "astra-media",
-            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-            "title": "Work 与 Codex 分批提供上传音视频理解",
-            "source": "OpenAI Help Center",
-            "published_at": "2026-12-11",
-            "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "公告列合资格套餐，Work 与 Codex 权限可不同，托管工作区受设置限制。"
-          },
           {
             "id": "dot-mail",
             "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
@@ -898,7 +902,7 @@
             "source": "OpenAI",
             "published_at": null,
             "event_at": null,
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "openai"
             ],
@@ -907,44 +911,13 @@
             "note": "只读所有者邮件，不处理收件人后续回复。回复可回送所有者原始明示收件人，部分发送经自动审查后发出，企业预览由管理员开通。"
           },
           {
-            "id": "capture-help",
-            "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
-            "title": "Capture 安装、草稿复核和附件条件",
-            "source": "OpenAI 帮助中心",
-            "published_at": null,
-            "event_at": null,
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
-            "company_ids": [
-              "openai"
-            ],
-            "level": "official",
-            "date_basis": "undated_document",
-            "note": "可从对话发起或由部分有可见变更的 PR 提示启动本机聊天。用户可先审阅，企业受管理员插件设置约束。"
-          }
-        ]
-      },
-      "daily": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
-        "content": {
-          "headline": "Codex 可延长单次执行，Work 与 Codex 开始接收音视频",
-          "summary": "Codex 设置新增持续模式，单次请求可持续数小时并尝试多种做法。符合条件的用户可在 Work 或 Codex 上传录音和视频，访问受客户端和工作区设置影响。",
-          "evidence_ids": [
-            "astra-persistent",
-            "astra-media"
-          ]
-        },
-        "evidence": [
-          {
             "id": "astra-persistent",
             "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
             "title": "Codex 开始提供持续模式",
             "source": "OpenAI",
             "published_at": "2026-12-11",
             "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "openai"
             ],
@@ -953,19 +926,125 @@
             "note": "官网确认可从 Codex 设置开启，单次请求可持续数小时，实际时长因任务而异。"
           },
           {
+            "id": "capture-help",
+            "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
+            "title": "Capture 安装、草稿复核和附件条件",
+            "source": "OpenAI 帮助中心",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "可从对话发起或由部分有可见变更的 PR 提示启动本机聊天。用户可先审阅，企业受管理员插件设置约束。"
+          },
+          {
             "id": "astra-media",
             "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
             "title": "Work 与 Codex 分批提供上传音视频理解",
             "source": "OpenAI Help Center",
             "published_at": "2026-12-11",
             "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "openai"
             ],
             "level": "official",
             "date_basis": "original_page",
             "note": "公告列合资格套餐，Work 与 Codex 权限可不同，托管工作区受设置限制。"
+          },
+          {
+            "id": "chatgpt-voice-retired-original",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "title": "ChatGPT 默认语音迁移及视频边界",
+            "source": "OpenAI Help Center",
+            "published_at": "2026-12-11",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12月11日条目确认普通语音入口默认 GPT-Live，合资格移动端的实时视频和屏幕共享仍使用 Advanced Voice。"
+          },
+          {
+            "id": "codex-provider-1773",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+            "title": "Codex CLI 0.177.3 的云平台功能边界",
+            "source": "OpenAI · GitHub",
+            "published_at": "2026-12-11T23:26:08Z",
+            "event_at": "2026-12-11T23:26:08Z",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "此版本在 Bedrock 和 Vertex AI 隐藏不支持的持续推理选项；与 Codex 自有入口的持续模式区分。"
+          },
+          {
+            "id": "chatgpt-handoff-dec14",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "title": "美国定制商品下单和健康服务交接",
+            "source": "OpenAI Help Center",
+            "published_at": "2026-12-10",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "定制实物由 Fourthwall 履约，12月9日相邻条目说明连接化验结果与预约服务跳转。"
+          }
+        ]
+      },
+      "daily": {
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
+        "content": {
+          "headline": "ChatGPT 默认语音切换，Codex 补明持续模式的云平台限制",
+          "summary": "普通语音入口默认使用 GPT-Live，合资格移动用户的实时视频和共享屏幕仍用 Advanced Voice。Codex CLI 在 Bedrock 和 Vertex AI 隐藏持续推理选项。",
+          "evidence_ids": [
+            "chatgpt-voice-retired-original",
+            "codex-provider-1773"
+          ]
+        },
+        "evidence": [
+          {
+            "id": "chatgpt-voice-retired-original",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+            "title": "ChatGPT 默认语音迁移及视频边界",
+            "source": "OpenAI Help Center",
+            "published_at": "2026-12-11",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12月11日条目确认普通语音入口默认 GPT-Live，合资格移动端的实时视频和屏幕共享仍使用 Advanced Voice。"
+          },
+          {
+            "id": "codex-provider-1773",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+            "title": "Codex CLI 0.177.3 的云平台功能边界",
+            "source": "OpenAI · GitHub",
+            "published_at": "2026-12-11T23:26:08Z",
+            "event_at": "2026-12-11T23:26:08Z",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "openai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "此版本在 Bedrock 和 Vertex AI 隐藏不支持的持续推理选项；与 Codex 自有入口的持续模式区分。"
           }
         ]
       },
@@ -999,41 +1078,28 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-13T07:06:45.318069+00:00",
+      "last_checked_at": "2026-12-14T03:25:30.917213+00:00",
       "state": "updated",
-      "reason": "旧稿写任务切换、云端启动和录屏审阅。本期吸收持续执行和上传音视频的入口，仍延续长任务与可审阅交付方向。官方日期早于本期滚动窗，记补录。"
+      "reason": "原判断已经覆盖长任务和音视频文件。本期补入普通语音与实时视频的分流，并明确 CLI 的两种托管模型入口限制。"
     },
     "anthropic": {
       "judgment": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
         "content": {
-          "headline": "Claude Duet 取消候补，Claude Code 继续补齐工作流续接",
-          "summary": "Duet 向 150 多国合资格付费订阅开放后台交办，欧洲经济区、英国和瑞士尚待开放。Claude Code 可从工作流列表恢复失败或手动停止的工作，已结束的 Agent 不用重跑。2.1.346 又修正从自定义模型名网关恢复会话时遗失上下文、切换目录后漏读项目指引等问题。",
+          "headline": "Claude 把后台交办、续跑和设计产物带入现有工作入口",
+          "summary": "Duet 在150多个国家向合资格付费订阅者开放后台交办，部分欧洲市场仍待开放。Claude Code 可恢复中断的工作流并保留已完成步骤，2.1.346 修正部分网关续聊上下文。Design 已并入各套餐的 Artifacts，旧项目由所有者迁移或导出文件，聊天和评论不随同迁移。",
           "evidence_ids": [
             "duet-ga",
             "cc345",
-            "cc346"
+            "cc346",
+            "claude-design-in-artifacts",
+            "claude-design-move-help"
           ]
         },
         "evidence": [
-          {
-            "id": "cc346",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-            "title": "Claude Code 2.1.346 发布记录",
-            "source": "Anthropic · GitHub",
-            "published_at": "2026-12-11T19:54:56Z",
-            "event_at": "2026-12-11T19:54:56Z",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
-            "company_ids": [
-              "anthropic"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "正式版本修复切换目录后识别项目指引、部分网关续聊上下文和分支审阅问题。"
-          },
           {
             "id": "duet-ga",
             "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
@@ -1041,7 +1107,7 @@
             "source": "Anthropic",
             "published_at": "2026-12-10",
             "event_at": "2026-12-10",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "anthropic"
             ],
@@ -1056,54 +1122,92 @@
             "source": "Anthropic GitHub",
             "published_at": "2026-12-10T22:04:55Z",
             "event_at": "2026-12-10T22:04:55Z",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "original_page",
             "note": "正式版本说明明确已完成的子 Agent 不会重跑，与此前重启后定时任务修复属于不同机制。"
+          },
+          {
+            "id": "cc346",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+            "title": "Claude Code 2.1.346 发布记录",
+            "source": "Anthropic · GitHub",
+            "published_at": "2026-12-11T19:54:56Z",
+            "event_at": "2026-12-11T19:54:56Z",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "正式版本修复切换目录后识别项目指引、部分网关续聊上下文和分支审阅问题。"
+          },
+          {
+            "id": "claude-design-in-artifacts",
+            "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+            "title": "Claude Design 并入 Artifacts",
+            "source": "Anthropic",
+            "published_at": "2026-12-01",
+            "event_at": "2026-12-01",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12月1日正式条目确认全部套餐可用。独立站按公告计划12月14日关闭，未独立确认关停已经执行。"
+          },
+          {
+            "id": "claude-design-move-help",
+            "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude",
+            "title": "Claude Design 旧项目迁移说明",
+            "source": "Anthropic Help Center",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "核迁移责任、项目文件与聊天评论的不同处理；帮助条目不用于确定开放日期。"
           }
         ]
       },
       "changes": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
         "content": [
           {
             "headline": "Duet 按地区和套餐扩展后台交办",
-            "summary": "取消合资格订阅者候补，部分欧洲市场仍待开放。",
+            "summary": "取消合资格订阅者候补，欧洲经济区、英国和瑞士仍待开放。",
             "evidence_ids": [
               "duet-ga"
             ]
           },
           {
-            "headline": "工作流可续跑，部分网关续聊保留上下文",
-            "summary": "2.1.345 可续跑中断工作，2.1.346 修正切目录漏读规则和部分上下文丢失问题。",
+            "headline": "工作流可续跑，网关续聊补齐上下文",
+            "summary": "Claude Code 可恢复停止或失败的工作流，正式版修正部分上下文和指引加载问题。",
             "evidence_ids": [
               "cc345",
               "cc346"
             ]
+          },
+          {
+            "headline": "Claude Design 并入 Artifacts，旧项目由所有者迁移",
+            "summary": "所有套餐可在 Claude 内使用 Design。旧独立站计划12月14日关闭，项目可迁移或导出，聊天和评论不随项目复制。",
+            "evidence_ids": [
+              "claude-design-in-artifacts",
+              "claude-design-move-help"
+            ]
           }
         ],
         "evidence": [
-          {
-            "id": "cc346",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-            "title": "Claude Code 2.1.346 发布记录",
-            "source": "Anthropic · GitHub",
-            "published_at": "2026-12-11T19:54:56Z",
-            "event_at": "2026-12-11T19:54:56Z",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
-            "company_ids": [
-              "anthropic"
-            ],
-            "level": "official",
-            "date_basis": "original_page",
-            "note": "正式版本修复切换目录后识别项目指引、部分网关续聊上下文和分支审阅问题。"
-          },
           {
             "id": "duet-ga",
             "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
@@ -1111,7 +1215,7 @@
             "source": "Anthropic",
             "published_at": "2026-12-10",
             "event_at": "2026-12-10",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "anthropic"
             ],
@@ -1126,29 +1230,14 @@
             "source": "Anthropic GitHub",
             "published_at": "2026-12-10T22:04:55Z",
             "event_at": "2026-12-10T22:04:55Z",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "original_page",
             "note": "正式版本说明明确已完成的子 Agent 不会重跑，与此前重启后定时任务修复属于不同机制。"
-          }
-        ]
-      },
-      "daily": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
-        "content": {
-          "headline": "Claude Code 修正部分续聊和项目指引读取",
-          "summary": "2.1.346 修复切目录后的 AGENTS.md 加载，以及部分自定义模型名网关续聊时丢失的上下文。",
-          "evidence_ids": [
-            "cc346"
-          ]
-        },
-        "evidence": [
+          },
           {
             "id": "cc346",
             "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
@@ -1156,13 +1245,89 @@
             "source": "Anthropic · GitHub",
             "published_at": "2026-12-11T19:54:56Z",
             "event_at": "2026-12-11T19:54:56Z",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "anthropic"
             ],
             "level": "official",
             "date_basis": "original_page",
             "note": "正式版本修复切换目录后识别项目指引、部分网关续聊上下文和分支审阅问题。"
+          },
+          {
+            "id": "claude-design-in-artifacts",
+            "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+            "title": "Claude Design 并入 Artifacts",
+            "source": "Anthropic",
+            "published_at": "2026-12-01",
+            "event_at": "2026-12-01",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12月1日正式条目确认全部套餐可用。独立站按公告计划12月14日关闭，未独立确认关停已经执行。"
+          },
+          {
+            "id": "claude-design-move-help",
+            "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude",
+            "title": "Claude Design 旧项目迁移说明",
+            "source": "Anthropic Help Center",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "核迁移责任、项目文件与聊天评论的不同处理；帮助条目不用于确定开放日期。"
+          }
+        ]
+      },
+      "daily": {
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
+        "content": {
+          "headline": "Claude Design 并入 Artifacts，旧项目由所有者迁移",
+          "summary": "所有套餐可在 Claude 内使用 Design。旧独立站计划12月14日关闭，项目可迁移或导出，聊天和评论不随项目复制。",
+          "evidence_ids": [
+            "claude-design-in-artifacts",
+            "claude-design-move-help"
+          ]
+        },
+        "evidence": [
+          {
+            "id": "claude-design-in-artifacts",
+            "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+            "title": "Claude Design 并入 Artifacts",
+            "source": "Anthropic",
+            "published_at": "2026-12-01",
+            "event_at": "2026-12-01",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "12月1日正式条目确认全部套餐可用。独立站按公告计划12月14日关闭，未独立确认关停已经执行。"
+          },
+          {
+            "id": "claude-design-move-help",
+            "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude",
+            "title": "Claude Design 旧项目迁移说明",
+            "source": "Anthropic Help Center",
+            "published_at": null,
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "anthropic"
+            ],
+            "level": "official",
+            "date_basis": "undated_document",
+            "note": "核迁移责任、项目文件与聊天评论的不同处理；帮助条目不用于确定开放日期。"
           }
         ]
       },
@@ -1196,22 +1361,24 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-13T07:06:45.318069+00:00",
+      "last_checked_at": "2026-12-14T03:25:30.917213+00:00",
       "state": "updated",
-      "reason": "保留 Duet 扩大开放和工作流可续跑的主线；追加 2.1.346 对读项目指引和保存续聊上下文的具体修复。合并聊天与代码的线索未见正式公告。"
+      "reason": "Duet 交办与 Claude Code 工作流续跑继续成立。本期补入独立 Design 项目的迁移路径和不能随项目带走的内容。"
     },
     "xai": {
       "judgment": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
         "content": {
-          "headline": "Grok Bot 从 Mac 屏幕接单，付款与预约仍按授权执行",
-          "summary": "Mac 用户可指向屏幕内容直接提问或交办。Bot 可在指定的 Google Slides 原稿内编辑，Pages 支持互动地图。采购可在对话里切换自动批准，也可当场确认单件或多件订单。餐馆先按人数和日期查空位，看到确认回执才报完成。定时任务在保存前检查连接器，运行时需要设备则暂停并说明。",
+          "headline": "Grok Bot 从 Mac 屏幕接单，并把财务记录汇到聊天和看板",
+          "summary": "Mac 用户可指着屏幕内容交办。Bot 可原地编辑指定 Google Slides，Pages 可显示互动地图。采购依聊天里的自动或逐笔批准，餐馆先按人数和日期查空位。接入财务平台后可在聊天和看板查询余额、支出和交易记录。定时任务先核连接器，需要个人设备时会暂停提示。",
           "evidence_ids": [
             "grok1111",
-            "grok-dining"
+            "grok-dining",
+            "grok-finance-dashboard-original",
+            "grok-finance-connectors-original"
           ]
         },
         "evidence": [
@@ -1222,7 +1389,7 @@
             "source": "Grok 官方日志",
             "published_at": "2026-12-11",
             "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "xai"
             ],
@@ -1237,47 +1404,78 @@
             "source": "Grok 官方日志",
             "published_at": "2026-12-10",
             "event_at": "2026-12-10",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "xai"
             ],
             "level": "official",
             "date_basis": "original_page",
             "note": "12 月 10 日日志明确先查空位再推荐；较新宣传未核得新的城市或服务商范围。"
+          },
+          {
+            "id": "grok-finance-dashboard-original",
+            "url": "https://x.com/bot/status/2132211481181856252",
+            "title": "Grok Bot 公布财务看板与聊天查询",
+            "source": "Grok Bot 官方账号",
+            "published_at": "2026-12-13T20:30:06Z",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "品牌原帖明确可在聊天或新看板查看余额、支出和交易记录。首次向账户开放的时点、地区和套餐未披露。"
+          },
+          {
+            "id": "grok-finance-connectors-original",
+            "url": "https://x.com/bot/status/2132211862934634724",
+            "title": "Grok Bot 更新财务连接器清单",
+            "source": "Grok Bot 官方账号",
+            "published_at": "2026-12-13T20:31:37Z",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "同线程续帖点名多个已连接平台，部分此前已见报道；品牌句子不能逐个平台证明首次开放时间或操作权限。"
           }
         ]
       },
       "changes": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
         "content": [
           {
-            "headline": "Mac 可指向屏幕直接交办",
-            "summary": "从菜单栏或键盘快捷键唤起 Point and Chat。",
+            "headline": "Mac 可指向屏幕交办，成果回到原文件",
+            "summary": "从菜单栏或快捷键唤起 Point and Chat，可编辑指定 Google Slides 或在 Pages 加地点和路线。",
             "evidence_ids": [
               "grok1111"
             ]
           },
           {
-            "headline": "原地维护演示文稿和 Pages",
-            "summary": "可编辑指定的 Google Slides，并在 Pages 上显示地点和路线。",
-            "evidence_ids": [
-              "grok1111"
-            ]
-          },
-          {
-            "headline": "支付与餐厅各走独立确认流程",
-            "summary": "支持聊天内切换采购自动批准和当场确认多个商品；餐馆推荐先查可订时段。",
+            "headline": "支付和餐厅各有确认流程",
+            "summary": "支持在聊天调整自动批准或当场确认订单；餐馆推荐先查可订时段。",
             "evidence_ids": [
               "grok1111",
               "grok-dining"
             ]
           },
           {
-            "headline": "定时任务在保存时先核连接器",
-            "summary": "缺连接器会请求补上，运行需要 Mac 或手机时会暂停提示。",
+            "headline": "Grok Bot 把财务查询放进聊天和看板",
+            "summary": "可查看余额、支出和交易记录。官方同时点名 Coinbase、Mercury 和 Robinhood 等连接，账户资格、地区与交易权限未披露。",
+            "evidence_ids": [
+              "grok-finance-dashboard-original",
+              "grok-finance-connectors-original"
+            ]
+          },
+          {
+            "headline": "定时任务事先核连接器",
+            "summary": "缺连接器会提示补上，运行依赖个人设备时会暂停。",
             "evidence_ids": [
               "grok1111"
             ]
@@ -1291,7 +1489,7 @@
             "source": "Grok 官方日志",
             "published_at": "2026-12-11",
             "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "xai"
             ],
@@ -1306,43 +1504,89 @@
             "source": "Grok 官方日志",
             "published_at": "2026-12-10",
             "event_at": "2026-12-10",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "xai"
             ],
             "level": "official",
             "date_basis": "original_page",
             "note": "12 月 10 日日志明确先查空位再推荐；较新宣传未核得新的城市或服务商范围。"
-          }
-        ]
-      },
-      "daily": {
-        "generated_at": "2026-12-13T07:06:45.318069+00:00",
-        "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-        "period_start": "2026-12-12T03:02:52.622158Z",
-        "period_end": "2026-12-13T03:02:52.622158Z",
-        "content": {
-          "headline": "Grok Bot 可从 Mac 屏幕交办，并更新付款授权",
-          "summary": "Point and Chat 从菜单栏或快捷键把屏幕对象带入对话。Pages 可放互动地图，Google Slides 可在原稿修改；可在聊天切换自动批准并当场确认多件订单。",
-          "evidence_ids": [
-            "grok1111"
-          ]
-        },
-        "evidence": [
+          },
           {
-            "id": "grok1111",
-            "url": "https://grok.com/product/bot/changelog",
-            "title": "Grok Bot 1.11.1 及 1.11.0 合并更新",
-            "source": "Grok 官方日志",
-            "published_at": "2026-12-11",
-            "event_at": "2026-12-11",
-            "verified_at": "2026-12-13T07:06:45.318069+00:00",
+            "id": "grok-finance-dashboard-original",
+            "url": "https://x.com/bot/status/2132211481181856252",
+            "title": "Grok Bot 公布财务看板与聊天查询",
+            "source": "Grok Bot 官方账号",
+            "published_at": "2026-12-13T20:30:06Z",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
             "company_ids": [
               "xai"
             ],
             "level": "official",
             "date_basis": "original_page",
-            "note": "官方合并版本包含 macOS 指向交办、Pages 地图、原地编辑幻灯片和采购授权。只给发布日期。"
+            "note": "品牌原帖明确可在聊天或新看板查看余额、支出和交易记录。首次向账户开放的时点、地区和套餐未披露。"
+          },
+          {
+            "id": "grok-finance-connectors-original",
+            "url": "https://x.com/bot/status/2132211862934634724",
+            "title": "Grok Bot 更新财务连接器清单",
+            "source": "Grok Bot 官方账号",
+            "published_at": "2026-12-13T20:31:37Z",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "同线程续帖点名多个已连接平台，部分此前已见报道；品牌句子不能逐个平台证明首次开放时间或操作权限。"
+          }
+        ]
+      },
+      "daily": {
+        "generated_at": "2026-12-14T03:25:30.917213+00:00",
+        "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+        "period_start": "2026-12-13T03:14:51.687294Z",
+        "period_end": "2026-12-14T03:14:51.687294Z",
+        "content": {
+          "headline": "Grok Bot 把财务查询放进聊天和看板",
+          "summary": "可查看余额、支出和交易记录。官方同时点名 Coinbase、Mercury 和 Robinhood 等连接，账户资格、地区与交易权限未披露。",
+          "evidence_ids": [
+            "grok-finance-dashboard-original",
+            "grok-finance-connectors-original"
+          ]
+        },
+        "evidence": [
+          {
+            "id": "grok-finance-dashboard-original",
+            "url": "https://x.com/bot/status/2132211481181856252",
+            "title": "Grok Bot 公布财务看板与聊天查询",
+            "source": "Grok Bot 官方账号",
+            "published_at": "2026-12-13T20:30:06Z",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "品牌原帖明确可在聊天或新看板查看余额、支出和交易记录。首次向账户开放的时点、地区和套餐未披露。"
+          },
+          {
+            "id": "grok-finance-connectors-original",
+            "url": "https://x.com/bot/status/2132211862934634724",
+            "title": "Grok Bot 更新财务连接器清单",
+            "source": "Grok Bot 官方账号",
+            "published_at": "2026-12-13T20:31:37Z",
+            "event_at": null,
+            "verified_at": "2026-12-14T03:25:30.917213+00:00",
+            "company_ids": [
+              "xai"
+            ],
+            "level": "official",
+            "date_basis": "original_page",
+            "note": "同线程续帖点名多个已连接平台，部分此前已见报道；品牌句子不能逐个平台证明首次开放时间或操作权限。"
           }
         ]
       },
@@ -1376,9 +1620,9 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-13T07:06:45.318069+00:00",
+      "last_checked_at": "2026-12-14T03:25:30.917213+00:00",
       "state": "updated",
-      "reason": "旧稿重点在购物车和交易边界。本期补入桌面交办、原位交付和授权入口；餐馆空位是 12 月 10 日日志已确认的能力。"
+      "reason": "补入财务查询和看板。正式功能日志和六个桌面分发端点仍为 1.11.1；同线程连接器按一件事归档，实际首开时间待核。"
     },
     "google-gemini": {
       "judgment": {
@@ -1643,9 +1887,9 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-13T07:06:45.318069+00:00",
-      "state": "updated",
-      "reason": "此前已写 Notebook 来源管理和背景回答，本期补入订阅者推理升级及检索开关的不同覆盖范围。12 月 12 日报道沿 12 月 9 日官方事件记补证。"
+      "last_checked_at": "2026-12-14T03:25:30.917213+00:00",
+      "state": "unchanged",
+      "reason": "官方继续区分合资格 Workspace 的分批交办、团队 mini 预览、Notebook 订阅推理与全体用户的网页检索控制；这些边界均在现有正文。"
     },
     "meta-llama": {
       "judgment": {
@@ -1878,71 +2122,68 @@
           }
         ]
       },
-      "last_checked_at": "2026-12-13T07:06:45.318069+00:00",
-      "state": "updated",
-      "reason": "上期已有澳洲 Xero 和 Meta 商业资产。本期补入原公告中已提供的 Canva 可编辑交付及地区和账户限制。PSIVal 评测和穿戴使用评论不计为产品发布。"
+      "last_checked_at": "2026-12-14T03:25:30.917213+00:00",
+      "state": "unchanged",
+      "reason": "澳洲经营版连接及回 Canva 编辑已写入正文。韩国合作方仍说明从 Muse 推荐后回商家购买。"
     }
   },
   "overview": {
-    "generated_at": "2026-12-13T07:06:45.318069+00:00",
-    "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
+    "generated_at": "2026-12-14T03:25:30.917213+00:00",
+    "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
     "kind": "daily",
-    "period_start": "2026-12-12T03:02:52.622158Z",
-    "period_end": "2026-12-13T03:02:52.622158Z",
+    "period_start": "2026-12-13T03:14:51.687294Z",
+    "period_end": "2026-12-14T03:14:51.687294Z",
     "content": {
-      "reason": "补入长时间执行、原位改稿与采购授权动作；四条方向延续，按本轮原文精简例子。",
-      "lead": "AI 助手从邮件和办公事件接单后，也开始给单次复杂任务更多执行时间。工作成果可以原位修改或交给同事审阅，购物仍有各自的授权和履约步骤。",
+      "reason": "补入设计项目跨入口续编及迁移边界，其他三个方向保持。",
+      "lead": "助手可从邮件和办公事件接单，复杂任务可以续跑，已有设计也可以迁入原有工作区继续改。购物的批准与履约仍由各产品和商家分步处理。",
       "themes": [
         {
-          "headline": "办公事件和邮箱接单，复杂任务可持续执行",
-          "summary": "千问办公依授权接收飞书和钉钉的工作事件。Dot 可由所有者转发邮件交办，Duet 已在合资格地区取消候补。Codex 开始提供可选的持续模式，以更长时间处理同一次交办。",
+          "headline": "办公入口接单，复杂任务可以持续执行",
+          "summary": "千问办公能由授权的飞书与钉钉事件启动云任务，Dot 可从所有者的转发邮件接单。Codex 为单次复杂任务提供可选的持续模式。",
           "evidence_ids": [
-            "q250",
+            "q252",
             "dot-mail",
-            "duet-ga",
             "astra-persistent"
           ],
           "company_ids": [
             "qwen",
-            "openai",
-            "anthropic"
-          ]
-        },
-        {
-          "headline": "中断后可以续跑，交付物可以原址修改",
-          "summary": "Claude Code 可恢复失败或停止的工作流，元宝支持回看和批量管理成果，Grok Bot 可按名称直接改 Google Slides 原稿，Codex 可把录屏交给同事审阅。",
-          "evidence_ids": [
-            "cc345",
-            "yuanbao-store-review",
-            "grok1111",
-            "capture-help"
-          ],
-          "company_ids": [
-            "anthropic",
-            "hunyuan",
-            "xai",
             "openai"
           ]
         },
         {
-          "headline": "推荐、批准和交易履约分步处理",
-          "summary": "豆包 App 保留购物助手入口。Grok Bot 可在聊天调整采购自动批准。ChatGPT 让用户把新图做成定制商品，由 Fourthwall 结账履约。Muse 韩国的 CJ ONSTYLE 由助手推荐并回商家购买。",
+          "headline": "任务中断后可续跑，设计项目可迁入现有工作区",
+          "summary": "Claude Code 可续跑中断工作。元宝可批量管理生成成果，Grok Bot 可编辑原 Google Slides。Claude Design 旧项目可迁到 Artifacts 继续修改，聊天和评论不随迁。",
           "evidence_ids": [
+            "cc345",
+            "yuan-app-dec14",
             "grok1111",
-            "astra-media",
-            "muse-cj",
-            "dou-app-shopping"
+            "claude-design-in-artifacts"
           ],
           "company_ids": [
-            "openai",
+            "anthropic",
+            "hunyuan",
+            "xai"
+          ]
+        },
+        {
+          "headline": "推荐、批准和交易履约各有入口",
+          "summary": "豆包展示抖音电商或生活服务商品，Grok Bot 可在聊天里调整采购批准。ChatGPT 的定制商品由 Fourthwall 履约，Muse 韩国继续由助手推荐、商家完成购买。",
+          "evidence_ids": [
+            "dou-wallet-faq",
+            "grok1111",
+            "chatgpt-handoff-dec14",
+            "muse-cj"
+          ],
+          "company_ids": [
+            "doubao",
             "xai",
-            "meta-llama",
-            "doubao"
+            "openai",
+            "meta-llama"
           ]
         },
         {
           "headline": "随身设备从眼前画面启动助手",
-          "summary": "PICO Space Pro 可唤起豆包查看眼前画面。Gemini 智能眼镜开始零售，支持免手持翻译或面向视野提问。",
+          "summary": "PICO Space Pro 可唤起豆包查看眼前画面，Gemini 智能眼镜可免手持翻译或按视野提问。",
           "evidence_ids": [
             "pico-space-doubao",
             "gem-eyewear-sale"
@@ -1965,70 +2206,55 @@
         ],
         "published_at": null,
         "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "level": "official",
         "date_basis": "undated_document",
         "note": "国行产品页列语音唤起、面向眼前画面的问答和系统或一方应用快捷控制。页面未标原始发布时间。"
       },
       {
-        "id": "q250",
-        "url": "https://docs.qwenwork.cn/release-notes/desktop#%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC-2-5-0",
-        "title": "千问办公桌面 2.5.0",
+        "id": "dou-wallet-faq",
+        "url": "https://lf9-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/grace_legal/Shopping-Payment-FAQ.html",
+        "title": "豆包购物及钱包功能说明",
+        "source": "豆包官方帮助",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "doubao"
+        ],
+        "level": "official",
+        "date_basis": "undated_document",
+        "note": "说明推荐、购物服务及支付的分工。帮助页未显示首次开放日期。"
+      },
+      {
+        "id": "q252",
+        "url": "https://docs.qwenwork.cn/release-notes/desktop",
+        "title": "千问办公 2.5.2 桌面发布说明",
         "source": "千问办公",
-        "published_at": "2026-12-08",
-        "event_at": "2026-12-08",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "published_at": "2026-12-10",
+        "event_at": "2026-12-10",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "qwen"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "公开日志列云端自动任务可选的飞书与钉钉事件，实际选项取决于账号能力和授权。"
+        "note": "发布日志只给日期。单独验证修复网页公开范围设置和原网址更新两项，均限定分身份数据模式。"
       },
       {
-        "id": "yuanbao-store-review",
-        "url": "https://apps.apple.com/cn/app/id6480446430",
-        "title": "元宝 2.97.0 版本说明",
+        "id": "yuan-app-dec14",
+        "url": "https://itunes.apple.com/lookup?id=6480446430&country=cn&date=20261214",
+        "title": "元宝 2.97.0 版本记录",
         "source": "腾讯元宝 · 中国区 App Store",
-        "published_at": null,
+        "published_at": "2026-12-11T02:59:20Z",
         "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "hunyuan"
         ],
         "level": "official",
-        "date_basis": "undated_document",
-        "note": "公开版本说明仍列成果空间、批量管理和多图视频；相对日期不作为首发时间。"
-      },
-      {
-        "id": "astra-persistent",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "title": "Codex 开始提供持续模式",
-        "source": "OpenAI",
-        "published_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
         "date_basis": "original_page",
-        "note": "官网确认可从 Codex 设置开启，单次请求可持续数小时，实际时长因任务而异。"
-      },
-      {
-        "id": "astra-media",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "title": "Work 与 Codex 分批提供上传音视频理解",
-        "source": "OpenAI Help Center",
-        "published_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "公告列合资格套餐，Work 与 Codex 权限可不同，托管工作区受设置限制。"
+        "note": "开发者仍列成果空间、批量管理和多图视频升级；为 iOS 发版记录。"
       },
       {
         "id": "dot-mail",
@@ -2037,7 +2263,7 @@
         "source": "OpenAI",
         "published_at": null,
         "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "openai"
         ],
@@ -2046,34 +2272,34 @@
         "note": "只读所有者邮件，不处理收件人后续回复。回复可回送所有者原始明示收件人，部分发送经自动审查后发出，企业预览由管理员开通。"
       },
       {
-        "id": "capture-help",
-        "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
-        "title": "Capture 安装、草稿复核和附件条件",
-        "source": "OpenAI 帮助中心",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "id": "astra-persistent",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "title": "Codex 开始提供持续模式",
+        "source": "OpenAI",
+        "published_at": "2026-12-11",
+        "event_at": "2026-12-11",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "openai"
         ],
         "level": "official",
-        "date_basis": "undated_document",
-        "note": "可从对话发起或由部分有可见变更的 PR 提示启动本机聊天。用户可先审阅，企业受管理员插件设置约束。"
+        "date_basis": "original_page",
+        "note": "官网确认可从 Codex 设置开启，单次请求可持续数小时，实际时长因任务而异。"
       },
       {
-        "id": "duet-ga",
-        "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-        "title": "Claude Duet 取消候补并结束研究预览",
-        "source": "Anthropic",
+        "id": "chatgpt-handoff-dec14",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "title": "美国定制商品下单和健康服务交接",
+        "source": "OpenAI Help Center",
         "published_at": "2026-12-10",
-        "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
-          "anthropic"
+          "openai"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "Pro、Max、Ultra 和 Team 在 150 多国可用，欧洲经济区、英国和瑞士待开。Enterprise 仍单独申请私测。正式稿只有日精度。"
+        "note": "定制实物由 Fourthwall 履约，12月9日相邻条目说明连接化验结果与预约服务跳转。"
       },
       {
         "id": "cc345",
@@ -2082,7 +2308,7 @@
         "source": "Anthropic GitHub",
         "published_at": "2026-12-10T22:04:55Z",
         "event_at": "2026-12-10T22:04:55Z",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "anthropic"
         ],
@@ -2091,13 +2317,28 @@
         "note": "正式版本说明明确已完成的子 Agent 不会重跑，与此前重启后定时任务修复属于不同机制。"
       },
       {
+        "id": "claude-design-in-artifacts",
+        "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+        "title": "Claude Design 并入 Artifacts",
+        "source": "Anthropic",
+        "published_at": "2026-12-01",
+        "event_at": "2026-12-01",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "anthropic"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "12月1日正式条目确认全部套餐可用。独立站按公告计划12月14日关闭，未独立确认关停已经执行。"
+      },
+      {
         "id": "grok1111",
         "url": "https://grok.com/product/bot/changelog",
         "title": "Grok Bot 1.11.1 及 1.11.0 合并更新",
         "source": "Grok 官方日志",
         "published_at": "2026-12-11",
         "event_at": "2026-12-11",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "xai"
         ],
@@ -2112,7 +2353,7 @@
         "source": "Google XR 产品博客",
         "published_at": "2026-12-10T14:00:00Z",
         "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "google-gemini"
         ],
@@ -2127,124 +2368,45 @@
         "source": "CJ ONSTYLE",
         "published_at": "2026-12-10",
         "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "meta-llama"
         ],
         "level": "official",
         "date_basis": "original_page",
         "note": "品牌公告确认由 Muse 推荐，购买在 CJ ONSTYLE 完成。可证明一个商家的交易交接方式。"
-      },
-      {
-        "id": "dou-app-shopping",
-        "url": "https://apps.apple.com/cn/app/id6459478672",
-        "title": "豆包 App 版本说明列购物入口",
-        "source": "豆包 · App Store",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "开发者多版重复列该入口，未用相对日期定首发。"
       }
     ]
   },
   "daily": {
     "kind": "daily",
-    "period_start": "2026-12-12T03:02:52.622158Z",
-    "period_end": "2026-12-13T03:02:52.622158Z",
-    "source_snapshot_at": "2026-12-13T03:02:52.622158Z",
-    "input_id": "2de0624cb16c6e25c43cf06e810ad63933eef1a132861822d2bb072296e1c50b",
-    "previous_report_id": "4da204350893fc66224ec98d998c0c3dac2f044711c53451139e5bd5ae0a2fc3",
+    "period_start": "2026-12-13T03:14:51.687294Z",
+    "period_end": "2026-12-14T03:14:51.687294Z",
+    "source_snapshot_at": "2026-12-14T03:14:51.687294Z",
+    "input_id": "6870e9d77f004ff317e8b0135ab43acdc25aa0d5d9aac3319b583778b01e665a",
+    "previous_report_id": "d35489f159a1bea194077fe9dd2b8910eee59c08b0bd2b20b7cf6d70d3aa423b",
     "schema": "radar_trend_report_v1",
-    "generated_at": "2026-12-13T07:06:45.318069+00:00",
+    "generated_at": "2026-12-14T03:25:30.917213+00:00",
     "companies": {
       "doubao": {
         "state": "unchanged",
-        "reason": "当前已纳入教师工作台和六个月权益，本期补入认证微博。申领人数的公众号原文未取到，火山知识视频服务也不能据此归为豆包工作更新。",
+        "reason": "中国区商店复核工作和购物入口仍在，头显产品页继续支持豆包视觉问答。购物帮助明确平台分工，本期用于确认既有交易边界。",
         "judgment": null,
         "changes": null,
-        "digest": {
-          "headline": "教师会员取得认证微博原始说明",
-          "summary": "教师从豆包或豆包工作电脑版提交认证，获得标准套餐等值额度和额外图片、视频创作额度。",
-          "evidence_ids": [
-            "teacher-official"
-          ]
-        },
-        "events": [
-          {
-            "headline": "教师会员取得认证微博原始说明",
-            "summary": "教师从豆包或豆包工作电脑版提交认证，获得标准套餐等值额度和额外图片、视频创作额度。",
-            "evidence_ids": [
-              "teacher-official"
-            ],
-            "event_id": "doubao-work-teacher-workbench-dec10",
-            "status": "supplement"
-          }
-        ]
+        "digest": null,
+        "events": []
       },
       "qwen": {
-        "state": "updated",
-        "reason": "办公迁移和云端触发仍成立。应用内主题与互动入口此前未写入正文，本期补入；共创角色的开放范围按报道表述。",
-        "judgment": {
-          "headline": "千问办公按身份接续任务，云端触发和既有网页继续保留",
-          "summary": "千问办公可由授权的飞书或钉钉事件触发云任务，迁移后可回查执行历史并重跑定时任务，2.5.2 修复分身份模式下访客范围及部分报表原址更新。消费端增加千问大小姐主题，用户可从侧边栏切换后直接对话。",
-          "evidence_ids": [
-            "q250",
-            "q251",
-            "q252",
-            "qwen-character"
-          ]
-        },
-        "changes": [
-          {
-            "headline": "授权后的办公事件可触发云任务",
-            "summary": "可用事件依账号能力和连接授权而异。",
-            "evidence_ids": [
-              "q250"
-            ]
-          },
-          {
-            "headline": "迁移保留历史并支持旧报表原址更新",
-            "summary": "对应 2.5.1 和 2.5.2 的任务及网页修复。",
-            "evidence_ids": [
-              "q251",
-              "q252"
-            ]
-          },
-          {
-            "headline": "社区角色进入 App 主题",
-            "summary": "侧边栏扇子入口可切换主题与对话。",
-            "evidence_ids": [
-              "qwen-character"
-            ]
-          }
-        ],
-        "digest": {
-          "headline": "社区共创角色有了 App 内互动入口",
-          "summary": "千问 App 侧边栏可切换到千问大小姐主题并与角色对话。",
-          "evidence_ids": [
-            "qwen-character"
-          ]
-        },
-        "events": [
-          {
-            "headline": "社区共创角色有了 App 内互动入口",
-            "summary": "千问 App 侧边栏可切换到千问大小姐主题并与角色对话。",
-            "evidence_ids": [
-              "qwen-character"
-            ],
-            "event_id": "qwen-app-young-miss-interactive-theme",
-            "status": "supplement"
-          }
-        ]
+        "state": "unchanged",
+        "reason": "桌面正式记录仍为 2.5.2。分身份的网页访问设置和旧报表原址更新已收入正文，2.5.0 的飞书与钉钉触发范围仍受能力与授权约束。",
+        "judgment": null,
+        "changes": null,
+        "digest": null,
+        "events": []
       },
       "hunyuan": {
         "state": "unchanged",
-        "reason": "官方商店复核仍为 2.97.0，成果空间与多图视频已在正文和近30天变化。混元模型评测及独立 3D 产品材料未证明元宝入口变化。",
+        "reason": "中国区 iOS 正式版本仍列成果空间、批量管理和多图视频，正文和近30天变化均已覆盖。",
         "judgment": null,
         "changes": null,
         "digest": null,
@@ -2252,325 +2414,239 @@
       },
       "openai": {
         "state": "updated",
-        "reason": "旧稿写任务切换、云端启动和录屏审阅。本期吸收持续执行和上传音视频的入口，仍延续长任务与可审阅交付方向。官方日期早于本期滚动窗，记补录。",
+        "reason": "原判断已经覆盖长任务和音视频文件。本期补入普通语音与实时视频的分流，并明确 CLI 的两种托管模型入口限制。",
         "judgment": {
-          "headline": "Codex 可持续处理单次任务，Work 与 Codex 支持分析上传的音视频",
-          "summary": "Dot 可接收所有者转发或抄送的邮件，使用这个入口无需连整个邮箱。Codex 开始提供可选的持续模式，让单次任务运行数小时并反复检验方案，Capture 则把应用运行录屏交给同事审阅。合资格账号可在 Work 或 Codex 分批使用 Astra 分析上传的录音、视频，两个客户端和托管工作区权限可能不同。",
+          "headline": "Codex 可持续处理单次任务，语音与音视频入口各有边界",
+          "summary": "Dot 可接收所有者转发或抄送的邮件。Codex 可开启持续模式，Capture 可把应用运行录屏交给同事审阅；CLI 0.177.3 在 Bedrock 和 Vertex AI 隐藏持续推理选项。合资格账号可在 Work 或 Codex 分批上传录音、视频。ChatGPT 普通语音默认使用 GPT-Live，合资格手机用户实时视频和共享屏幕仍使用 Advanced Voice。",
           "evidence_ids": [
             "dot-mail",
             "astra-persistent",
             "capture-help",
-            "astra-media"
+            "astra-media",
+            "chatgpt-voice-retired-original",
+            "codex-provider-1773"
           ]
         },
         "changes": [
           {
             "headline": "邮箱可以交办 Dot",
-            "summary": "所有者可发信、转发或抄送来指派任务，外部地址可按收件人安排收到回复。",
+            "summary": "所有者可发信、转发或抄送来交办，外部地址可按收件人安排收到回复。",
             "evidence_ids": [
               "dot-mail"
             ]
           },
           {
-            "headline": "Codex 可长时间执行并留下录屏供审阅",
-            "summary": "持续模式按任务给单次请求更多执行时间。Capture 插件可把界面变化录下来交给同事审阅。",
+            "headline": "Codex 可持续执行并留下录屏",
+            "summary": "持续模式为单次复杂任务提供较长执行时间，Capture 可记录运行变化；Bedrock 和 Vertex AI 的 CLI 入口不提供该持续选项。",
             "evidence_ids": [
               "astra-persistent",
-              "capture-help"
+              "capture-help",
+              "codex-provider-1773"
             ]
           },
           {
-            "headline": "Work 与 Codex 分批接受音频和视频文件",
-            "summary": "可围绕录音中的声音与视频中的画面提问，开放随账户、客户端和工作区设置变化。",
+            "headline": "上传音视频与实时通话分开开放",
+            "summary": "Work 与 Codex 的文件分析随账户和工作区变化。普通语音默认使用 GPT-Live，实时视频和共享屏幕仍使用 Advanced Voice。",
             "evidence_ids": [
-              "astra-media"
+              "astra-media",
+              "chatgpt-voice-retired-original"
             ]
           },
           {
-            "headline": "商家履约和健康服务各留有交接入口",
-            "summary": "美国灰度可把对话中新生成的图选品并交 Fourthwall 履约，Health 支持连接化验结果，并跳转服务商完成预约。",
+            "headline": "实物履约和健康预约交给合作方",
+            "summary": "美国分批支持把新图做成定制商品，由 Fourthwall 履约；Health 支持连接化验结果并跳转预约。",
             "evidence_ids": [
-              "astra-media"
+              "chatgpt-handoff-dec14"
             ]
           }
         ],
         "digest": {
-          "headline": "Codex 可延长单次执行，Work 与 Codex 开始接收音视频",
-          "summary": "Codex 设置新增持续模式，单次请求可持续数小时并尝试多种做法。符合条件的用户可在 Work 或 Codex 上传录音和视频，访问受客户端和工作区设置影响。",
+          "headline": "ChatGPT 默认语音切换，Codex 补明持续模式的云平台限制",
+          "summary": "普通语音入口默认使用 GPT-Live，合资格移动用户的实时视频和共享屏幕仍用 Advanced Voice。Codex CLI 在 Bedrock 和 Vertex AI 隐藏持续推理选项。",
           "evidence_ids": [
-            "astra-persistent",
-            "astra-media"
+            "chatgpt-voice-retired-original",
+            "codex-provider-1773"
           ]
         },
         "events": [
           {
-            "headline": "Codex 设置加入持续模式",
-            "summary": "单次请求可运行数小时。",
+            "headline": "官方确认默认语音迁移",
+            "summary": "实时视频和共享屏幕仍使用 Advanced Voice。",
             "evidence_ids": [
-              "astra-persistent"
+              "chatgpt-voice-retired-original"
             ],
-            "event_id": "codex-astra-persistent-mode",
-            "status": "supplement"
+            "event_id": "chatgpt-old-voice-retirement-announced-nov10",
+            "status": "continuation"
           },
           {
-            "headline": "Work 与 Codex 增加上传音视频分析",
-            "summary": "按账户和工作区分批开放。",
+            "headline": "官方 CLI 补明持续模式的托管限制",
+            "summary": "Bedrock 和 Vertex AI 隐藏持续推理选项。",
             "evidence_ids": [
-              "astra-media"
+              "codex-provider-1773"
             ],
-            "event_id": "openai-work-codex-uploaded-audio-video",
+            "event_id": "codex-astra-persistent-mode",
             "status": "supplement"
           }
         ]
       },
       "anthropic": {
         "state": "updated",
-        "reason": "保留 Duet 扩大开放和工作流可续跑的主线；追加 2.1.346 对读项目指引和保存续聊上下文的具体修复。合并聊天与代码的线索未见正式公告。",
+        "reason": "Duet 交办与 Claude Code 工作流续跑继续成立。本期补入独立 Design 项目的迁移路径和不能随项目带走的内容。",
         "judgment": {
-          "headline": "Claude Duet 取消候补，Claude Code 继续补齐工作流续接",
-          "summary": "Duet 向 150 多国合资格付费订阅开放后台交办，欧洲经济区、英国和瑞士尚待开放。Claude Code 可从工作流列表恢复失败或手动停止的工作，已结束的 Agent 不用重跑。2.1.346 又修正从自定义模型名网关恢复会话时遗失上下文、切换目录后漏读项目指引等问题。",
+          "headline": "Claude 把后台交办、续跑和设计产物带入现有工作入口",
+          "summary": "Duet 在150多个国家向合资格付费订阅者开放后台交办，部分欧洲市场仍待开放。Claude Code 可恢复中断的工作流并保留已完成步骤，2.1.346 修正部分网关续聊上下文。Design 已并入各套餐的 Artifacts，旧项目由所有者迁移或导出文件，聊天和评论不随同迁移。",
           "evidence_ids": [
             "duet-ga",
             "cc345",
-            "cc346"
+            "cc346",
+            "claude-design-in-artifacts",
+            "claude-design-move-help"
           ]
         },
         "changes": [
           {
             "headline": "Duet 按地区和套餐扩展后台交办",
-            "summary": "取消合资格订阅者候补，部分欧洲市场仍待开放。",
+            "summary": "取消合资格订阅者候补，欧洲经济区、英国和瑞士仍待开放。",
             "evidence_ids": [
               "duet-ga"
             ]
           },
           {
-            "headline": "工作流可续跑，部分网关续聊保留上下文",
-            "summary": "2.1.345 可续跑中断工作，2.1.346 修正切目录漏读规则和部分上下文丢失问题。",
+            "headline": "工作流可续跑，网关续聊补齐上下文",
+            "summary": "Claude Code 可恢复停止或失败的工作流，正式版修正部分上下文和指引加载问题。",
             "evidence_ids": [
               "cc345",
               "cc346"
             ]
+          },
+          {
+            "headline": "Claude Design 并入 Artifacts，旧项目由所有者迁移",
+            "summary": "所有套餐可在 Claude 内使用 Design。旧独立站计划12月14日关闭，项目可迁移或导出，聊天和评论不随项目复制。",
+            "evidence_ids": [
+              "claude-design-in-artifacts",
+              "claude-design-move-help"
+            ]
           }
         ],
         "digest": {
-          "headline": "Claude Code 修正部分续聊和项目指引读取",
-          "summary": "2.1.346 修复切目录后的 AGENTS.md 加载，以及部分自定义模型名网关续聊时丢失的上下文。",
+          "headline": "Claude Design 并入 Artifacts，旧项目由所有者迁移",
+          "summary": "所有套餐可在 Claude 内使用 Design。旧独立站计划12月14日关闭，项目可迁移或导出，聊天和评论不随项目复制。",
           "evidence_ids": [
-            "cc346"
+            "claude-design-in-artifacts",
+            "claude-design-move-help"
           ]
         },
         "events": [
           {
-            "headline": "Claude Code 修正部分续聊和项目指引读取",
-            "summary": "2.1.346 修复切目录后的 AGENTS.md 加载，以及部分自定义模型名网关续聊时丢失的上下文。",
+            "headline": "Claude Design 并入 Artifacts，旧项目由所有者迁移",
+            "summary": "所有套餐可在 Claude 内使用 Design。旧独立站计划12月14日关闭，项目可迁移或导出，聊天和评论不随项目复制。",
             "evidence_ids": [
-              "cc346"
+              "claude-design-in-artifacts",
+              "claude-design-move-help"
             ],
-            "event_id": "claude-code-21346-context-resume-fixes",
+            "event_id": "claude-design-moves-into-artifacts-dec1",
             "status": "supplement"
           }
         ]
       },
       "xai": {
         "state": "updated",
-        "reason": "旧稿重点在购物车和交易边界。本期补入桌面交办、原位交付和授权入口；餐馆空位是 12 月 10 日日志已确认的能力。",
+        "reason": "补入财务查询和看板。正式功能日志和六个桌面分发端点仍为 1.11.1；同线程连接器按一件事归档，实际首开时间待核。",
         "judgment": {
-          "headline": "Grok Bot 从 Mac 屏幕接单，付款与预约仍按授权执行",
-          "summary": "Mac 用户可指向屏幕内容直接提问或交办。Bot 可在指定的 Google Slides 原稿内编辑，Pages 支持互动地图。采购可在对话里切换自动批准，也可当场确认单件或多件订单。餐馆先按人数和日期查空位，看到确认回执才报完成。定时任务在保存前检查连接器，运行时需要设备则暂停并说明。",
+          "headline": "Grok Bot 从 Mac 屏幕接单，并把财务记录汇到聊天和看板",
+          "summary": "Mac 用户可指着屏幕内容交办。Bot 可原地编辑指定 Google Slides，Pages 可显示互动地图。采购依聊天里的自动或逐笔批准，餐馆先按人数和日期查空位。接入财务平台后可在聊天和看板查询余额、支出和交易记录。定时任务先核连接器，需要个人设备时会暂停提示。",
           "evidence_ids": [
             "grok1111",
-            "grok-dining"
+            "grok-dining",
+            "grok-finance-dashboard-original",
+            "grok-finance-connectors-original"
           ]
         },
         "changes": [
           {
-            "headline": "Mac 可指向屏幕直接交办",
-            "summary": "从菜单栏或键盘快捷键唤起 Point and Chat。",
+            "headline": "Mac 可指向屏幕交办，成果回到原文件",
+            "summary": "从菜单栏或快捷键唤起 Point and Chat，可编辑指定 Google Slides 或在 Pages 加地点和路线。",
             "evidence_ids": [
               "grok1111"
             ]
           },
           {
-            "headline": "原地维护演示文稿和 Pages",
-            "summary": "可编辑指定的 Google Slides，并在 Pages 上显示地点和路线。",
-            "evidence_ids": [
-              "grok1111"
-            ]
-          },
-          {
-            "headline": "支付与餐厅各走独立确认流程",
-            "summary": "支持聊天内切换采购自动批准和当场确认多个商品；餐馆推荐先查可订时段。",
+            "headline": "支付和餐厅各有确认流程",
+            "summary": "支持在聊天调整自动批准或当场确认订单；餐馆推荐先查可订时段。",
             "evidence_ids": [
               "grok1111",
               "grok-dining"
             ]
           },
           {
-            "headline": "定时任务在保存时先核连接器",
-            "summary": "缺连接器会请求补上，运行需要 Mac 或手机时会暂停提示。",
+            "headline": "Grok Bot 把财务查询放进聊天和看板",
+            "summary": "可查看余额、支出和交易记录。官方同时点名 Coinbase、Mercury 和 Robinhood 等连接，账户资格、地区与交易权限未披露。",
+            "evidence_ids": [
+              "grok-finance-dashboard-original",
+              "grok-finance-connectors-original"
+            ]
+          },
+          {
+            "headline": "定时任务事先核连接器",
+            "summary": "缺连接器会提示补上，运行依赖个人设备时会暂停。",
             "evidence_ids": [
               "grok1111"
             ]
           }
         ],
         "digest": {
-          "headline": "Grok Bot 可从 Mac 屏幕交办，并更新付款授权",
-          "summary": "Point and Chat 从菜单栏或快捷键把屏幕对象带入对话。Pages 可放互动地图，Google Slides 可在原稿修改；可在聊天切换自动批准并当场确认多件订单。",
+          "headline": "Grok Bot 把财务查询放进聊天和看板",
+          "summary": "可查看余额、支出和交易记录。官方同时点名 Coinbase、Mercury 和 Robinhood 等连接，账户资格、地区与交易权限未披露。",
           "evidence_ids": [
-            "grok1111"
+            "grok-finance-dashboard-original",
+            "grok-finance-connectors-original"
           ]
         },
         "events": [
           {
-            "headline": "Grok Bot 可从 Mac 屏幕交办，并更新付款授权",
-            "summary": "Point and Chat 从菜单栏或快捷键把屏幕对象带入对话。Pages 可放互动地图，Google Slides 可在原稿修改；可在聊天切换自动批准并当场确认多件订单。",
+            "headline": "Grok Bot 把财务查询放进聊天和看板",
+            "summary": "可查看余额、支出和交易记录。官方同时点名 Coinbase、Mercury 和 Robinhood 等连接，账户资格、地区与交易权限未披露。",
             "evidence_ids": [
-              "grok1111"
+              "grok-finance-dashboard-original",
+              "grok-finance-connectors-original"
             ],
-            "event_id": "grok-bot-1111-point-chat-and-editing",
-            "status": "supplement"
-          },
-          {
-            "headline": "推荐餐馆前可先查实时空位",
-            "summary": "按人数与日期筛可订餐厅，覆盖城市和服务未核实。",
-            "evidence_ids": [
-              "grok-dining"
-            ],
-            "event_id": "grok-bot-live-dining-availability",
+            "event_id": "grok-bot-finance-dashboard-and-connections",
             "status": "supplement"
           }
         ]
       },
       "google-gemini": {
-        "state": "updated",
-        "reason": "此前已写 Notebook 来源管理和背景回答，本期补入订阅者推理升级及检索开关的不同覆盖范围。12 月 12 日报道沿 12 月 9 日官方事件记补证。",
-        "judgment": {
-          "headline": "Gemini 从 Gmail 接单，Notebook 分层开放资料分析能力",
-          "summary": "合资格 Workspace 组织分批从 Gmail 交办任务，团队 mini 用独立组织身份预览。Google AI 订阅者可在 Notebook 使用 Gemini 4 推理升级，所有人可关闭网页搜索。Chrome 桌面可按请求调用已保存技能，敏感动作仍需确认。智能眼镜开始零售，可用语音翻译和面向画面提问。",
-          "evidence_ids": [
-            "gem-launch",
-            "gem-minis",
-            "gem-notebook-rollout",
-            "gem-chrome",
-            "gem-eyewear-sale"
-          ]
-        },
-        "changes": [
-          {
-            "headline": "Gmail 交办和团队 mini 分步开放",
-            "summary": "前者向合资格组织分批，团队 mini 按预览条件提供独立组织身份。",
-            "evidence_ids": [
-              "gem-launch",
-              "gem-minis"
-            ]
-          },
-          {
-            "headline": "Notebook 可控制来源并在断线后完成回答",
-            "summary": "推理升级面向订阅者，网页检索开关适用于所有人。",
-            "evidence_ids": [
-              "gem-notebook-rollout"
-            ]
-          },
-          {
-            "headline": "Chrome 与眼镜增加交办入口",
-            "summary": "浏览器可自动使用允许的已保存技能，眼镜提供免手持翻译和视觉问答。",
-            "evidence_ids": [
-              "gem-chrome",
-              "gem-eyewear-sale"
-            ]
-          }
-        ],
-        "digest": {
-          "headline": "Notebook 的推理升级与检索开关覆盖范围不同",
-          "summary": "Google AI 订阅者获 Gemini 4 推理升级，所有用户可在聊天关闭网页搜索。背景回答此前已纳入。",
-          "evidence_ids": [
-            "gem-notebook-rollout"
-          ]
-        },
-        "events": [
-          {
-            "headline": "Notebook 的推理升级与检索开关覆盖范围不同",
-            "summary": "Google AI 订阅者获 Gemini 4 推理升级，所有用户可在聊天关闭网页搜索。背景回答此前已纳入。",
-            "evidence_ids": [
-              "gem-notebook-rollout"
-            ],
-            "event_id": "gemini-notebook-source-controls-background-answers",
-            "status": "supplement"
-          }
-        ]
+        "state": "unchanged",
+        "reason": "官方继续区分合资格 Workspace 的分批交办、团队 mini 预览、Notebook 订阅推理与全体用户的网页检索控制；这些边界均在现有正文。",
+        "judgment": null,
+        "changes": null,
+        "digest": null,
+        "events": []
       },
       "meta-llama": {
-        "state": "updated",
-        "reason": "上期已有澳洲 Xero 和 Meta 商业资产。本期补入原公告中已提供的 Canva 可编辑交付及地区和账户限制。PSIVal 评测和穿戴使用评论不计为产品发布。",
-        "judgment": {
-          "headline": "Muse 按市场接入经营工具，澳洲可回 Canva 继续改稿",
-          "summary": "韩国已开放手机端和网页，CJ ONSTYLE 由 Muse 推荐、商家完成购买。澳洲小企业可连接 Xero、Canva 和 Meta 经营账号，使用品牌素材生成可编辑稿并回 Canva 审阅、修改和导出。可用连接器依地区和账户而异，美国先接 Adobe 图片和 PDF 工具。",
-          "evidence_ids": [
-            "muse-kr",
-            "muse-cj",
-            "muse-au-small",
-            "muse-adobe"
-          ]
-        },
-        "changes": [
-          {
-            "headline": "韩国伙伴按各自路径交接购物",
-            "summary": "CJ ONSTYLE 的推荐可从 Muse 发起，购买在商家完成。",
-            "evidence_ids": [
-              "muse-kr",
-              "muse-cj"
-            ]
-          },
-          {
-            "headline": "澳洲经营版连接账务、营销和品牌设计",
-            "summary": "支持 Xero 与 Meta 经营账号，Canva 可生成品牌设计并继续编辑；发帖或回复等操作按流程等待批准。",
-            "evidence_ids": [
-              "muse-au-small"
-            ]
-          },
-          {
-            "headline": "美国可接 Adobe 创作工具",
-            "summary": "支持图片和 PDF 等任务，具体操作由所接服务提供。",
-            "evidence_ids": [
-              "muse-adobe"
-            ]
-          }
-        ],
-        "digest": {
-          "headline": "澳洲经营版可把品牌设计交回 Canva 编辑",
-          "summary": "连接 Canva 后，Muse 可用已有品牌素材生成可编辑稿，用户回 Canva 审阅、调整和导出。",
-          "evidence_ids": [
-            "muse-au-small"
-          ]
-        },
-        "events": [
-          {
-            "headline": "澳洲经营版可把品牌设计交回 Canva 编辑",
-            "summary": "连接 Canva 后，Muse 可用已有品牌素材生成可编辑稿，用户回 Canva 审阅、调整和导出。",
-            "evidence_ids": [
-              "muse-au-small"
-            ],
-            "event_id": "muse-australia-small-business-launch",
-            "status": "supplement"
-          }
-        ]
+        "state": "unchanged",
+        "reason": "澳洲经营版连接及回 Canva 编辑已写入正文。韩国合作方仍说明从 Muse 推荐后回商家购买。",
+        "judgment": null,
+        "changes": null,
+        "digest": null,
+        "events": []
       }
     },
     "evidence": [
       {
-        "id": "teacher-official",
-        "url": "https://www.sina.cn/news/detail/5374545969022621.html",
-        "title": "豆包公开教师会员认证入口",
-        "source": "豆包官方微博 · 新浪同文",
-        "published_at": "2026-12-10T11:57:00+08:00",
-        "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "id": "dou-app-dec14",
+        "url": "https://itunes.apple.com/lookup?id=6459478672&country=cn&date=20261214",
+        "title": "豆包 16.1.1 版本记录",
+        "source": "豆包 · 中国区 App Store",
+        "published_at": "2026-12-08T03:18:25Z",
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "doubao"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "认证微博确认电脑版口令、六个月期限和创作额度，未提供使用数据。"
+        "note": "开发者仍列工作任务和买前问豆包入口，时间为 iOS 版本发版时间。"
       },
       {
         "id": "pico-space-doubao",
@@ -2582,55 +2658,25 @@
         ],
         "published_at": null,
         "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "level": "official",
         "date_basis": "undated_document",
         "note": "国行产品页列语音唤起、面向眼前画面的问答和系统或一方应用快捷控制。页面未标原始发布时间。"
       },
       {
-        "id": "qwen-character",
-        "url": "https://www.pchome.tech/article/news/qianwen-app-virtual-avatar-community-ip",
-        "title": "千问大小姐进入 App 主题",
-        "source": "PChome 科技",
-        "published_at": "2026-12-11T11:34:00+08:00",
-        "event_at": "2026-12-11",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "id": "dou-wallet-faq",
+        "url": "https://lf9-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/grace_legal/Shopping-Payment-FAQ.html",
+        "title": "豆包购物及钱包功能说明",
+        "source": "豆包官方帮助",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
-          "qwen"
-        ],
-        "level": "media",
-        "date_basis": "original_page",
-        "note": "署名报道及配图说明侧边栏扇子入口、主题切换和角色对话。品牌公众号原文未能取得。"
-      },
-      {
-        "id": "q250",
-        "url": "https://docs.qwenwork.cn/release-notes/desktop#%E5%8D%83%E9%97%AE%E5%8A%9E%E5%85%AC-2-5-0",
-        "title": "千问办公桌面 2.5.0",
-        "source": "千问办公",
-        "published_at": "2026-12-08",
-        "event_at": "2026-12-08",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "qwen"
+          "doubao"
         ],
         "level": "official",
-        "date_basis": "original_page",
-        "note": "公开日志列云端自动任务可选的飞书与钉钉事件，实际选项取决于账号能力和授权。"
-      },
-      {
-        "id": "q251",
-        "url": "https://docs.qwenwork.cn/release-notes/desktop",
-        "title": "千问办公桌面 2.5.1",
-        "source": "千问办公",
-        "published_at": "2026-12-09",
-        "event_at": "2026-12-09",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "qwen"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "保留历史执行记录和手动运行；视频模型接入描述到时间戳编辑，公开日志只标日。"
+        "date_basis": "undated_document",
+        "note": "说明推荐、购物服务及支付的分工。帮助页未显示首次开放日期。"
       },
       {
         "id": "q252",
@@ -2639,7 +2685,7 @@
         "source": "千问办公",
         "published_at": "2026-12-10",
         "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "qwen"
         ],
@@ -2648,49 +2694,19 @@
         "note": "发布日志只给日期。单独验证修复网页公开范围设置和原网址更新两项，均限定分身份数据模式。"
       },
       {
-        "id": "yuanbao-store-review",
-        "url": "https://apps.apple.com/cn/app/id6480446430",
-        "title": "元宝 2.97.0 版本说明",
+        "id": "yuan-app-dec14",
+        "url": "https://itunes.apple.com/lookup?id=6480446430&country=cn&date=20261214",
+        "title": "元宝 2.97.0 版本记录",
         "source": "腾讯元宝 · 中国区 App Store",
-        "published_at": null,
+        "published_at": "2026-12-11T02:59:20Z",
         "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "hunyuan"
         ],
         "level": "official",
-        "date_basis": "undated_document",
-        "note": "公开版本说明仍列成果空间、批量管理和多图视频；相对日期不作为首发时间。"
-      },
-      {
-        "id": "astra-persistent",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "title": "Codex 开始提供持续模式",
-        "source": "OpenAI",
-        "published_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
         "date_basis": "original_page",
-        "note": "官网确认可从 Codex 设置开启，单次请求可持续数小时，实际时长因任务而异。"
-      },
-      {
-        "id": "astra-media",
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "title": "Work 与 Codex 分批提供上传音视频理解",
-        "source": "OpenAI Help Center",
-        "published_at": "2026-12-11",
-        "event_at": "2026-12-11",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "openai"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "公告列合资格套餐，Work 与 Codex 权限可不同，托管工作区受设置限制。"
+        "note": "开发者仍列成果空间、批量管理和多图视频升级；为 iOS 发版记录。"
       },
       {
         "id": "dot-mail",
@@ -2699,7 +2715,7 @@
         "source": "OpenAI",
         "published_at": null,
         "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "openai"
         ],
@@ -2708,13 +2724,28 @@
         "note": "只读所有者邮件，不处理收件人后续回复。回复可回送所有者原始明示收件人，部分发送经自动审查后发出，企业预览由管理员开通。"
       },
       {
+        "id": "astra-persistent",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "title": "Codex 开始提供持续模式",
+        "source": "OpenAI",
+        "published_at": "2026-12-11",
+        "event_at": "2026-12-11",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "官网确认可从 Codex 设置开启，单次请求可持续数小时，实际时长因任务而异。"
+      },
+      {
         "id": "capture-help",
         "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
         "title": "Capture 安装、草稿复核和附件条件",
         "source": "OpenAI 帮助中心",
         "published_at": null,
         "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "openai"
         ],
@@ -2723,19 +2754,64 @@
         "note": "可从对话发起或由部分有可见变更的 PR 提示启动本机聊天。用户可先审阅，企业受管理员插件设置约束。"
       },
       {
-        "id": "cc346",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-        "title": "Claude Code 2.1.346 发布记录",
-        "source": "Anthropic · GitHub",
-        "published_at": "2026-12-11T19:54:56Z",
-        "event_at": "2026-12-11T19:54:56Z",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "id": "astra-media",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "title": "Work 与 Codex 分批提供上传音视频理解",
+        "source": "OpenAI Help Center",
+        "published_at": "2026-12-11",
+        "event_at": "2026-12-11",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
-          "anthropic"
+          "openai"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "正式版本修复切换目录后识别项目指引、部分网关续聊上下文和分支审阅问题。"
+        "note": "公告列合资格套餐，Work 与 Codex 权限可不同，托管工作区受设置限制。"
+      },
+      {
+        "id": "chatgpt-voice-retired-original",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "title": "ChatGPT 默认语音迁移及视频边界",
+        "source": "OpenAI Help Center",
+        "published_at": "2026-12-11",
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "12月11日条目确认普通语音入口默认 GPT-Live，合资格移动端的实时视频和屏幕共享仍使用 Advanced Voice。"
+      },
+      {
+        "id": "codex-provider-1773",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+        "title": "Codex CLI 0.177.3 的云平台功能边界",
+        "source": "OpenAI · GitHub",
+        "published_at": "2026-12-11T23:26:08Z",
+        "event_at": "2026-12-11T23:26:08Z",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "此版本在 Bedrock 和 Vertex AI 隐藏不支持的持续推理选项；与 Codex 自有入口的持续模式区分。"
+      },
+      {
+        "id": "chatgpt-handoff-dec14",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "title": "美国定制商品下单和健康服务交接",
+        "source": "OpenAI Help Center",
+        "published_at": "2026-12-10",
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "openai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "定制实物由 Fourthwall 履约，12月9日相邻条目说明连接化验结果与预约服务跳转。"
       },
       {
         "id": "duet-ga",
@@ -2744,7 +2820,7 @@
         "source": "Anthropic",
         "published_at": "2026-12-10",
         "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "anthropic"
         ],
@@ -2759,7 +2835,7 @@
         "source": "Anthropic GitHub",
         "published_at": "2026-12-10T22:04:55Z",
         "event_at": "2026-12-10T22:04:55Z",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "anthropic"
         ],
@@ -2768,13 +2844,58 @@
         "note": "正式版本说明明确已完成的子 Agent 不会重跑，与此前重启后定时任务修复属于不同机制。"
       },
       {
+        "id": "cc346",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+        "title": "Claude Code 2.1.346 发布记录",
+        "source": "Anthropic · GitHub",
+        "published_at": "2026-12-11T19:54:56Z",
+        "event_at": "2026-12-11T19:54:56Z",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "anthropic"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "正式版本修复切换目录后识别项目指引、部分网关续聊上下文和分支审阅问题。"
+      },
+      {
+        "id": "claude-design-in-artifacts",
+        "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+        "title": "Claude Design 并入 Artifacts",
+        "source": "Anthropic",
+        "published_at": "2026-12-01",
+        "event_at": "2026-12-01",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "anthropic"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "12月1日正式条目确认全部套餐可用。独立站按公告计划12月14日关闭，未独立确认关停已经执行。"
+      },
+      {
+        "id": "claude-design-move-help",
+        "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude",
+        "title": "Claude Design 旧项目迁移说明",
+        "source": "Anthropic Help Center",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "anthropic"
+        ],
+        "level": "official",
+        "date_basis": "undated_document",
+        "note": "核迁移责任、项目文件与聊天评论的不同处理；帮助条目不用于确定开放日期。"
+      },
+      {
         "id": "grok1111",
         "url": "https://grok.com/product/bot/changelog",
         "title": "Grok Bot 1.11.1 及 1.11.0 合并更新",
         "source": "Grok 官方日志",
         "published_at": "2026-12-11",
         "event_at": "2026-12-11",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "xai"
         ],
@@ -2789,7 +2910,7 @@
         "source": "Grok 官方日志",
         "published_at": "2026-12-10",
         "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "xai"
         ],
@@ -2798,34 +2919,49 @@
         "note": "12 月 10 日日志明确先查空位再推荐；较新宣传未核得新的城市或服务商范围。"
       },
       {
-        "id": "gem-eyewear-sale",
-        "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
-        "title": "Gemini 智能眼镜开始零售",
-        "source": "Google XR 产品博客",
-        "published_at": "2026-12-10T14:00:00Z",
-        "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "id": "grok-stable-install-dec14",
+        "url": "https://api2.cursor.sh/updates/api/download/stable/darwin-arm64/sand",
+        "title": "Grok Bot macOS Apple 芯片稳定分发",
+        "source": "Grok Bot 官方安装源",
+        "published_at": null,
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
-          "google-gemini"
+          "xai"
         ],
         "level": "official",
-        "date_basis": "original_page",
-        "note": "Google 页面的发布时间元数据有时区。正文确认合作品牌网站和门店开始销售，具体开售时刻未披露，事件沿预订版本 ID 记后续。"
+        "date_basis": "undated_document",
+        "note": "六个桌面平台和架构的稳定版源均返回1.11.1。安装源不证明服务端开关，也没有首次发布时间。"
       },
       {
-        "id": "gem-chrome",
-        "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-        "title": "Chrome 中的 Gemini 公布按任务自动应用已保存技能",
-        "source": "Google Chrome Blog",
-        "published_at": "2026-12-10T18:00:00Z",
-        "event_at": "2026-12-10T18:00:00Z",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "id": "grok-finance-dashboard-original",
+        "url": "https://x.com/bot/status/2132211481181856252",
+        "title": "Grok Bot 公布财务看板与聊天查询",
+        "source": "Grok Bot 官方账号",
+        "published_at": "2026-12-13T20:30:06Z",
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
-          "google-gemini"
+          "xai"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "时间为官方网页发布及分批开放公告时刻。可对话创建技能，按技能关闭自动使用，发送邮件和新建日程等敏感动作仍需确认。"
+        "note": "品牌原帖明确可在聊天或新看板查看余额、支出和交易记录。首次向账户开放的时点、地区和套餐未披露。"
+      },
+      {
+        "id": "grok-finance-connectors-original",
+        "url": "https://x.com/bot/status/2132211862934634724",
+        "title": "Grok Bot 更新财务连接器清单",
+        "source": "Grok Bot 官方账号",
+        "published_at": "2026-12-13T20:31:37Z",
+        "event_at": null,
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
+        "company_ids": [
+          "xai"
+        ],
+        "level": "official",
+        "date_basis": "original_page",
+        "note": "同线程续帖点名多个已连接平台，部分此前已见报道；品牌句子不能逐个平台证明首次开放时间或操作权限。"
       },
       {
         "id": "gem-notebook-rollout",
@@ -2834,7 +2970,7 @@
         "source": "Google",
         "published_at": "2026-12-09T23:00:00Z",
         "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "google-gemini"
         ],
@@ -2843,19 +2979,19 @@
         "note": "原文显示过去数周陆续发布，Gemini 4 推理和速度升级覆盖 Google AI 订阅者，网页检索开关对所有用户。"
       },
       {
-        "id": "gem-launch",
-        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-        "title": "企业 Gemini agent 开始全球分批开放",
-        "source": "Google",
-        "published_at": "2026-12-09T14:30:00Z",
-        "event_at": "2026-12-09T14:30:00Z",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "id": "gem-eyewear-sale",
+        "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+        "title": "Gemini 智能眼镜开始零售",
+        "source": "Google XR 产品博客",
+        "published_at": "2026-12-10T14:00:00Z",
+        "event_at": "2026-12-10",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "google-gemini"
         ],
         "level": "official",
         "date_basis": "original_page",
-        "note": "Google 原文结构化时间为 14:30 UTC，说明在 Workspace 中执行多步任务以及扩至网页和移动入口。"
+        "note": "Google 页面的发布时间元数据有时区。正文确认合作品牌网站和门店开始销售，具体开售时刻未披露，事件沿预订版本 ID 记后续。"
       },
       {
         "id": "gem-minis",
@@ -2864,7 +3000,7 @@
         "source": "Google Workspace",
         "published_at": "2026-12-09",
         "event_at": "2026-12-09",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "google-gemini"
         ],
@@ -2879,7 +3015,7 @@
         "source": "Meta Newsroom",
         "published_at": "2026-12-10",
         "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "meta-llama"
         ],
@@ -2894,114 +3030,66 @@
         "source": "CJ ONSTYLE",
         "published_at": "2026-12-10",
         "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
+        "verified_at": "2026-12-14T03:25:30.917213+00:00",
         "company_ids": [
           "meta-llama"
         ],
         "level": "official",
         "date_basis": "original_page",
         "note": "品牌公告确认由 Muse 推荐，购买在 CJ ONSTYLE 完成。可证明一个商家的交易交接方式。"
-      },
-      {
-        "id": "muse-kr",
-        "url": "https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/",
-        "title": "Muse 在韩国正式开放",
-        "source": "Meta 韩国新闻室",
-        "published_at": "2026-12-10",
-        "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "meta-llama"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "确认 iOS、Android 和网页版以及九组本地合作方。Instagram 私信内交办仍为后续安排。"
-      },
-      {
-        "id": "muse-adobe",
-        "url": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors",
-        "title": "Adobe for Muse 先在美国开放",
-        "source": "Adobe Blog",
-        "published_at": "2026-12-10",
-        "event_at": "2026-12-10",
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "meta-llama"
-        ],
-        "level": "official",
-        "date_basis": "original_page",
-        "note": "Adobe 确认从 Muse 设置或聊天连接；可调用 Photoshop、Lightroom、Express、Acrobat 的部分工具。单独注明美国开放范围。"
-      },
-      {
-        "id": "dou-app-shopping",
-        "url": "https://apps.apple.com/cn/app/id6459478672",
-        "title": "豆包 App 版本说明列购物入口",
-        "source": "豆包 · App Store",
-        "published_at": null,
-        "event_at": null,
-        "verified_at": "2026-12-13T07:06:45.318069+00:00",
-        "company_ids": [
-          "doubao"
-        ],
-        "level": "official",
-        "date_basis": "undated_document",
-        "note": "开发者多版重复列该入口，未用相对日期定首发。"
       }
     ],
     "overview": {
-      "reason": "补入长时间执行、原位改稿与采购授权动作；四条方向延续，按本轮原文精简例子。",
-      "lead": "AI 助手从邮件和办公事件接单后，也开始给单次复杂任务更多执行时间。工作成果可以原位修改或交给同事审阅，购物仍有各自的授权和履约步骤。",
+      "reason": "补入设计项目跨入口续编及迁移边界，其他三个方向保持。",
+      "lead": "助手可从邮件和办公事件接单，复杂任务可以续跑，已有设计也可以迁入原有工作区继续改。购物的批准与履约仍由各产品和商家分步处理。",
       "themes": [
         {
-          "headline": "办公事件和邮箱接单，复杂任务可持续执行",
-          "summary": "千问办公依授权接收飞书和钉钉的工作事件。Dot 可由所有者转发邮件交办，Duet 已在合资格地区取消候补。Codex 开始提供可选的持续模式，以更长时间处理同一次交办。",
+          "headline": "办公入口接单，复杂任务可以持续执行",
+          "summary": "千问办公能由授权的飞书与钉钉事件启动云任务，Dot 可从所有者的转发邮件接单。Codex 为单次复杂任务提供可选的持续模式。",
           "evidence_ids": [
-            "q250",
+            "q252",
             "dot-mail",
-            "duet-ga",
             "astra-persistent"
           ],
           "company_ids": [
             "qwen",
-            "openai",
-            "anthropic"
-          ]
-        },
-        {
-          "headline": "中断后可以续跑，交付物可以原址修改",
-          "summary": "Claude Code 可恢复失败或停止的工作流，元宝支持回看和批量管理成果，Grok Bot 可按名称直接改 Google Slides 原稿，Codex 可把录屏交给同事审阅。",
-          "evidence_ids": [
-            "cc345",
-            "yuanbao-store-review",
-            "grok1111",
-            "capture-help"
-          ],
-          "company_ids": [
-            "anthropic",
-            "hunyuan",
-            "xai",
             "openai"
           ]
         },
         {
-          "headline": "推荐、批准和交易履约分步处理",
-          "summary": "豆包 App 保留购物助手入口。Grok Bot 可在聊天调整采购自动批准。ChatGPT 让用户把新图做成定制商品，由 Fourthwall 结账履约。Muse 韩国的 CJ ONSTYLE 由助手推荐并回商家购买。",
+          "headline": "任务中断后可续跑，设计项目可迁入现有工作区",
+          "summary": "Claude Code 可续跑中断工作。元宝可批量管理生成成果，Grok Bot 可编辑原 Google Slides。Claude Design 旧项目可迁到 Artifacts 继续修改，聊天和评论不随迁。",
           "evidence_ids": [
+            "cc345",
+            "yuan-app-dec14",
             "grok1111",
-            "astra-media",
-            "muse-cj",
-            "dou-app-shopping"
+            "claude-design-in-artifacts"
           ],
           "company_ids": [
-            "openai",
+            "anthropic",
+            "hunyuan",
+            "xai"
+          ]
+        },
+        {
+          "headline": "推荐、批准和交易履约各有入口",
+          "summary": "豆包展示抖音电商或生活服务商品，Grok Bot 可在聊天里调整采购批准。ChatGPT 的定制商品由 Fourthwall 履约，Muse 韩国继续由助手推荐、商家完成购买。",
+          "evidence_ids": [
+            "dou-wallet-faq",
+            "grok1111",
+            "chatgpt-handoff-dec14",
+            "muse-cj"
+          ],
+          "company_ids": [
+            "doubao",
             "xai",
-            "meta-llama",
-            "doubao"
+            "openai",
+            "meta-llama"
           ]
         },
         {
           "headline": "随身设备从眼前画面启动助手",
-          "summary": "PICO Space Pro 可唤起豆包查看眼前画面。Gemini 智能眼镜开始零售，支持免手持翻译或面向视野提问。",
+          "summary": "PICO Space Pro 可唤起豆包查看眼前画面，Gemini 智能眼镜可免手持翻译或按视野提问。",
           "evidence_ids": [
             "pico-space-doubao",
             "gem-eyewear-sale"
@@ -3017,190 +3105,156 @@
       "companies": {
         "doubao": {
           "type": "continued",
-          "reason": "当前已纳入教师工作台和六个月权益，本期补入认证微博。申领人数的公众号原文未取到，火山知识视频服务也不能据此归为豆包工作更新。",
+          "reason": "中国区商店复核工作和购物入口仍在，头显产品页继续支持豆包视觉问答。购物帮助明确平台分工，本期用于确认既有交易边界。",
           "evidence_ids": [
-            "teacher-official"
+            "dou-app-dec14",
+            "dou-wallet-faq",
+            "pico-space-doubao"
           ],
           "signals": [],
           "content_review": {
             "decision": "retained",
-            "reason": "当前已纳入教师工作台和六个月权益，本期补入认证微博。申领人数的公众号原文未取到，火山知识视频服务也不能据此归为豆包工作更新。",
-            "event_ids": [
-              "doubao-work-teacher-workbench-dec10"
-            ]
+            "reason": "中国区商店复核工作和购物入口仍在，头显产品页继续支持豆包视觉问答。购物帮助明确平台分工，本期用于确认既有交易边界。",
+            "event_ids": []
           }
         },
         "qwen": {
           "type": "continued",
-          "reason": "办公迁移和云端触发仍成立。应用内主题与互动入口此前未写入正文，本期补入；共创角色的开放范围按报道表述。",
+          "reason": "桌面正式记录仍为 2.5.2。分身份的网页访问设置和旧报表原址更新已收入正文，2.5.0 的飞书与钉钉触发范围仍受能力与授权约束。",
           "evidence_ids": [
-            "qwen-character",
-            "q250"
-          ],
-          "signals": [
-            {
-              "direction_id": "personal-context",
-              "type": "continued",
-              "summary": "千问 App 侧边栏可切换到千问大小姐主题并与角色对话。",
-              "stage": "available",
-              "evidence_ids": [
-                "qwen-character",
-                "q250"
-              ]
-            }
-          ],
-          "content_review": {
-            "decision": "revised",
-            "reason": "办公迁移和云端触发仍成立。应用内主题与互动入口此前未写入正文，本期补入；共创角色的开放范围按报道表述。",
-            "event_ids": [
-              "qwen-app-young-miss-interactive-theme"
-            ]
-          }
-        },
-        "hunyuan": {
-          "type": "continued",
-          "reason": "官方商店复核仍为 2.97.0，成果空间与多图视频已在正文和近30天变化。混元模型评测及独立 3D 产品材料未证明元宝入口变化。",
-          "evidence_ids": [
-            "yuanbao-store-review"
+            "q252"
           ],
           "signals": [],
           "content_review": {
             "decision": "retained",
-            "reason": "官方商店复核仍为 2.97.0，成果空间与多图视频已在正文和近30天变化。混元模型评测及独立 3D 产品材料未证明元宝入口变化。",
+            "reason": "桌面正式记录仍为 2.5.2。分身份的网页访问设置和旧报表原址更新已收入正文，2.5.0 的飞书与钉钉触发范围仍受能力与授权约束。",
+            "event_ids": []
+          }
+        },
+        "hunyuan": {
+          "type": "continued",
+          "reason": "中国区 iOS 正式版本仍列成果空间、批量管理和多图视频，正文和近30天变化均已覆盖。",
+          "evidence_ids": [
+            "yuan-app-dec14"
+          ],
+          "signals": [],
+          "content_review": {
+            "decision": "retained",
+            "reason": "中国区 iOS 正式版本仍列成果空间、批量管理和多图视频，正文和近30天变化均已覆盖。",
             "event_ids": []
           }
         },
         "openai": {
           "type": "continued",
-          "reason": "旧稿写任务切换、云端启动和录屏审阅。本期吸收持续执行和上传音视频的入口，仍延续长任务与可审阅交付方向。官方日期早于本期滚动窗，记补录。",
+          "reason": "原判断已经覆盖长任务和音视频文件。本期补入普通语音与实时视频的分流，并明确 CLI 的两种托管模型入口限制。",
           "evidence_ids": [
-            "astra-persistent",
-            "astra-media"
+            "chatgpt-voice-retired-original",
+            "codex-provider-1773"
           ],
           "signals": [
             {
               "direction_id": "ongoing-assistance",
               "type": "continued",
-              "summary": "Codex 设置新增持续模式，单次请求可持续数小时并尝试多种做法。符合条件的用户可在 Work 或 Codex 上传录音和视频，访问受客户端和工作区设置影响。",
+              "summary": "普通语音入口默认使用 GPT-Live，合资格移动用户的实时视频和共享屏幕仍用 Advanced Voice。Codex CLI 在 Bedrock 和 Vertex AI 隐藏持续推理选项。",
               "stage": "available",
               "evidence_ids": [
-                "astra-persistent",
-                "astra-media"
+                "chatgpt-voice-retired-original",
+                "codex-provider-1773"
               ]
             }
           ],
           "content_review": {
             "decision": "revised",
-            "reason": "旧稿写任务切换、云端启动和录屏审阅。本期吸收持续执行和上传音视频的入口，仍延续长任务与可审阅交付方向。官方日期早于本期滚动窗，记补录。",
+            "reason": "原判断已经覆盖长任务和音视频文件。本期补入普通语音与实时视频的分流，并明确 CLI 的两种托管模型入口限制。",
             "event_ids": [
-              "codex-astra-persistent-mode",
-              "openai-work-codex-uploaded-audio-video"
+              "chatgpt-old-voice-retirement-announced-nov10",
+              "codex-astra-persistent-mode"
             ]
           }
         },
         "anthropic": {
           "type": "continued",
-          "reason": "保留 Duet 扩大开放和工作流可续跑的主线；追加 2.1.346 对读项目指引和保存续聊上下文的具体修复。合并聊天与代码的线索未见正式公告。",
+          "reason": "Duet 交办与 Claude Code 工作流续跑继续成立。本期补入独立 Design 项目的迁移路径和不能随项目带走的内容。",
           "evidence_ids": [
-            "cc346",
-            "cc345"
+            "claude-design-in-artifacts",
+            "claude-design-move-help"
           ],
           "signals": [
             {
-              "direction_id": "ongoing-assistance",
+              "direction_id": "shared-deliverables",
               "type": "continued",
-              "summary": "2.1.346 修复切目录后的 AGENTS.md 加载，以及部分自定义模型名网关续聊时丢失的上下文。",
+              "summary": "所有套餐可在 Claude 内使用 Design。旧独立站计划12月14日关闭，项目可迁移或导出，聊天和评论不随项目复制。",
               "stage": "available",
               "evidence_ids": [
-                "cc346",
-                "cc345"
+                "claude-design-in-artifacts",
+                "claude-design-move-help"
               ]
             }
           ],
           "content_review": {
             "decision": "revised",
-            "reason": "保留 Duet 扩大开放和工作流可续跑的主线；追加 2.1.346 对读项目指引和保存续聊上下文的具体修复。合并聊天与代码的线索未见正式公告。",
+            "reason": "Duet 交办与 Claude Code 工作流续跑继续成立。本期补入独立 Design 项目的迁移路径和不能随项目带走的内容。",
             "event_ids": [
-              "claude-code-21346-context-resume-fixes"
+              "claude-design-moves-into-artifacts-dec1"
             ]
           }
         },
         "xai": {
           "type": "continued",
-          "reason": "旧稿重点在购物车和交易边界。本期补入桌面交办、原位交付和授权入口；餐馆空位是 12 月 10 日日志已确认的能力。",
+          "reason": "补入财务查询和看板。正式功能日志和六个桌面分发端点仍为 1.11.1；同线程连接器按一件事归档，实际首开时间待核。",
           "evidence_ids": [
-            "grok1111",
-            "grok-dining"
+            "grok-finance-dashboard-original",
+            "grok-finance-connectors-original",
+            "grok-stable-install-dec14"
           ],
           "signals": [
             {
               "direction_id": "personal-context",
               "type": "continued",
-              "summary": "Point and Chat 从菜单栏或快捷键把屏幕对象带入对话。Pages 可放互动地图，Google Slides 可在原稿修改；可在聊天切换自动批准并当场确认多件订单。",
+              "summary": "可查看余额、支出和交易记录。官方同时点名 Coinbase、Mercury 和 Robinhood 等连接，账户资格、地区与交易权限未披露。",
               "stage": "available",
               "evidence_ids": [
-                "grok1111",
-                "grok-dining"
+                "grok-finance-dashboard-original",
+                "grok-finance-connectors-original",
+                "grok-stable-install-dec14"
               ]
             }
           ],
           "content_review": {
             "decision": "revised",
-            "reason": "旧稿重点在购物车和交易边界。本期补入桌面交办、原位交付和授权入口；餐馆空位是 12 月 10 日日志已确认的能力。",
+            "reason": "补入财务查询和看板。正式功能日志和六个桌面分发端点仍为 1.11.1；同线程连接器按一件事归档，实际首开时间待核。",
             "event_ids": [
-              "grok-bot-1111-point-chat-and-editing",
-              "grok-bot-live-dining-availability"
+              "grok-bot-finance-dashboard-and-connections"
             ]
           }
         },
         "google-gemini": {
           "type": "continued",
-          "reason": "此前已写 Notebook 来源管理和背景回答，本期补入订阅者推理升级及检索开关的不同覆盖范围。12 月 12 日报道沿 12 月 9 日官方事件记补证。",
+          "reason": "官方继续区分合资格 Workspace 的分批交办、团队 mini 预览、Notebook 订阅推理与全体用户的网页检索控制；这些边界均在现有正文。",
           "evidence_ids": [
-            "gem-notebook-rollout"
+            "gem-minis",
+            "gem-notebook-rollout",
+            "gem-eyewear-sale"
           ],
-          "signals": [
-            {
-              "direction_id": "personal-context",
-              "type": "continued",
-              "summary": "Google AI 订阅者获 Gemini 4 推理升级，所有用户可在聊天关闭网页搜索。背景回答此前已纳入。",
-              "stage": "available",
-              "evidence_ids": [
-                "gem-notebook-rollout"
-              ]
-            }
-          ],
+          "signals": [],
           "content_review": {
-            "decision": "revised",
-            "reason": "此前已写 Notebook 来源管理和背景回答，本期补入订阅者推理升级及检索开关的不同覆盖范围。12 月 12 日报道沿 12 月 9 日官方事件记补证。",
-            "event_ids": [
-              "gemini-notebook-source-controls-background-answers"
-            ]
+            "decision": "retained",
+            "reason": "官方继续区分合资格 Workspace 的分批交办、团队 mini 预览、Notebook 订阅推理与全体用户的网页检索控制；这些边界均在现有正文。",
+            "event_ids": []
           }
         },
         "meta-llama": {
           "type": "continued",
-          "reason": "上期已有澳洲 Xero 和 Meta 商业资产。本期补入原公告中已提供的 Canva 可编辑交付及地区和账户限制。PSIVal 评测和穿戴使用评论不计为产品发布。",
+          "reason": "澳洲经营版连接及回 Canva 编辑已写入正文。韩国合作方仍说明从 Muse 推荐后回商家购买。",
           "evidence_ids": [
-            "muse-au-small"
+            "muse-au-small",
+            "muse-cj"
           ],
-          "signals": [
-            {
-              "direction_id": "merchant-operations",
-              "type": "continued",
-              "summary": "连接 Canva 后，Muse 可用已有品牌素材生成可编辑稿，用户回 Canva 审阅、调整和导出。",
-              "stage": "available",
-              "evidence_ids": [
-                "muse-au-small"
-              ]
-            }
-          ],
+          "signals": [],
           "content_review": {
-            "decision": "revised",
-            "reason": "上期已有澳洲 Xero 和 Meta 商业资产。本期补入原公告中已提供的 Canva 可编辑交付及地区和账户限制。PSIVal 评测和穿戴使用评论不计为产品发布。",
-            "event_ids": [
-              "muse-australia-small-business-launch"
-            ]
+            "decision": "retained",
+            "reason": "澳洲经营版连接及回 Canva 编辑已写入正文。韩国合作方仍说明从 Muse 推荐后回商家购买。",
+            "event_ids": []
           }
         }
       },
@@ -3208,40 +3262,39 @@
         {
           "direction_id": "ongoing-assistance",
           "type": "continued",
-          "reason": "千问办公依授权接收飞书和钉钉的工作事件。Dot 可由所有者转发邮件交办，Duet 已在合资格地区取消候补。Codex 开始提供可选的持续模式，以更长时间处理同一次交办。",
+          "reason": "继续核到授权入口和长任务设置，保留原判断。",
           "evidence_ids": [
-            "q250",
+            "q252",
             "dot-mail",
-            "duet-ga",
             "astra-persistent"
           ]
         },
         {
           "direction_id": "shared-deliverables",
           "type": "continued",
-          "reason": "Claude Code 可恢复失败或停止的工作流，元宝支持回看和批量管理成果，Grok Bot 可按名称直接改 Google Slides 原稿，Codex 可把录屏交给同事审阅。",
+          "reason": "在元宝的成果回查与 Grok 的原位修改之外，补入 Claude Design 迁移路径，明确可以继续编辑的是项目文件。",
           "evidence_ids": [
             "cc345",
-            "yuanbao-store-review",
+            "yuan-app-dec14",
             "grok1111",
-            "capture-help"
+            "claude-design-in-artifacts"
           ]
         },
         {
           "direction_id": "merchant-operations",
           "type": "continued",
-          "reason": "豆包 App 保留购物助手入口。Grok Bot 可在聊天调整采购自动批准。ChatGPT 让用户把新图做成定制商品，由 Fourthwall 结账履约。Muse 韩国的 CJ ONSTYLE 由助手推荐并回商家购买。",
+          "reason": "原文继续显示交易步骤分别由助手、用户和商家承担。",
           "evidence_ids": [
+            "dou-wallet-faq",
             "grok1111",
-            "astra-media",
-            "muse-cj",
-            "dou-app-shopping"
+            "chatgpt-handoff-dec14",
+            "muse-cj"
           ]
         },
         {
           "direction_id": "mobile-entry",
           "type": "continued",
-          "reason": "PICO Space Pro 可唤起豆包查看眼前画面。Gemini 智能眼镜开始零售，支持免手持翻译或面向视野提问。",
+          "reason": "复核两地设备入口和实际任务，保留既有方向。",
           "evidence_ids": [
             "pico-space-doubao",
             "gem-eyewear-sale"
@@ -3250,7 +3303,7 @@
       ]
     },
     "focus": {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "leads": [
         "persistent-assistants-expand-access",
         "research-coding-agent-output",
@@ -3531,8 +3584,8 @@
           "id": "editable-video-draft",
           "track": "product",
           "title": "生成后的成果可以继续编辑，运行过程也能交给同事审阅",
-          "summary": "豆包工作可把视频粗剪交给剪映多轨草稿。Grok Bot 读取页面局部批注来修改报告，Codex Capture 可录制运行中的应用并把审过的演示附到 PR。",
-          "analysis": "交接时需要保留可以修改的产物，也需要让同事看到功能如何运行。剪映保留时间线，页面批注定位要改的地方，Codex 的录屏可作为审阅材料。",
+          "summary": "Grok Bot 可编辑原 Google Slides，Codex 可录下运行供审阅。Claude Design 旧项目可迁入 Artifacts，过往聊天和评论无法随项目迁移。",
+          "analysis": "项目可编辑仍需检查交付是否完整。一次 Blender 实测留下可编辑工程，镜头外却有未建模部分，播放后动作也有缺陷。",
           "evidence": [
             {
               "date": "2026-11-27",
@@ -3560,6 +3613,24 @@
               "label": "PR 操作演示",
               "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
               "kind": "official"
+            },
+            {
+              "date": "2026-12-01",
+              "source": "Anthropic",
+              "title": "Claude Design 并入 Artifacts",
+              "detail": "项目所有者可迁移或导出项目文件，聊天和评论不随项目迁移。",
+              "label": "迁移范围",
+              "url": "https://claude.com/changelog/claude-design-has-moved-into-claude",
+              "kind": "official"
+            },
+            {
+              "date": "2026-12-13",
+              "source": "Simon Willison",
+              "title": "Codex 与 Blender 的现场试做",
+              "detail": "作者打开生成工程并播放，发现动作与身体衔接不自然，部分镜头外身体没有建模。单次试做。",
+              "label": "实测成品",
+              "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+              "kind": "firsthand"
             }
           ]
         },
@@ -3809,20 +3880,20 @@
       ]
     },
     "focus_lead_reasons": {
-      "persistent-assistants-expand-access": "保留。继续排第一，Gmail、飞书、邮箱和 Duet 的开放把持续交办带到多个现成入口。",
-      "research-coding-agent-output": "保留。继续排第二，随机对照的产出与启动差异为新增长任务能力提供实际使用参照。",
-      "parallel-projects-and-session-recovery": "换入。换入第三席，单次任务可运行数小时改变何时需要人重新追问，覆盖面优先于区域限定的眼镜零售。",
-      "wearable-agent-task-access": "移出。眼镜开售影响限定市场与设备，第三席换为可跨多种复杂工作使用的 Codex 持续模式。",
-      "voice": "未入选。语音与图文同步已入选题池，覆盖的对话场景比此次可持续执行单次任务更窄。",
-      "household": "未入选。家庭成品有可观察结果，样本来自零散家庭，研究对照能提供更清楚的行为边界。",
-      "proactive-shopping": "未入选。补货与反馈多在特定商家和邀请范围，重要性低于从办公入口持续接单。",
-      "connector-workflows": "未入选。浏览器技能可以复用，但相较持续任务缺少本轮改变首屏排序的执行阶段证据。",
-      "assistant-phone-tests": "未入选。两款助手的餐厅通话实测仍有效，定点试用无法覆盖持续交办和复杂任务。",
-      "shopping-checkout-tests": "未入选。购物授权有新操作，影响主要集中在下单环节；持续模式影响跨类型长任务。",
-      "editable-video-draft": "未入选。原位修订具备多产品证据，但同类首屏优先保留有随机对照的研究产出观察。",
-      "internal-agent-usage-and-permissions": "未入选。团队身份与权限仍是企业部署条件，首屏更关注用户现在可用的交办及执行路径。"
+      "persistent-assistants-expand-access": "保留。保留第一。飞书、Gmail 和邮箱是在既有工作流里可直接接单的入口，覆盖日常多种任务。",
+      "research-coding-agent-output": "保留。保留第二。随机对照区分了开始更多项目与增加实际产出的差别，为理解长任务入口提供行为证据。",
+      "parallel-projects-and-session-recovery": "保留。保留第三。补明 CLI 托管入口限制后，复杂任务续接仍影响多类交办，优先于单一设计项目迁移。",
+      "voice": "未入选。GPT-Live 成为默认语音后，实时视频和共享屏幕仍有各自边界。与前三席相比，本轮材料还未显示新的交办或持续执行能力。",
+      "household": "未入选。家庭工具展示可使用的成果，证据仍是分散案例，优先保留能比较任务和产出的研究对照。",
+      "proactive-shopping": "未入选。购物提醒和用户反馈有具体实例，场景集中于个别商家；办公入口覆盖更多持续交办。",
+      "connector-workflows": "未入选。技能复用还在延续，当期证据主要确认现有能力，优先保留执行路径有明显变化的三条。",
+      "assistant-phone-tests": "未入选。两个定点实测仍能观察餐厅回执，使用频率和跨场景范围有限，低于持续交办主线。",
+      "shopping-checkout-tests": "未入选。商家和授权差异仍值得看，本期原文延续现有流程，对用户任务的影响集中在购买。",
+      "editable-video-draft": "未入选。设计迁移和 Blender 实测都补明了什么能继续编辑。两处材料分别是迁移规则和单人试验，首屏第三仍保留适用多类任务的续跑证据。",
+      "internal-agent-usage-and-permissions": "未入选。组织身份是部署条件，当前证据沿用既有范围。首屏优先回答入口、真实产出与执行连续性。",
+      "wearable-agent-task-access": "未入选。两款设备的动作可核验，缺少持续使用的对照，优先级低于第三席的跨任务续接。"
     },
-    "report_id": "d35489f159a1bea194077fe9dd2b8910eee59c08b0bd2b20b7cf6d70d3aa423b"
+    "report_id": "217adfeeccec74f0f69eda620c70396fe5a24248ab62b958cb51ce7dbf755478"
   },
   "weekly": {
     "kind": "weekly",
@@ -4301,7 +4372,7 @@
     },
     "report_id": "6819b2541a89c9beba6b91bebaa7f6e41ac5bd30823af16907fb9f62d4b10f75"
   },
-  "report_id": "d35489f159a1bea194077fe9dd2b8910eee59c08b0bd2b20b7cf6d70d3aa423b",
-  "updated_at": "2026-12-13T07:06:45.318069+00:00",
-  "source_snapshot_at": "2026-12-13T03:02:52.622158Z"
+  "report_id": "217adfeeccec74f0f69eda620c70396fe5a24248ab62b958cb51ce7dbf755478",
+  "updated_at": "2026-12-14T03:25:30.917213+00:00",
+  "source_snapshot_at": "2026-12-14T03:14:51.687294Z"
 }

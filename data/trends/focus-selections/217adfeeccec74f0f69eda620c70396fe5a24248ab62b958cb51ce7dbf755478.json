@@ -1,0 +1,102 @@
+{
+  "report_id": "217adfeeccec74f0f69eda620c70396fe5a24248ab62b958cb51ce7dbf755478",
+  "period_end": "2026-12-14T03:14:51.687294Z",
+  "judgments": [
+    {
+      "id": "persistent-assistants-expand-access",
+      "title": "办公助手进 Gmail 和飞书，消息与审批成为交办入口",
+      "status": "保留",
+      "previous_rank": 1,
+      "current_rank": 1,
+      "reason": "保留第一。飞书、Gmail 和邮箱是在既有工作流里可直接接单的入口，覆盖日常多种任务。"
+    },
+    {
+      "id": "research-coding-agent-output",
+      "title": "研究者用编程助手多开了项目，六个月内论文提交量未明显增加",
+      "status": "保留",
+      "previous_rank": 2,
+      "current_rank": 2,
+      "reason": "保留第二。随机对照区分了开始更多项目与增加实际产出的差别，为理解长任务入口提供行为证据。"
+    },
+    {
+      "id": "parallel-projects-and-session-recovery",
+      "title": "长任务可以继续执行，也能从中断处接回",
+      "status": "保留",
+      "previous_rank": 3,
+      "current_rank": 3,
+      "reason": "保留第三。补明 CLI 托管入口限制后，复杂任务续接仍影响多类交办，优先于单一设计项目迁移。"
+    },
+    {
+      "id": "voice",
+      "title": "语音助手处理任务时，也能继续和人说话",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "GPT-Live 成为默认语音后，实时视频和共享屏幕仍有各自边界。与前三席相比，本轮材料还未显示新的交办或持续执行能力。"
+    },
+    {
+      "id": "household",
+      "title": "家庭用 AI 做起保修台账和账单工具，留下的是能直接用的版本",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "家庭工具展示可使用的成果，证据仍是分散案例，优先保留能比较任务和产出的研究对照。"
+    },
+    {
+      "id": "proactive-shopping",
+      "title": "小豆可反馈主动消息，Grok Bot 可跟踪补货",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "购物提醒和用户反馈有具体实例，场景集中于个别商家；办公入口覆盖更多持续交办。"
+    },
+    {
+      "id": "connector-workflows",
+      "title": "连接器除了提供工具，也开始附带工作流程",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "技能复用还在延续，当期证据主要确认现有能力，优先保留执行路径有明显变化的三条。"
+    },
+    {
+      "id": "assistant-phone-tests",
+      "title": "两款助手都能代问餐厅排队，并留下回执",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "两个定点实测仍能观察餐厅回执，使用频率和跨场景范围有限，低于持续交办主线。"
+    },
+    {
+      "id": "shopping-checkout-tests",
+      "title": "代购能走到付款，取决于商家的授权与结账方式",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "商家和授权差异仍值得看，本期原文延续现有流程，对用户任务的影响集中在购买。"
+    },
+    {
+      "id": "editable-video-draft",
+      "title": "生成后的成果可以继续编辑，运行过程也能交给同事审阅",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "设计迁移和 Blender 实测都补明了什么能继续编辑。两处材料分别是迁移规则和单人试验，首屏第三仍保留适用多类任务的续跑证据。"
+    },
+    {
+      "id": "internal-agent-usage-and-permissions",
+      "title": "团队共用助手开始获得独立身份，也需要能换负责人",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "组织身份是部署条件，当前证据沿用既有范围。首屏优先回答入口、真实产出与执行连续性。"
+    },
+    {
+      "id": "wearable-agent-task-access",
+      "title": "Gemini 眼镜开售，随身入口是否常用仍看具体任务",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "两款设备的动作可核验，缺少持续使用的对照，优先级低于第三席的跨任务续接。"
+    }
+  ]
+}
