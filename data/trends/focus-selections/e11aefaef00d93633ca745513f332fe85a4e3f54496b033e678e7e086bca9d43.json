@@ -1,0 +1,102 @@
+{
+  "report_id": "e11aefaef00d93633ca745513f332fe85a4e3f54496b033e678e7e086bca9d43",
+  "period_end": "2026-12-15T03:13:21.733667Z",
+  "judgments": [
+    {
+      "id": "persistent-assistants-expand-access",
+      "title": "持续任务走进主会话，助手可以边聊边接单",
+      "status": "保留",
+      "previous_rank": 1,
+      "current_rank": 1,
+      "reason": "继续居首。主会话扩围和四国消费版均改变用户从原入口交办任务的方式，影响面最大。"
+    },
+    {
+      "id": "voice",
+      "title": "语音能边说边交办，也能在挂断后继续",
+      "status": "换入",
+      "previous_rank": null,
+      "current_rank": 2,
+      "reason": "升至第二。Live 在挂断后继续工作的边界清楚，Skydive 同时提供现场介入的对照。"
+    },
+    {
+      "id": "wearable-agent-task-access",
+      "title": "系统入口在扩展，设备代操作也可能被收回",
+      "status": "换入",
+      "previous_rank": null,
+      "current_rank": 3,
+      "reason": "升至第三。国行系统接入与两款设备撤回操作形成同日对照，适合继续看权限与交回方式。"
+    },
+    {
+      "id": "research-coding-agent-output",
+      "title": "研究者用编程助手多开了项目，六个月内论文提交量未明显增加",
+      "status": "移出",
+      "previous_rank": 2,
+      "current_rank": null,
+      "reason": "由第二移出。随机试验结论仍成立，今天语音执行和设备入口新增可核的开放范围。"
+    },
+    {
+      "id": "parallel-projects-and-session-recovery",
+      "title": "长任务可以继续执行，也能从中断处接回",
+      "status": "移出",
+      "previous_rank": 3,
+      "current_rank": null,
+      "reason": "由第三移出。长任务续跑仍值得保留，首屏优先展示同会话交办和通话结束后继续的新入口。"
+    },
+    {
+      "id": "household",
+      "title": "家庭用 AI 做起保修台账和账单工具，留下的是能直接用的版本",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "保留可用的家庭产物案例，新增官方入口尚未出现同等家庭样本。"
+    },
+    {
+      "id": "proactive-shopping",
+      "title": "小豆可反馈主动消息，Grok Bot 可跟踪补货",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "补充比较时沿用原案例，商品提醒与当前连续会话已有重叠，首屏留给影响更广的入口。"
+    },
+    {
+      "id": "connector-workflows",
+      "title": "连接器除了提供工具，也开始附带工作流程",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "连接器附带工作流仍成立，今日优先级由具体授权和执行的设备边界决定。"
+    },
+    {
+      "id": "assistant-phone-tests",
+      "title": "两款助手都能代问餐厅排队，并留下回执",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "两款国内助手的回执样本仍可追踪，当前还缺可与新版 Gemini 外呼同题比较的实测。"
+    },
+    {
+      "id": "shopping-checkout-tests",
+      "title": "代购能走到付款，取决于商家的授权与结账方式",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "酒店预订官方披露可更新制度比较，实际付款及履约尚缺同题验证。"
+    },
+    {
+      "id": "editable-video-draft",
+      "title": "生成后的成果可以继续编辑，运行过程也能交给同事审阅",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "原文件交付和 Blender 样本保留，当前最明显变化先进入系统和持续任务条目。"
+    },
+    {
+      "id": "internal-agent-usage-and-permissions",
+      "title": "团队共用助手开始获得独立身份，也需要能换负责人",
+      "status": "未入选",
+      "previous_rank": null,
+      "current_rank": null,
+      "reason": "组织插件管理和团队机器人扩展已有动作，仍需组织采用或交接时的回执支撑首屏。"
+    }
+  ]
+}
