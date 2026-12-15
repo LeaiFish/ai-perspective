@@ -1,6 +1,6 @@
 {
   "schema": "wechat_accounts_v1",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "accounts": {
     "doubao": [
       {
@@ -1188,128 +1188,32 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-15T03:14:32.362055Z",
+    "at": "2026-12-15T22:04:35.702298Z",
     "ok": false,
-    "searched_accounts": 2,
-    "candidates": 51,
-    "verified": 50,
-    "added": 21,
+    "searched_accounts": 24,
+    "candidates": 66,
+    "verified": 0,
+    "added": 0,
     "covered_companies": 8,
     "covered_accounts": 12,
     "errors": [
       {
-        "error": "discovery_failed"
+        "error": "supplemental_discovery_failed"
       },
       {
-        "error": "discovery_failed"
+        "error": "pilot_discovery_failed"
       },
       {
-        "error": "discovery_failed"
-      },
-      {
-        "error": "discovery_failed"
-      },
-      {
-        "error": "discovery_failed"
-      },
-      {
-        "error": "wemprss_article_failed"
-      },
-      {
-        "error": "wemprss_budget_exceeded"
-      },
-      {
-        "error": "wemprss_budget_exceeded"
-      },
-      {
-        "error": "wemprss_budget_exceeded"
-      },
-      {
-        "error": "wemprss_budget_exceeded"
-      },
-      {
-        "error": "wemprss_budget_exceeded"
-      },
-      {
-        "error": "wemprss_budget_exceeded"
-      },
-      {
-        "error": "wemprss_budget_exceeded"
+        "error": "pilot_discovery_failed"
       }
     ],
-    "collector": "wemprss",
-    "recent_24h": 5,
-    "rejected": 0,
-    "collection_state": "partial",
+    "collector": "public_search",
+    "recent_24h": 1,
+    "rejected": 66,
+    "collection_state": "failed",
     "pilot_recent_7d": {
       "千问APP": 7,
       "通义实验室": 0
-    },
-    "coverage_complete": false,
-    "account_coverage": [
-      {
-        "account_name": "千问APP",
-        "state": "limited",
-        "list_complete": true,
-        "list_pages": 2,
-        "candidates": 40,
-        "verified": 39,
-        "unverified": 1
-      },
-      {
-        "account_name": "通义实验室",
-        "state": "limited",
-        "list_complete": false,
-        "list_pages": 1,
-        "candidates": 11,
-        "verified": 11,
-        "unverified": 0
-      },
-      {
-        "account_name": "MiniMax",
-        "state": "limited",
-        "list_complete": false,
-        "list_pages": 0,
-        "candidates": 0,
-        "verified": 0,
-        "unverified": 0
-      },
-      {
-        "account_name": "火山引擎",
-        "state": "limited",
-        "list_complete": false,
-        "list_pages": 0,
-        "candidates": 0,
-        "verified": 0,
-        "unverified": 0
-      },
-      {
-        "account_name": "DeepSeek",
-        "state": "limited",
-        "list_complete": false,
-        "list_pages": 0,
-        "candidates": 0,
-        "verified": 0,
-        "unverified": 0
-      },
-      {
-        "account_name": "腾讯混元",
-        "state": "limited",
-        "list_complete": false,
-        "list_pages": 0,
-        "candidates": 0,
-        "verified": 0,
-        "unverified": 0
-      },
-      {
-        "account_name": "Kimi智能助手",
-        "state": "limited",
-        "list_complete": false,
-        "list_pages": 0,
-        "candidates": 0,
-        "verified": 0,
-        "unverified": 0
-      }
-    ]
+    }
   }
 }
