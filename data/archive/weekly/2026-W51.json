@@ -4,67 +4,54 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-15T08:47:33.392964Z",
+  "generated_at": "2026-12-15T13:22:47.498601Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15"
   ],
-  "story_count": 1063,
-  "unique_story_count": 995,
+  "story_count": 1091,
+  "unique_story_count": 1055,
   "counts": {
     "by_company_topic": {
-      "anthropic": 155,
-      "apple": 26,
+      "anthropic": 170,
+      "apple": 24,
       "cursor": 1,
-      "deepseek": 43,
+      "deepseek": 45,
       "doubao": 13,
-      "google-gemini": 107,
-      "huggingface": 11,
-      "hunyuan": 3,
-      "kimi": 8,
+      "google-gemini": 112,
+      "huggingface": 13,
+      "hunyuan": 5,
+      "kimi": 10,
       "meta-llama": 4,
-      "microsoft": 9,
-      "minimax": 4,
-      "nvidia": 32,
-      "openai": 194,
-      "openrouter": 10,
-      "perplexity": 6,
-      "qwen": 10,
+      "microsoft": 13,
+      "minimax": 10,
+      "nvidia": 37,
+      "openai": 210,
+      "openrouter": 9,
+      "perplexity": 8,
+      "qwen": 13,
       "xai": 12,
-      "zhipu": 1
+      "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 205,
-      "monetization": 36,
-      "product-entry": 29,
-      "workplace": 40
+      "agent-ecosystem": 221,
+      "monetization": 38,
+      "product-entry": 28,
+      "workplace": 41
     },
     "by_importance_label": {
-      "值得关注": 855,
+      "值得关注": 892,
       "多源热议": 24,
-      "官方更新": 98,
-      "行业动态": 86
+      "官方更新": 96,
+      "行业动态": 79
     },
     "by_source_count_bucket": {
-      "1": 990,
-      "2": 46,
+      "1": 1021,
+      "2": 43,
       "3+": 27
     }
   },
   "top_stories": [
-    {
-      "story_id": "story_9e4504a3e5c8",
-      "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面 / Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "importance_score": 0.8674,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
     {
       "story_id": "story_acc79823e0f2",
       "title": "DeepSeek-V4.1-Flash-1214 更新",
@@ -81,6 +68,19 @@
       ]
     },
     {
+      "story_id": "story_9e4504a3e5c8",
+      "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面 / Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "importance_score": 0.8581,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_eefa9f54821b",
       "title": "Codex CLI 0.177.4",
       "url": "https://developers.openai.com/codex/changelog",
@@ -92,21 +92,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_6e623f569900",
-      "title": "认识新的 Gemini 代理，旨在保持领先地位 / Meet the new Gemini agent, built to stay steps ahead",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
-      "importance_score": 0.8403,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_02dc94138f27",
@@ -124,57 +109,16 @@
       ]
     },
     {
-      "story_id": "story_d9216255a239",
-      "title": "Gemini 4 Carbon 现已在 Perplexity Orchestrator API 上提供 / Gemini 4 Carbon is now available on the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/gemini-4-carbon-is-now-available-on-the-perplexity-orchestrator-api/7062",
-      "importance_score": 0.8232,
+      "story_id": "story_6e623f569900",
+      "title": "认识新的 Gemini 代理，旨在保持领先地位 / Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+      "importance_score": 0.8311,
       "importance_label": "官方更新",
-      "source_count": 1,
+      "source_count": 2,
       "archive_date": "2026-12-15",
       "company_topics": [
-        "google-gemini",
-        "perplexity"
+        "google-gemini"
       ],
-      "lens_topics": [
-        "monetization",
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_06b1d5da04a1",
-      "title": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "importance_score": 0.8216,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a8a0fae8282f",
-      "title": "无论您在 LangSmith 工作的任何地方，Polly 都随叫随到 / Polly is generally available everywhere you work in LangSmith",
-      "url": "https://www.langchain.com/blog/polly-langsmith-ga",
-      "importance_score": 0.8205,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_57397796f03a",
-      "title": "Polly 简介：您的 AI 代理工程师 / Introducing Polly: Your AI Agent Engineer",
-      "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
-      "importance_score": 0.8205,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
       ]
@@ -194,72 +138,21 @@
       ]
     },
     {
-      "story_id": "story_39c0d773afb6",
-      "title": "使用 LangSmith 调试深度代理 / Debugging Deep Agents with LangSmith",
-      "url": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
-      "importance_score": 0.8177,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_e3e01166ddd9",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "importance_score": 0.8174,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_a252203a246a",
-      "title": "Gemini Live 迄今为止最大的升级 / The biggest upgrade to Gemini Live yet",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-      "importance_score": 0.8153,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": [
-        "product-entry",
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_042487b3798f",
-      "title": "生产深度代理背后的运行时 / The Runtime Behind Production Deep Agents",
-      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
-      "importance_score": 0.8153,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_3573f5b2473e",
-      "title": "ComfyUI 现已提供 Ideogram 4.6 开放权重 / Ideogram 4.6 open weights are now available in ComfyUI",
-      "url": "https://blog.comfy.org/p/ideogram-46-open-weights-are-now",
+      "story_id": "story_d9216255a239",
+      "title": "Gemini 4 Carbon 现已在 Perplexity Orchestrator API 上提供 / Gemini 4 Carbon is now available on the Perplexity Orchestrator API",
+      "url": "https://community.perplexity.ai/t/gemini-4-carbon-is-now-available-on-the-perplexity-orchestrator-api/7062",
       "importance_score": 0.8135,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": []
+      "company_topics": [
+        "google-gemini",
+        "perplexity"
+      ],
+      "lens_topics": [
+        "monetization",
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_e62dd7a3ede2",
@@ -299,10 +192,117 @@
       ]
     },
     {
+      "story_id": "story_06b1d5da04a1",
+      "title": "OpenAI 携手 NORAD 为“NORAD Tracks Santa”带来更多节日魔力 / OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "importance_score": 0.812,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_a8a0fae8282f",
+      "title": "无论您在 LangSmith 工作的任何地方，Polly 都随叫随到 / Polly is generally available everywhere you work in LangSmith",
+      "url": "https://www.langchain.com/blog/polly-langsmith-ga",
+      "importance_score": 0.8105,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_57397796f03a",
+      "title": "Polly 简介：您的 AI 代理工程师 / Introducing Polly: Your AI Agent Engineer",
+      "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+      "importance_score": 0.8105,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_e3e01166ddd9",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "importance_score": 0.8081,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_39c0d773afb6",
+      "title": "使用 LangSmith 调试深度代理 / Debugging Deep Agents with LangSmith",
+      "url": "https://www.langchain.com/blog/debugging-deep-agents-with-langsmith",
+      "importance_score": 0.8078,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_a252203a246a",
+      "title": "Gemini Live 迄今为止最大的升级 / The biggest upgrade to Gemini Live yet",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+      "importance_score": 0.8061,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "product-entry",
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_042487b3798f",
+      "title": "生产深度代理背后的运行时 / The Runtime Behind Production Deep Agents",
+      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
+      "importance_score": 0.8056,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_3573f5b2473e",
+      "title": "ComfyUI 现已提供 Ideogram 4.6 开放权重 / Ideogram 4.6 open weights are now available in ComfyUI",
+      "url": "https://blog.comfy.org/p/ideogram-46-open-weights-are-now",
+      "importance_score": 0.8033,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_40d0d99b5732",
       "title": "我们如何将 LangSmith Chat 重建为持久代理 / How we rebuilt LangSmith Chat into a persistent agent",
       "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
-      "importance_score": 0.8093,
+      "importance_score": 0.8,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -315,44 +315,7 @@
       "story_id": "story_fe24807994e5",
       "title": "打破电信 AI 玻璃天花板：AT&T 如何在 Databricks 上构建开放电信 (OTel) 2.5 / Breaking the Telco AI Glass Ceilings: How AT&T Built Open Telco (OTel) 2.5 on Databricks",
       "url": "https://www.databricks.com/blog/breaking-telco-ai-glass-ceilings-how-att-built-open-telco-25-databricks",
-      "importance_score": 0.8083,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_03f6e3f98054",
-      "title": "OpenAI 发文阐述超级智能时代如何保留人类理解与控制 / Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "importance_score": 0.8053,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c2935fbe7bd9",
-      "title": "生产 AI 手册：在工作流程中扩展 AI 代理功能 / Production AI Playbook: Extending AI Agent capabilities in workflows",
-      "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows",
-      "importance_score": 0.8049,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_0d6d6415ac31",
-      "title": "Lovable + Databricks: From governed data to a working app, inside Databricks",
-      "url": "https://lovable.dev/blog/databricks-partnership",
-      "importance_score": 0.8036,
+      "importance_score": 0.7991,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -374,10 +337,10 @@
       ]
     },
     {
-      "story_id": "story_712d5d833fe1",
-      "title": "Qoder 云代理 × 阿里云代理沙盒：实践 BYOC 集成 / Qoder Cloud Agents × Alibaba Cloud Agent Sandbox: A Hands-On BYOC Integration",
-      "url": "https://www.alibabacloud.com/blog/qoder-cloud-agents-%C3%97-alibaba-cloud-agent-sandbox-a-hands-on-byoc-integration_603890",
-      "importance_score": 0.7985,
+      "story_id": "story_c2935fbe7bd9",
+      "title": "生产 AI 手册：在工作流程中扩展 AI 代理功能 / Production AI Playbook: Extending AI Agent capabilities in workflows",
+      "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows",
+      "importance_score": 0.7959,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-15",
@@ -385,6 +348,17 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_0d6d6415ac31",
+      "title": "Lovable + Databricks：Databricks 内部从受管理的数据到工作应用程序 / Lovable + Databricks: From governed data to a working app, inside Databricks",
+      "url": "https://lovable.dev/blog/databricks-partnership",
+      "importance_score": 0.794,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_0c178ff82876",
@@ -400,15 +374,30 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_5baa2d362ee9",
-      "title": "Oracle 回应 AI 泡沫质疑，称 2030 财年前 AI 基建资金已全面落实 / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-      "importance_score": 0.7879,
-      "importance_label": "行业动态",
-      "source_count": 2,
+      "story_id": "story_712d5d833fe1",
+      "title": "Qoder 云代理 × 阿里云代理沙盒：实践 BYOC 集成 / Qoder Cloud Agents × Alibaba Cloud Agent Sandbox: A Hands-On BYOC Integration",
+      "url": "https://www.alibabacloud.com/blog/qoder-cloud-agents-%C3%97-alibaba-cloud-agent-sandbox-a-hands-on-byoc-integration_603890",
+      "importance_score": 0.7884,
+      "importance_label": "官方更新",
+      "source_count": 1,
       "archive_date": "2026-12-15",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_d86612c9757b",
+      "title": "Building an Alibaba Cloud Public Cloud After-Sales 'Intelligent Diagnostic Assistant' with Qoder Cloud Agents",
+      "url": "https://www.alibabacloud.com/blog/building-an-alibaba-cloud-public-cloud-after-sales-intelligent-diagnostic-assistant-with-qoder-cloud-agents_603891",
+      "importance_score": 0.7824,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_620fe5aec13c",
@@ -422,32 +411,15 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_20828b0d1549",
-      "title": "OpenAI 在 ChatGPT 与 Codex 推出实时电脑操控功能 Skydive / You can now control your computer in real time with Skydive in ChatGPT and Codex.",
-      "url": "https://x.com/OpenAIDevs/status/2132559140262416852",
-      "importance_score": 0.7786,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_950d2891a48e",
-      "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍 / [AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
-      "importance_score": 0.7782,
+      "story_id": "story_5baa2d362ee9",
+      "title": "Oracle 回应 AI 泡沫质疑，称 2030 财年前 AI 基建资金已全面落实 / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "importance_score": 0.7777,
       "importance_label": "行业动态",
-      "source_count": 1,
+      "source_count": 2,
       "archive_date": "2026-12-15",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_db7563a0181b",
@@ -476,6 +448,32 @@
       ]
     },
     {
+      "story_id": "story_22cddc61f7ca",
+      "title": "Nvidia 暂停向中国出货四款合规 AI 芯片，涉及订单超 350 亿美元 / Nvidia halts shipments of four US-compliant AI chips to China",
+      "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china",
+      "importance_score": 0.7765,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_fa47d09c96b2",
+      "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭 / This developer got a real college diploma while an AI agent handled his coursework and exams",
+      "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams",
+      "importance_score": 0.7751,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_4fa258fb5d76",
       "title": "Placer.ai 通过 Databricks 实现实时 / Placer.ai goes real-time with Databricks",
       "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
@@ -484,20 +482,6 @@
       "source_count": 1,
       "archive_date": "2026-12-14",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_42192d394333",
-      "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
-      "url": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
-      "importance_score": 0.773,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "qwen",
-        "apple"
-      ],
       "lens_topics": []
     },
     {
@@ -514,19 +498,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_bdb31215e590",
-      "title": "OpenAI 展示 GPT-6.3 Astra 社区作品 / GPT-6.3 Astra: Community Builds",
-      "url": "https://x.com/OpenAIDevs/status/2132644775132020982",
-      "importance_score": 0.7703,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_7b0deb33e6c3",
       "title": "破产公司员工数据成 AI 训练资产，CAIDP 敦促 FTC 介入调查 / AI vultures devour remains of bankrupt companies and feast on employee data",
       "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
@@ -535,6 +506,19 @@
       "source_count": 1,
       "archive_date": "2026-12-14",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_20828b0d1549",
+      "title": "OpenAI 在 ChatGPT 与 Codex 推出实时电脑操控功能 Skydive / You can now control your computer in real time with Skydive in ChatGPT and Codex.",
+      "url": "https://x.com/OpenAIDevs/status/2132559140262416852",
+      "importance_score": 0.7691,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-15",
+      "company_topics": [
+        "openai"
+      ],
       "lens_topics": []
     },
     {
@@ -553,27 +537,39 @@
       ]
     },
     {
-      "story_id": "story_e10ae7f4d7dd",
-      "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
-      "url": "https://www.aibase.com/news/32908",
+      "story_id": "story_90e3aaac201d",
+      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+      "url": "https://www.aibase.com/news/32885",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "doubao"
-      ],
+      "archive_date": "2026-12-14",
+      "company_topics": [],
       "lens_topics": []
     },
     {
-      "story_id": "story_db6f135be185",
-      "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
-      "url": "https://www.aibase.com/news/32905",
+      "story_id": "story_3ccc49e941e6",
+      "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+      "url": "https://www.aibase.com/news/32912",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-15",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2d13bad573f4",
+      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+      "url": "https://www.aibase.com/news/32886",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-14",
+      "company_topics": [
+        "openai",
+        "anthropic"
+      ],
       "lens_topics": []
     }
   ]
