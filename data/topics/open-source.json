@@ -3,14 +3,46 @@
   "name": "开源生态",
   "description": "开源模型、框架与仓库：权重开放、社区爆火、开源与闭源消长。",
   "group": "tech",
-  "item_count": 5,
-  "listed_count": 5,
-  "recent_item_count": 5,
-  "latest_title": "DeepSeek发布V4.1-Flash-1214，电脑使用更好",
-  "latest_published_at": "2026-12-14T21:03:27Z",
+  "item_count": 7,
+  "listed_count": 7,
+  "recent_item_count": 7,
+  "latest_title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+  "latest_published_at": "2026-12-15T02:38:46.230450Z",
   "items_url": "data/topics/open-source.json",
-  "generated_at": "2026-12-14T23:14:52.911147Z",
+  "generated_at": "2026-12-15T02:38:46.230450Z",
   "items": [
+    {
+      "id": "story_37a6e75a78dc",
+      "story_id": "story_37a6e75a78dc",
+      "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+      "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+      "title_en": null,
+      "url": "https://www.aibase.com/news/32897",
+      "summary": "12月14日，DeepSeek推出新型号V4.1-Flash-1214，官网、APP、API全面切换。调用方式不变，权重在Hugging Face和ModelScope上同步开源。新版本由NVIDIA和Ascend 950DT联合训练。",
+      "recommend_reason_zh": null,
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "site_id": "aibase",
+      "published_at": "2026-12-15T02:38:46.230450Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
+      "id": "story_3573f5b2473e",
+      "story_id": "story_3573f5b2473e",
+      "title": "ComfyUI 现已提供 Ideogram 4.6 开放权重",
+      "title_zh": "ComfyUI 现已提供 Ideogram 4.6 开放权重",
+      "title_en": "Ideogram 4.6 open weights are now available in ComfyUI",
+      "url": "https://blog.comfy.org/p/ideogram-46-open-weights-are-now",
+      "summary": "A new cutting edge Open weights image model — text to image and image editing — new Magic Prompt and Snapback nodes for precise edits — Ideogram 4.6 runs natively in ComfyUI.",
+      "recommend_reason_zh": null,
+      "source": "ComfyUI Official Blog",
+      "source_name": "ComfyUI Official Blog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-15T00:26:18Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_af84de1ba7bf",
       "story_id": "story_af84de1ba7bf",
@@ -60,6 +92,22 @@
       "curated": false
     },
     {
+      "id": "story_5a7360b1da37",
+      "story_id": "story_5a7360b1da37",
+      "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+      "title_zh": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+      "title_en": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "url": "https://sakana.ai/sakana-code-release",
+      "summary": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
+      "recommend_reason_zh": null,
+      "source": "Sakana AI：Blog（网页）",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-14T15:00:00Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
       "id": "story_b93898b9a217",
       "story_id": "story_b93898b9a217",
       "title": "Open-source AI model routing service LiteLLM raised $24.7M across seed and Series A led by Kleiner Perkins, and says it hit $25M in annual recurring revenue (Lucinda Shen/Axios)",
@@ -74,22 +122,6 @@
       "published_at": "2026-12-14T04:35:00Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_414442d10e03",
-      "story_id": "story_414442d10e03",
-      "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
-      "title_zh": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
-      "title_en": "quite a very deep analysis here.",
-      "url": "https://x.com/rohanpaul_ai/status/2132268402618343702",
-      "summary": "Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。 估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。 分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
-      "recommend_reason_zh": null,
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-14T00:16:17Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }
