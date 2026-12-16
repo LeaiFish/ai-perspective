@@ -4,52 +4,52 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-16T05:06:09.108420Z",
+  "generated_at": "2026-12-16T08:06:21.429428Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
     "2026-12-16"
   ],
-  "story_count": 1358,
-  "unique_story_count": 1234,
+  "story_count": 1404,
+  "unique_story_count": 1296,
   "counts": {
     "by_company_topic": {
-      "anthropic": 207,
+      "anthropic": 218,
       "apple": 26,
       "cursor": 2,
-      "deepseek": 56,
-      "doubao": 17,
-      "google-gemini": 143,
+      "deepseek": 58,
+      "doubao": 19,
+      "google-gemini": 151,
       "huggingface": 17,
       "hunyuan": 8,
       "kimi": 15,
-      "meta-llama": 4,
+      "meta-llama": 6,
       "microsoft": 28,
       "minimax": 16,
-      "nvidia": 54,
-      "openai": 263,
-      "openrouter": 9,
-      "perplexity": 12,
-      "qwen": 19,
-      "xai": 12,
+      "nvidia": 55,
+      "openai": 278,
+      "openrouter": 10,
+      "perplexity": 13,
+      "qwen": 21,
+      "xai": 14,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 291,
-      "monetization": 43,
-      "product-entry": 33,
-      "workplace": 57
+      "agent-ecosystem": 306,
+      "monetization": 48,
+      "product-entry": 34,
+      "workplace": 58
     },
     "by_importance_label": {
-      "值得关注": 1099,
-      "多源热议": 29,
-      "官方更新": 122,
-      "行业动态": 108
+      "值得关注": 1119,
+      "多源热议": 31,
+      "官方更新": 133,
+      "行业动态": 121
     },
     "by_source_count_bucket": {
-      "1": 1275,
-      "2": 51,
-      "3+": 32
+      "1": 1316,
+      "2": 54,
+      "3+": 34
     }
   },
   "top_stories": [
@@ -95,20 +95,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e398d0f564be",
-      "title": "NVIDIA Kumo-Labs 表格语言预测模型为LLM带来表格情境学习 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "importance_score": 0.8434,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "nvidia",
-        "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_02dc94138f27",
       "title": "Don't let infrastructure slow down your agent build",
       "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
@@ -124,63 +110,67 @@
       ]
     },
     {
-      "story_id": "story_23ddb39726d1",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "importance_score": 0.8345,
+      "story_id": "story_03e528160c5a",
+      "title": "When LLM Calls Enter the Execution Engine: Inside StarRocks AI Function",
+      "url": "https://www.alibabacloud.com/blog/when-llm-calls-enter-the-execution-engine-inside-starrocks-ai-function_603894",
+      "importance_score": 0.8381,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_539bdae96e05",
+      "title": "Muse 现已登陆印度，将人们与他们喜爱和日常使用的品牌联系起来 / Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily",
+      "importance_score": 0.8371,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
       "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e398d0f564be",
+      "title": "NVIDIA 发布 Kumo-Labs TLP 表格语言预测模型 / NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "importance_score": 0.8369,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "nvidia",
         "huggingface"
       ],
       "lens_topics": []
     },
     {
-      "story_id": "story_05328842237c",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "importance_score": 0.8344,
+      "story_id": "story_c047b0ceac2b",
+      "title": "Muse 现已在印度上市：全球首款专为所有人打造的个人人工智能代理 / Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
+      "importance_score": 0.8368,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
       "company_topics": [
-        "anthropic",
-        "microsoft"
+        "meta-llama"
       ],
       "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
+        "agent-ecosystem"
       ]
     },
     {
-      "story_id": "story_24a38e79f418",
-      "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
-      "importance_score": 0.8333,
+      "story_id": "story_f2a406bc1ea3",
+      "title": "Best Higgsfield Alternatives in 2026: Pricing, Motion Control, and MCP",
+      "url": "https://viggle.ai/blog/best-higgsfield-alternatives",
+      "importance_score": 0.8321,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
-      "company_topics": [
-        "kimi",
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_7b1c7e818a91",
-      "title": "DeepSeek-V4.1-Flash-1214 现已在 Perplexity Orchestrator API 中提供 / DeepSeek-V4.1-Flash-1214 is now available in the Perplexity Orchestrator API",
-      "url": "https://community.perplexity.ai/t/deepseek-v4-1-flash-1214-is-now-available-in-the-perplexity-orchestrator-api/7070",
-      "importance_score": 0.8332,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "deepseek",
-        "perplexity"
-      ],
+      "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
       ]
@@ -201,10 +191,94 @@
       ]
     },
     {
+      "story_id": "story_4454ac49553c",
+      "title": "Big Data & AI Platform Monthly Newsletter — November 2026",
+      "url": "https://www.alibabacloud.com/blog/big-data-%26-ai-platform-monthly-newsletter-%E2%80%94-november-2026_603899",
+      "importance_score": 0.8301,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_23ddb39726d1",
+      "title": "Ash-Droid 在 8 GB Jetson 上驱动真实机械臂，技能全部来自仿真 / Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "importance_score": 0.8282,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_05328842237c",
+      "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "importance_score": 0.8275,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "anthropic",
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_24a38e79f418",
+      "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "importance_score": 0.8265,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "kimi",
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_7b1c7e818a91",
+      "title": "DeepSeek-V4.1-Flash-1214 现已在 Perplexity Orchestrator API 中提供 / DeepSeek-V4.1-Flash-1214 is now available in the Perplexity Orchestrator API",
+      "url": "https://community.perplexity.ai/t/deepseek-v4-1-flash-1214-is-now-available-in-the-perplexity-orchestrator-api/7070",
+      "importance_score": 0.8263,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "deepseek",
+        "perplexity"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_17183ab85385",
+      "title": "Best AI UGC Video Ad Generators in 2026: Avatars vs Video Recast",
+      "url": "https://viggle.ai/blog/best-ai-ugc-video-ad-generators",
+      "importance_score": 0.8241,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_79604fa089a7",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "title": "RAD-TFM：用自适应合成数据强化表格基础模型 / Building Robust and Domain-Adapted Tabular Foundation Models",
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "importance_score": 0.8273,
+      "importance_score": 0.821,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
@@ -217,7 +291,7 @@
       "story_id": "story_bce849a1bf4e",
       "title": "GitHub Copilot now supports computer use in cloud sessions",
       "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "importance_score": 0.8264,
+      "importance_score": 0.8201,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
@@ -233,7 +307,7 @@
       "story_id": "story_3d4cd21549ed",
       "title": "New ways to build and test with Copilot in the cloud",
       "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-      "importance_score": 0.8264,
+      "importance_score": 0.8201,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
@@ -249,7 +323,7 @@
       "story_id": "story_d19a1a1d8a1f",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
-      "importance_score": 0.8253,
+      "importance_score": 0.8188,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
@@ -260,9 +334,9 @@
     },
     {
       "story_id": "story_abb7e8b221c8",
-      "title": "动态奇怪的机器编程 / Dynamic Weird Machine Programming",
+      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行 / Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "importance_score": 0.8253,
+      "importance_score": 0.8188,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
@@ -270,107 +344,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_5118bc7a2e9b",
-      "title": "使用 Deep Agent 和开放重量模型进行蛋白质结合剂设计 / Protein binder design with Deep Agents and open-weight models",
-      "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
-      "importance_score": 0.8245,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "kimi",
-        "zhipu"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_f90ca882875d",
-      "title": "Gemini 4 如何帮助科学家加速他们的研究 / How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "importance_score": 0.8242,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e385c49074e9",
-      "title": "EOS 如何构建用于现场服务的 AI 代理 / How EOS built an AI agent for field service",
-      "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
-      "importance_score": 0.8218,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_4bc76b65b384",
-      "title": "阿里巴巴发布HappyOyster 1.5世界模型和Qwen-Audio-3.1-Live语音模型 / Alibaba Unveils HappyOyster 1.5 World Model and Qwen-Audio-3.1-Live Voice Model",
-      "url": "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892",
-      "importance_score": 0.8212,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1f68ca1d461c",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-      "importance_score": 0.821,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_d9c767e42a07",
-      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-      "importance_score": 0.8204,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_64ad80fc3e99",
-      "title": "Copilot Automations: easier sharing and new tools",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
-      "importance_score": 0.8204,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
     },
     {
       "story_id": "story_141886ae06a5",
@@ -387,19 +360,105 @@
       ]
     },
     {
-      "story_id": "story_1fa561aa4161",
-      "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "importance_score": 0.8173,
+      "story_id": "story_f90ca882875d",
+      "title": "Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例 / How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "importance_score": 0.8178,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-16",
       "company_topics": [
         "google-gemini"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_5118bc7a2e9b",
+      "title": "使用 Deep Agent 和开放重量模型进行蛋白质结合剂设计 / Protein binder design with Deep Agents and open-weight models",
+      "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+      "importance_score": 0.8177,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "kimi",
+        "zhipu"
+      ],
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_e385c49074e9",
+      "title": "EOS 如何构建用于现场服务的 AI 代理 / How EOS built an AI agent for field service",
+      "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+      "importance_score": 0.8151,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_1f68ca1d461c",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "importance_score": 0.8146,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_d9c767e42a07",
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+      "importance_score": 0.8141,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_64ad80fc3e99",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "importance_score": 0.8141,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_4bc76b65b384",
+      "title": "阿里巴巴发布HappyOyster 1.5世界模型和Qwen-Audio-3.1-Live语音模型 / Alibaba Unveils HappyOyster 1.5 World Model and Qwen-Audio-3.1-Live Voice Model",
+      "url": "https://www.alibabacloud.com/blog/alibaba-unveils-happyoyster-1-5-world-model-and-qwen-audio-3-1-live-voice-model_603892",
+      "importance_score": 0.8141,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-16",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_d9216255a239",
@@ -469,9 +528,9 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_8e73dd6db816",
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "story_id": "story_1fa561aa4161",
+      "title": "Google Flow 中更有用的广告素材代理 / A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
       "importance_score": 0.8108,
       "importance_label": "官方更新",
       "source_count": 1,
@@ -479,7 +538,9 @@
       "company_topics": [
         "google-gemini"
       ],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_a8a0fae8282f",
@@ -506,45 +567,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_8de2af1d630a",
-      "title": "您的技能工作流程 / Workflows in your skills",
-      "url": "https://blog.n8n.io/workflows-in-your-skills",
-      "importance_score": 0.8095,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_f1946b2fa27e",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
-      "importance_score": 0.8087,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_364d63b2112b",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "importance_score": 0.8085,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_e3e01166ddd9",
@@ -589,32 +611,6 @@
         "product-entry",
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_042487b3798f",
-      "title": "生产深度代理背后的运行时 / The Runtime Behind Production Deep Agents",
-      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
-      "importance_score": 0.8056,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_275269d34b45",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "importance_score": 0.8047,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
     }
   ]
 }
