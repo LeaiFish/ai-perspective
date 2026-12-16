@@ -4,55 +4,69 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-16T13:45:57.108036Z",
+  "generated_at": "2026-12-16T16:16:35.023304Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
-  "story_count": 1392,
-  "unique_story_count": 1353,
+  "story_count": 1700,
+  "unique_story_count": 1396,
   "counts": {
     "by_company_topic": {
-      "anthropic": 211,
-      "apple": 27,
-      "cursor": 2,
-      "deepseek": 53,
-      "doubao": 18,
-      "google-gemini": 145,
-      "huggingface": 16,
+      "anthropic": 256,
+      "apple": 29,
+      "cursor": 4,
+      "deepseek": 62,
+      "doubao": 24,
+      "google-gemini": 177,
+      "huggingface": 19,
       "hunyuan": 5,
-      "kimi": 14,
-      "meta-llama": 6,
-      "microsoft": 24,
+      "kimi": 19,
+      "meta-llama": 8,
+      "microsoft": 29,
       "minimax": 10,
-      "nvidia": 52,
-      "openai": 274,
+      "nvidia": 67,
+      "openai": 346,
       "openrouter": 10,
-      "perplexity": 11,
-      "qwen": 19,
-      "xai": 14,
-      "zhipu": 3
+      "perplexity": 13,
+      "qwen": 24,
+      "xai": 15,
+      "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 291,
-      "monetization": 49,
-      "product-entry": 35,
-      "workplace": 56
+      "agent-ecosystem": 355,
+      "monetization": 61,
+      "product-entry": 40,
+      "workplace": 65
     },
     "by_importance_label": {
-      "值得关注": 1096,
-      "多源热议": 32,
-      "官方更新": 141,
-      "行业动态": 123
+      "值得关注": 1310,
+      "多源热议": 40,
+      "官方更新": 181,
+      "行业动态": 169
     },
     "by_source_count_bucket": {
-      "1": 1300,
-      "2": 57,
-      "3+": 35
+      "1": 1587,
+      "2": 70,
+      "3+": 43
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_fbe6f1e9b1c5",
+      "title": "利用 Gemini Titanium 推进前沿网络防御 / Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "importance_score": 0.8763,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
     {
       "story_id": "story_acc79823e0f2",
       "title": "DeepSeek-V4.1-Flash-1214 更新",
@@ -95,6 +109,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_e32ec6451873",
+      "title": "Hugging Face 推出政策备忘录系列，首篇讨论开放与闭源模型安全 / Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "importance_score": 0.8501,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_a33063b1d87e",
       "title": "Unity Ontology 简介：企业 AI 的开放、受管控上下文层 / Introducing Unity Ontology: the open, governed context layer for enterprise AI",
       "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
@@ -132,6 +159,17 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_acd5d80fb448",
+      "title": "请勿打扰：为 Nod 构建电子纸会议状态显示 / Do not disturb: Building an E-paper meeting status display for Nod",
+      "url": "https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod",
+      "importance_score": 0.832,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_6e623f569900",
       "title": "认识新的 Gemini 代理，旨在保持领先地位 / Meet the new Gemini agent, built to stay steps ahead",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
@@ -145,6 +183,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_abb7e8b221c8",
+      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行 / Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "importance_score": 0.8275,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_03e528160c5a",
@@ -198,6 +249,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_938671695e87",
+      "title": "Hugging Face 发布 tokenizers v1.0.0：最高提速 50 倍，99.99% 编码结果一致 / tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "importance_score": 0.8223,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_387b5800afc9",
@@ -524,77 +588,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_abb7e8b221c8",
-      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行 / Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "importance_score": 0.8073,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_f90ca882875d",
-      "title": "Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例 / How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "importance_score": 0.8063,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a252203a246a",
-      "title": "Gemini Live 迄今为止最大的升级 / The biggest upgrade to Gemini Live yet",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-      "importance_score": 0.8061,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": [
-        "product-entry",
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_5118bc7a2e9b",
-      "title": "使用 Deep Agent 和开放重量模型进行蛋白质结合剂设计 / Protein binder design with Deep Agents and open-weight models",
-      "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
-      "importance_score": 0.8056,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-16",
-      "company_topics": [
-        "kimi",
-        "zhipu"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_042487b3798f",
-      "title": "生产深度代理背后的运行时 / The Runtime Behind Production Deep Agents",
-      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
-      "importance_score": 0.8056,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-15",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }
