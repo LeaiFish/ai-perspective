@@ -4,61 +4,74 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-16T17:33:24.035092Z",
+  "generated_at": "2026-12-16T20:22:15.399326Z",
   "daily_dates": [
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17"
   ],
-  "story_count": 1744,
-  "unique_story_count": 1459,
+  "story_count": 1748,
+  "unique_story_count": 1506,
   "counts": {
     "by_company_topic": {
-      "anthropic": 264,
+      "anthropic": 266,
       "apple": 29,
-      "cursor": 4,
+      "cursor": 3,
       "deepseek": 63,
       "doubao": 25,
-      "google-gemini": 191,
-      "huggingface": 20,
+      "google-gemini": 198,
+      "huggingface": 19,
       "hunyuan": 5,
       "kimi": 19,
       "meta-llama": 8,
-      "microsoft": 30,
+      "microsoft": 31,
       "minimax": 10,
-      "nvidia": 69,
-      "openai": 354,
+      "nvidia": 68,
+      "openai": 347,
       "openrouter": 10,
-      "perplexity": 15,
+      "perplexity": 16,
       "qwen": 23,
-      "xai": 15,
+      "xai": 16,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 365,
-      "monetization": 64,
-      "product-entry": 41,
-      "workplace": 68
+      "agent-ecosystem": 357,
+      "monetization": 66,
+      "product-entry": 42,
+      "workplace": 71
     },
     "by_importance_label": {
-      "值得关注": 1342,
-      "多源热议": 40,
-      "官方更新": 192,
-      "行业动态": 170
+      "值得关注": 1333,
+      "多源热议": 44,
+      "官方更新": 191,
+      "行业动态": 180
     },
     "by_source_count_bucket": {
-      "1": 1628,
-      "2": 73,
-      "3+": 43
+      "1": 1622,
+      "2": 79,
+      "3+": 47
     }
   },
   "top_stories": [
     {
+      "story_id": "story_359ddcdcf3b2",
+      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿 / Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "importance_score": 0.8762,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_fbe6f1e9b1c5",
       "title": "利用 Gemini Titanium 推进前沿网络防御 / Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "importance_score": 0.873,
+      "importance_score": 0.866,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-17",
@@ -96,22 +109,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_53c23b79778e",
-      "title": "GitHub Copilot 应用程序中的 MCP 应用程序 / MCP Apps in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-      "importance_score": 0.8581,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "agent-ecosystem",
-        "workplace"
-      ]
-    },
-    {
       "story_id": "story_eefa9f54821b",
       "title": "Codex CLI 0.177.4",
       "url": "https://developers.openai.com/codex/changelog",
@@ -125,17 +122,20 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e3b9bb5dac83",
-      "title": "通过 Gemini Notebook 中的沉浸式音频概述，让学习变得更加有趣。 / Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
-      "importance_score": 0.8506,
+      "story_id": "story_53c23b79778e",
+      "title": "GitHub Copilot 应用程序中的 MCP 应用程序 / MCP Apps in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "importance_score": 0.851,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-17",
       "company_topics": [
-        "google-gemini"
+        "microsoft"
       ],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
     },
     {
       "story_id": "story_a33063b1d87e",
@@ -149,43 +149,32 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_e32ec6451873",
-      "title": "Hugging Face 推出政策备忘录系列，首篇讨论开放与闭源模型安全 / Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "importance_score": 0.847,
+      "story_id": "story_95d4130aa448",
+      "title": "今天我们发布了 Guardian 1 Decider，一个用于安全检测的决策模型 / Today we're releasing Guardian 1 Decider, a decision model for security detection",
+      "url": "https://community.perplexity.ai/t/today-were-releasing-guardian-1-decider-a-decision-model-for-security-detection/7072",
+      "importance_score": 0.8439,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-17",
       "company_topics": [
-        "huggingface"
+        "perplexity"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_e3b9bb5dac83",
+      "title": "通过 Gemini Notebook 中的沉浸式音频概述，让学习变得更加有趣。 / Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook",
+      "importance_score": 0.8434,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "google-gemini"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_4785f522b836",
-      "title": "我们如何构建 raven-1 来评估百万代币代理轨迹 / How we built raven-1 to evaluate million-token agent trajectories",
-      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-      "importance_score": 0.8422,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_25efb2d651d5",
-      "title": "raven-1：评估智能体轨迹的模型 / raven-1: a model for evaluating agent trajectories",
-      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-      "importance_score": 0.8421,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_02dc94138f27",
@@ -203,6 +192,19 @@
       ]
     },
     {
+      "story_id": "story_e32ec6451873",
+      "title": "Hugging Face 推出政策备忘录系列，首篇讨论开放与闭源模型安全 / Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "importance_score": 0.8403,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_882e616c91e4",
       "title": "每周计划对代码仓库进行 AI 扫描 / Weekly scheduled AI scans for repositories",
       "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
@@ -214,10 +216,36 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_4785f522b836",
+      "title": "我们如何构建 raven-1 来评估百万代币代理轨迹 / How we built raven-1 to evaluate million-token agent trajectories",
+      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+      "importance_score": 0.8351,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_25efb2d651d5",
+      "title": "raven-1：评估智能体轨迹的模型 / raven-1: a model for evaluating agent trajectories",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "importance_score": 0.835,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_cd57a619bb48",
       "title": "Let users sign up and connect to your plugin with their Claude account",
       "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
-      "importance_score": 0.8367,
+      "importance_score": 0.8311,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-17",
@@ -233,7 +261,7 @@
       "story_id": "story_ba27e9bb4acd",
       "title": "Advancing Claude for Microsoft 365",
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
-      "importance_score": 0.8367,
+      "importance_score": 0.8311,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-17",
@@ -243,6 +271,21 @@
       "lens_topics": [
         "monetization",
         "workplace"
+      ]
+    },
+    {
+      "story_id": "story_86c68885aaf6",
+      "title": "How the Claude Code team uses Artifacts",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "importance_score": 0.8311,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "monetization"
       ]
     },
     {
@@ -259,17 +302,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_acd5d80fb448",
-      "title": "请勿打扰：为 Nod 构建电子纸会议状态显示 / Do not disturb: Building an E-paper meeting status display for Nod",
-      "url": "https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod",
-      "importance_score": 0.8287,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [],
-      "lens_topics": []
     },
     {
       "story_id": "story_03e528160c5a",
@@ -293,19 +325,6 @@
       "company_topics": [
         "nvidia",
         "huggingface"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_abb7e8b221c8",
-      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行 / Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "importance_score": 0.8251,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "openai"
       ],
       "lens_topics": []
     },
@@ -338,6 +357,17 @@
       ]
     },
     {
+      "story_id": "story_acd5d80fb448",
+      "title": "请勿打扰：为 Nod 构建电子纸会议状态显示 / Do not disturb: Building an E-paper meeting status display for Nod",
+      "url": "https://blog.n8n.io/do-not-disturb-building-an-e-paper-meeting-status-display-for-nod",
+      "importance_score": 0.8218,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_387b5800afc9",
       "title": "n8n 企业助手：更多构建者，相同治理 / n8n Assistant for Enterprise: more builders, same governance",
       "url": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2",
@@ -346,19 +376,6 @@
       "source_count": 1,
       "archive_date": "2026-12-16",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_938671695e87",
-      "title": "Hugging Face 发布 tokenizers v1.0.0：最高提速 50 倍，99.99% 编码结果一致 / tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "importance_score": 0.8197,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "huggingface"
-      ],
       "lens_topics": []
     },
     {
@@ -487,6 +504,19 @@
       ]
     },
     {
+      "story_id": "story_938671695e87",
+      "title": "Hugging Face 发布 tokenizers v1.0.0：最高提速 50 倍，99.99% 编码结果一致 / tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "importance_score": 0.8141,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-17",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_d9216255a239",
       "title": "Gemini 4 Carbon 现已在 Perplexity Orchestrator API 上提供 / Gemini 4 Carbon is now available on the Perplexity Orchestrator API",
       "url": "https://community.perplexity.ai/t/gemini-4-carbon-is-now-available-on-the-perplexity-orchestrator-api/7062",
@@ -550,32 +580,6 @@
       "archive_date": "2026-12-15",
       "company_topics": [
         "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_97279ee05680",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "importance_score": 0.8117,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_86c68885aaf6",
-      "title": "How the Claude Code team uses Artifacts",
-      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
-      "importance_score": 0.8117,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-17",
-      "company_topics": [
-        "anthropic"
       ],
       "lens_topics": []
     },
