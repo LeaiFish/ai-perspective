@@ -1,6 +1,6 @@
 {
   "schema": "wechat_accounts_v1",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "accounts": {
     "doubao": [
       {
@@ -1203,21 +1203,31 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-16T13:43:49.154906Z",
-    "ok": true,
+    "at": "2026-12-17T08:48:31.337800Z",
+    "ok": false,
     "searched_accounts": 24,
-    "candidates": 87,
-    "verified": 17,
-    "added": 9,
+    "candidates": 66,
+    "verified": 0,
+    "added": 0,
     "covered_companies": 8,
     "covered_accounts": 12,
-    "errors": [],
+    "errors": [
+      {
+        "error": "supplemental_discovery_failed"
+      },
+      {
+        "error": "pilot_discovery_failed"
+      },
+      {
+        "error": "pilot_discovery_failed"
+      }
+    ],
     "collector": "public_search",
-    "recent_24h": 9,
-    "rejected": 70,
-    "collection_state": "complete",
+    "recent_24h": 2,
+    "rejected": 66,
+    "collection_state": "failed",
     "pilot_recent_7d": {
-      "千问APP": 12,
+      "千问APP": 10,
       "通义实验室": 0
     }
   }
