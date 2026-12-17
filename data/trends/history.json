@@ -1,6 +1,6 @@
 {
   "schema": "radar_trend_history_v1",
-  "latest_report_id": "ef0de376f25677c5ca543c98969b5df493284020ecd827fcf18e14d171fb6f3b",
+  "latest_report_id": "72bb9bef8f730ad345427660f220d2af438b6c53f2b0eb6300e40b9c79288343",
   "directions": {
     "ongoing-assistance": "持续任务与主动跟进",
     "shared-deliverables": "成果修改、分享与维护",
@@ -3364,6 +3364,74 @@
           "direction_ids": [
             "mobile-entry"
           ]
+        }
+      },
+      "overview": [
+        {
+          "direction_id": "ongoing-assistance",
+          "type": "continued"
+        },
+        {
+          "direction_id": "shared-deliverables",
+          "type": "continued"
+        },
+        {
+          "direction_id": "merchant-operations",
+          "type": "continued"
+        },
+        {
+          "direction_id": "mobile-entry",
+          "type": "continued"
+        }
+      ]
+    },
+    {
+      "report_id": "72bb9bef8f730ad345427660f220d2af438b6c53f2b0eb6300e40b9c79288343",
+      "kind": "daily",
+      "generated_at": "2026-12-17T04:30:31.790864+00:00",
+      "period_start": "2026-12-16T03:21:13.927675Z",
+      "period_end": "2026-12-17T03:21:13.927675Z",
+      "path": "trends/daily/2026-12-17.json",
+      "companies": {
+        "doubao": {
+          "type": "continued",
+          "changed": false,
+          "direction_ids": []
+        },
+        "qwen": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": []
+        },
+        "hunyuan": {
+          "type": "continued",
+          "changed": false,
+          "direction_ids": []
+        },
+        "openai": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": []
+        },
+        "anthropic": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": []
+        },
+        "xai": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": []
+        },
+        "google-gemini": {
+          "type": "continued",
+          "changed": true,
+          "direction_ids": []
+        },
+        "meta-llama": {
+          "type": "strengthened",
+          "changed": true,
+          "direction_ids": []
         }
       },
       "overview": [
