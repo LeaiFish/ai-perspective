@@ -5,11 +5,11 @@
   "group": "company",
   "item_count": 189,
   "listed_count": 189,
-  "recent_item_count": 132,
+  "recent_item_count": 131,
   "latest_title": "DeepSeek-V4.1-Flash-1214",
   "latest_published_at": "2026-12-19T14:15:10.985000Z",
   "items_url": "data/topics/deepseek.json",
-  "generated_at": "2026-12-19T14:24:04.052921Z",
+  "generated_at": "2026-12-19T15:57:33.983681Z",
   "items": [
     {
       "id": "story_3414631f57bb",
@@ -108,12 +108,12 @@
       "curated": false
     },
     {
-      "id": "ed19bc77283c2382a828ae9035452b7a7705cbe8",
+      "id": "cd38f9b9bace85c1f8694100f613caaa35ba80f5",
       "story_id": null,
       "title": "在任意 NVIDIA GPU 组合上实现零失配强化学习",
       "title_zh": "在任意 NVIDIA GPU 组合上实现零失配强化学习",
       "title_en": "Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs",
-      "url": "https://vllm.ai/blog/2026-12-18-toward-zero-mismatch-rl-any-mix-nvidia-gpus",
+      "url": "https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41",
       "summary": "我们映射 Tensor Core（8 个 GPU、7 个 SM arch）和 SFU（8 个 SM arch）按位奇偶校验，在 552B DeepSeek-V4.1-Flash 上评估 GB200 ↔ H200 和 H20-3e ↔ H200，并测试 6.33× 无损增量有效负载压缩。",
       "recommend_reason_zh": null,
       "source": "vLLM Blog",
@@ -124,12 +124,12 @@
       "curated": true
     },
     {
-      "id": "cd38f9b9bace85c1f8694100f613caaa35ba80f5",
+      "id": "ed19bc77283c2382a828ae9035452b7a7705cbe8",
       "story_id": null,
       "title": "在任意 NVIDIA GPU 组合上实现零失配强化学习",
       "title_zh": "在任意 NVIDIA GPU 组合上实现零失配强化学习",
       "title_en": "Toward Zero-Mismatch RL on Any Mix of NVIDIA GPUs",
-      "url": "https://vllm.ai/blog/2026-12-18-zero-mismatch-gb200-h200-deepseek-v41",
+      "url": "https://vllm.ai/blog/2026-12-18-toward-zero-mismatch-rl-any-mix-nvidia-gpus",
       "summary": "我们映射 Tensor Core（8 个 GPU、7 个 SM arch）和 SFU（8 个 SM arch）按位奇偶校验，在 552B DeepSeek-V4.1-Flash 上评估 GB200 ↔ H200 和 H20-3e ↔ H200，并测试 6.33× 无损增量有效负载压缩。",
       "recommend_reason_zh": null,
       "source": "vLLM Blog",
