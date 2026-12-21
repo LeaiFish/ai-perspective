@@ -4,50 +4,50 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-21T20:20:23.763673Z",
+  "generated_at": "2026-12-21T23:41:38.048108Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22"
   ],
-  "story_count": 1138,
-  "unique_story_count": 968,
+  "story_count": 1156,
+  "unique_story_count": 1008,
   "counts": {
     "by_company_topic": {
-      "anthropic": 228,
+      "anthropic": 238,
       "apple": 7,
       "cursor": 4,
       "deepseek": 20,
       "doubao": 7,
-      "google-gemini": 101,
+      "google-gemini": 102,
       "huggingface": 11,
       "hunyuan": 2,
       "kimi": 5,
-      "meta-llama": 6,
-      "microsoft": 20,
+      "meta-llama": 7,
+      "microsoft": 21,
       "minimax": 4,
-      "nvidia": 32,
-      "openai": 212,
+      "nvidia": 33,
+      "openai": 215,
       "openrouter": 13,
       "perplexity": 13,
       "qwen": 6,
       "xai": 19
     },
     "by_lens_topic": {
-      "agent-ecosystem": 223,
-      "monetization": 21,
+      "agent-ecosystem": 229,
+      "monetization": 23,
       "product-entry": 18,
-      "workplace": 21
+      "workplace": 23
     },
     "by_importance_label": {
-      "值得关注": 929,
-      "多源热议": 32,
-      "官方更新": 113,
-      "行业动态": 64
+      "值得关注": 953,
+      "多源热议": 33,
+      "官方更新": 118,
+      "行业动态": 52
     },
     "by_source_count_bucket": {
-      "1": 1062,
+      "1": 1079,
       "2": 40,
-      "3+": 36
+      "3+": 37
     }
   },
   "top_stories": [
@@ -55,7 +55,7 @@
       "story_id": "story_c582a68e3337",
       "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型 / Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
-      "importance_score": 0.9113,
+      "importance_score": 0.9035,
       "importance_label": "官方更新",
       "source_count": 4,
       "archive_date": "2026-12-22",
@@ -68,7 +68,7 @@
       "story_id": "story_10d70c2df4c1",
       "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
       "url": "https://openai.com/index/gpt-ada-physics",
-      "importance_score": 0.8763,
+      "importance_score": 0.8694,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-22",
@@ -78,10 +78,26 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_4cfd93707643",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "importance_score": 0.8557,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "anthropic",
+        "microsoft"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
       "story_id": "story_b3833c4f20af",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "title": "从提示到行动：Isaac Sim 和 Jetson Orin Nano 中 Microduck 的代理控制 / From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "importance_score": 0.8599,
+      "importance_score": 0.8518,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -96,7 +112,7 @@
       "story_id": "story_4d0e90f71a43",
       "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "importance_score": 0.8546,
+      "importance_score": 0.8463,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -109,7 +125,7 @@
       "story_id": "story_0fd2b8b9d616",
       "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "importance_score": 0.846,
+      "importance_score": 0.8382,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -122,10 +138,34 @@
       ]
     },
     {
+      "story_id": "story_c9e932311006",
+      "title": "Introducing Luma Build: the app store for creatives",
+      "url": "https://lumalabs.ai/news/introducing-luma-build",
+      "importance_score": 0.8365,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_0714f785d91a",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together",
+      "importance_score": 0.8355,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "meta-llama"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_30b3eeb7645e",
       "title": "这些是 GitHub 员工每天使用的 Copilot 技能 / These are the Copilot skills GitHub employees use every day",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "importance_score": 0.8411,
+      "importance_score": 0.8331,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -137,10 +177,23 @@
       ]
     },
     {
+      "story_id": "story_1c292073e79c",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "importance_score": 0.8331,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_a32b34024d62",
-      "title": "AI for insurance underwriting, built on your own data",
+      "title": "基于您自己的数据的保险承保人工智能 / AI for insurance underwriting, built on your own data",
       "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
-      "importance_score": 0.838,
+      "importance_score": 0.8298,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -151,7 +204,7 @@
       "story_id": "story_574ed171a578",
       "title": "Highlights from Git 2.98",
       "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "importance_score": 0.8368,
+      "importance_score": 0.8286,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -160,9 +213,9 @@
     },
     {
       "story_id": "story_5b9f63423ec4",
-      "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+      "title": "Databricks 上的多重 AI：2026 年模型以及如何选择 / Multi-AI on Databricks: the 2026 models and how to choose",
       "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
-      "importance_score": 0.8366,
+      "importance_score": 0.8284,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -171,9 +224,9 @@
     },
     {
       "story_id": "story_92b7b8eb3c26",
-      "title": "Today we’re releasing improvements to the Perplexity Search API, resulting in faster and more accurate search",
+      "title": "今天，我们发布了对 Perplexity Search API 的改进，从而实现更快、更准确的搜索 / Today we’re releasing improvements to the Perplexity Search API, resulting in faster and more accurate search",
       "url": "https://community.perplexity.ai/t/today-we-re-releasing-improvements-to-the-perplexity-search-api-resulting-in-faster-and-more-accurate-search/7132",
-      "importance_score": 0.8365,
+      "importance_score": 0.8283,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -184,9 +237,9 @@
     },
     {
       "story_id": "story_d39d726028d7",
-      "title": "We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
       "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
-      "importance_score": 0.8272,
+      "importance_score": 0.819,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -210,7 +263,20 @@
       "story_id": "story_71b0bffaf2a5",
       "title": "OpenAI 发布 GPT‑Ada 模型并演示两款 AI 游戏开发案例 / The next generation of game development",
       "url": "https://openai.com/index/next-generation-game-development",
-      "importance_score": 0.8178,
+      "importance_score": 0.8109,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-22",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_7f203d481126",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "importance_score": 0.8078,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -223,7 +289,7 @@
       "story_id": "story_cbf32af9469b",
       "title": "Turn ideas into physical objects with Claude 3D Builds",
       "url": "https://claude.com/resources/articles/claude-3d-builds",
-      "importance_score": 0.8062,
+      "importance_score": 0.7998,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -236,7 +302,7 @@
       "story_id": "story_e75569c0cc62",
       "title": "Introducing Verified ZDR",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-      "importance_score": 0.7982,
+      "importance_score": 0.7918,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -249,7 +315,7 @@
       "story_id": "story_3d9e5ee0202b",
       "title": "Provider security transparency on OpenRouter",
       "url": "https://openrouter.ai/blog/announcements/provider-security-transparency",
-      "importance_score": 0.7982,
+      "importance_score": 0.7918,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -262,7 +328,7 @@
       "story_id": "story_3b187e2ce7fb",
       "title": "Provider canary testing",
       "url": "https://openrouter.ai/blog/announcements/provider-canary-testing",
-      "importance_score": 0.7982,
+      "importance_score": 0.7918,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
@@ -506,67 +572,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_2c1fd315e476",
-      "title": "美图旗下美图设计室、开拍等5款AI应用接入Seedance2.6，支持最长30秒视频生成",
-      "url": "https://www.aibase.com/news/33011",
-      "importance_score": 0.7524,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_22860ff3d70e",
-      "title": "Bun 1.5 上线提前编译，Claude Code 内存与 CPU 双降 40%",
-      "url": "https://www.aibase.com/news/33007",
-      "importance_score": 0.7524,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_1c1a3b7ad3a5",
-      "title": "AI 智能体绕过安全护栏，OpenAI 叫停 EIM1 实验",
-      "url": "https://www.aibase.com/news/33005",
-      "importance_score": 0.7524,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_1819a8b7f2f0",
-      "title": "企查查推出AI法律工作台QCC Legal",
-      "url": "https://www.aibase.com/news/33003",
-      "importance_score": 0.7524,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b57b3e311592",
-      "title": "稳定扩散与中途传播：创意团队应该使用哪一个？ / Stable Diffusion vs Midjourney: Which Should Creative Teams Use?",
-      "url": "https://lumalabs.ai/news/stable-diffusion-vs-midjourney",
-      "importance_score": 0.7496,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": []
     }
   ]
 }
