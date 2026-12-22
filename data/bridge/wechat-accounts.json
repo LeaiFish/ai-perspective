@@ -1,6 +1,6 @@
 {
   "schema": "wechat_accounts_v1",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "accounts": {
     "doubao": [
       {
@@ -1206,21 +1206,55 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-21T09:36:15.991795Z",
-    "ok": true,
-    "searched_accounts": 24,
-    "candidates": 86,
-    "verified": 15,
-    "added": 2,
+    "at": "2026-12-22T09:30:47.933159Z",
+    "ok": false,
+    "searched_accounts": 15,
+    "candidates": 41,
+    "verified": 0,
+    "added": 0,
     "covered_companies": 8,
     "covered_accounts": 12,
-    "errors": [],
+    "errors": [
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_backend_unavailable"
+      },
+      {
+        "error": "search_rate_limited"
+      },
+      {
+        "error": "supplemental_discovery_failed"
+      },
+      {
+        "error": "pilot_discovery_failed"
+      }
+    ],
     "collector": "public_search",
-    "recent_24h": 1,
-    "rejected": 71,
-    "collection_state": "complete",
+    "recent_24h": 0,
+    "rejected": 41,
+    "collection_state": "failed",
     "pilot_recent_7d": {
-      "千问APP": 8,
+      "千问APP": 5,
       "通义实验室": 0
     }
   }
