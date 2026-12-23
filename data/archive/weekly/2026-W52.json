@@ -4,56 +4,69 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-23T17:59:12.495424Z",
+  "generated_at": "2026-12-23T22:00:27.100663Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24"
   ],
-  "story_count": 1680,
-  "unique_story_count": 1461,
+  "story_count": 1667,
+  "unique_story_count": 1512,
   "counts": {
     "by_company_topic": {
-      "anthropic": 389,
+      "anthropic": 374,
       "apple": 8,
       "cursor": 5,
-      "deepseek": 24,
+      "deepseek": 25,
       "doubao": 11,
       "google-gemini": 106,
-      "huggingface": 24,
+      "huggingface": 22,
       "hunyuan": 3,
       "kimi": 21,
       "meta-llama": 7,
       "microsoft": 24,
       "minimax": 6,
-      "nvidia": 40,
-      "openai": 267,
-      "openrouter": 22,
-      "perplexity": 14,
+      "nvidia": 41,
+      "openai": 263,
+      "openrouter": 20,
+      "perplexity": 15,
       "qwen": 13,
-      "xai": 30,
+      "xai": 29,
       "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 317,
-      "monetization": 51,
-      "product-entry": 36,
+      "agent-ecosystem": 314,
+      "monetization": 50,
+      "product-entry": 33,
       "workplace": 36
     },
     "by_importance_label": {
-      "值得关注": 1323,
-      "多源热议": 46,
-      "官方更新": 160,
-      "行业动态": 151
+      "值得关注": 1312,
+      "多源热议": 44,
+      "官方更新": 159,
+      "行业动态": 152
     },
     "by_source_count_bucket": {
-      "1": 1541,
-      "2": 91,
-      "3+": 48
+      "1": 1529,
+      "2": 92,
+      "3+": 46
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_e195cbf9bd2a",
+      "title": "Cloudflare 如何用 TEPD 拆分架构扩展开源多模态 LLM 推理 / Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation",
+      "importance_score": 0.8783,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-24",
+      "company_topics": [
+        "deepseek"
+      ],
+      "lens_topics": []
+    },
     {
       "story_id": "story_e60377ad35f3",
       "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出 / Bringing real-time security oversight to AI agents",
@@ -70,6 +83,32 @@
       ]
     },
     {
+      "story_id": "story_dc68b139fe98",
+      "title": "Everything You Need to Take an Agent to Production",
+      "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+      "importance_score": 0.8352,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_8b591052c9a0",
+      "title": "How current models misbehave",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "importance_score": 0.8342,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_728e9c1540e3",
       "title": "Codex CLI 0.180.0",
       "url": "https://developers.openai.com/codex/changelog",
@@ -80,17 +119,6 @@
       "company_topics": [
         "openai"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_53599da05796",
-      "title": "事件驱动的工作流程自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
-      "url": "https://blog.n8n.io/event-driven-workflow-automation",
-      "importance_score": 0.8308,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -114,6 +142,17 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_e5ade4c80fbd",
+      "title": "适用于每个数据堆栈的 12 个最佳数据转换工具 / 12 Best Data Transformation Tools for Every Data Stack",
+      "url": "https://blog.n8n.io/data-transformation-tools",
+      "importance_score": 0.8266,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
       "company_topics": [],
       "lens_topics": []
     },
@@ -145,6 +184,17 @@
       "lens_topics": [
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_53599da05796",
+      "title": "事件驱动的工作流程自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
+      "url": "https://blog.n8n.io/event-driven-workflow-automation",
+      "importance_score": 0.8208,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_b3833c4f20af",
@@ -257,19 +307,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_314751281382",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "importance_score": 0.8108,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_0fd2b8b9d616",
       "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
@@ -329,6 +366,19 @@
       "source_count": 1,
       "archive_date": "2026-12-22",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_314751281382",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "importance_score": 0.803,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [
+        "openai"
+      ],
       "lens_topics": []
     },
     {
@@ -436,6 +486,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_219ddcc021f5",
+      "title": "Claude Code Projects 支持项目间互相发消息 / Claude Code Projects can now message each other.",
+      "url": "https://x.com/ClaudeDevs/status/2135828273934582250",
+      "importance_score": 0.7959,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_1e5478972e05",
       "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
@@ -447,6 +510,17 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_538a00698829",
+      "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
+      "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+      "importance_score": 0.7931,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_8aa882cb0e4f",
@@ -473,89 +547,17 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_097ab407a476",
-      "title": "Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
-      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
-      "importance_score": 0.7897,
-      "importance_label": "官方更新",
+      "story_id": "story_edea2a6c6753",
+      "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限 / > OpenAI wants a federal cap on how smart models can get, pegged to human ability. If only we humans get smarter, the cap goes up.",
+      "url": "https://x.com/rohanpaul_ai/status/2135854397049750001",
+      "importance_score": 0.791,
+      "importance_label": "行业动态",
       "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_95da44b6d290",
-      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频 / Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "importance_score": 0.7888,
-      "importance_label": "官方更新",
-      "source_count": 3,
-      "archive_date": "2026-12-21",
+      "archive_date": "2026-12-24",
       "company_topics": [
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_d39d726028d7",
-      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
-      "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
-      "importance_score": 0.7871,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_02a8cd766c42",
-      "title": "Google 删文承认 AI 搜索让点击进入网站的用户大幅减少 / Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "importance_score": 0.7856,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_006294002493",
-      "title": "AgentTeams v1.3.0: A New Logo, Better Multi-Agent Collaboration, and Three Native Apps",
-      "url": "https://www.alibabacloud.com/blog/agentteams-v1-3-0-a-new-logo-better-multi-agent-collaboration-and-three-native-apps_603918",
-      "importance_score": 0.7822,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-21",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_3405410f462c",
-      "title": "SemiAnalysis 分析美国对华芯片出口管制立法升级及其供应链影响",
-      "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
-      "importance_score": 0.7817,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-24",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_8d39c9c9e07c",
-      "title": "最近开源的耐用安全带如何帮助始终在线的代理？ / How Does the Recently Open-Sourced Durable Harness Help with Always-On Agents?",
-      "url": "https://www.alibabacloud.com/blog/how-does-the-recently-open-sourced-durable-harness-help-with-always-on-agents_603928",
-      "importance_score": 0.7804,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }
