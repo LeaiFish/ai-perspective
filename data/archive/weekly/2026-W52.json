@@ -4,52 +4,53 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-23T14:18:59.585147Z",
+  "generated_at": "2026-12-23T17:59:12.495424Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
-  "story_count": 1403,
-  "unique_story_count": 1403,
+  "story_count": 1680,
+  "unique_story_count": 1461,
   "counts": {
     "by_company_topic": {
-      "anthropic": 320,
-      "apple": 5,
+      "anthropic": 389,
+      "apple": 8,
       "cursor": 5,
-      "deepseek": 22,
-      "doubao": 9,
-      "google-gemini": 99,
-      "huggingface": 16,
+      "deepseek": 24,
+      "doubao": 11,
+      "google-gemini": 106,
+      "huggingface": 24,
       "hunyuan": 3,
-      "kimi": 15,
+      "kimi": 21,
       "meta-llama": 7,
-      "microsoft": 22,
+      "microsoft": 24,
       "minimax": 6,
-      "nvidia": 36,
-      "openai": 229,
-      "openrouter": 15,
+      "nvidia": 40,
+      "openai": 267,
+      "openrouter": 22,
       "perplexity": 14,
-      "qwen": 10,
-      "xai": 23,
-      "zhipu": 1
+      "qwen": 13,
+      "xai": 30,
+      "zhipu": 4
     },
     "by_lens_topic": {
-      "agent-ecosystem": 264,
-      "monetization": 40,
-      "product-entry": 24,
-      "workplace": 32
+      "agent-ecosystem": 317,
+      "monetization": 51,
+      "product-entry": 36,
+      "workplace": 36
     },
     "by_importance_label": {
-      "值得关注": 1109,
-      "多源热议": 39,
-      "官方更新": 140,
-      "行业动态": 115
+      "值得关注": 1323,
+      "多源热议": 46,
+      "官方更新": 160,
+      "行业动态": 151
     },
     "by_source_count_bucket": {
-      "1": 1294,
-      "2": 68,
-      "3+": 41
+      "1": 1541,
+      "2": 91,
+      "3+": 48
     }
   },
   "top_stories": [
@@ -79,6 +80,17 @@
       "company_topics": [
         "openai"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_53599da05796",
+      "title": "事件驱动的工作流程自动化如何在生产中发挥作用 / How Event-Driven Workflow Automation Works in Production",
+      "url": "https://blog.n8n.io/event-driven-workflow-automation",
+      "importance_score": 0.8308,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -241,6 +253,19 @@
       "archive_date": "2026-12-22",
       "company_topics": [
         "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_314751281382",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "importance_score": 0.8108,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [
+        "openai"
       ],
       "lens_topics": []
     },
@@ -509,6 +534,17 @@
       ]
     },
     {
+      "story_id": "story_3405410f462c",
+      "title": "SemiAnalysis 分析美国对华芯片出口管制立法升级及其供应链影响",
+      "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+      "importance_score": 0.7817,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-24",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_8d39c9c9e07c",
       "title": "最近开源的耐用安全带如何帮助始终在线的代理？ / How Does the Recently Open-Sourced Durable Harness Help with Always-On Agents?",
       "url": "https://www.alibabacloud.com/blog/how-does-the-recently-open-sourced-durable-harness-help-with-always-on-agents_603928",
@@ -516,45 +552,6 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b8e9049406f5",
-      "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
-      "url": "https://www.ithome.com/1/046/558.htm",
-      "importance_score": 0.7801,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "nvidia"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d2a2d46ba28b",
-      "title": "可读性与准确性：深入探讨代理输出为何变得越来越“抽象”——原因、成本和修复 / Readability vs. Accuracy: A Deep Dive into Why Agent Outputs Keep Getting More 'Abstract' — the Causes, Costs, and Fixes",
-      "url": "https://www.alibabacloud.com/blog/readability-vs--accuracy-a-deep-dive-into-why-agent-outputs-keep-getting-more-abstract-%E2%80%94-the-causes-costs-and-fixes_603923",
-      "importance_score": 0.7798,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_57454a291054",
-      "title": "该工作流程应该是代理吗？构建之前的三个问题测试 / Should This Workflow Be an Agent? A Three-Question Test Before You Build",
-      "url": "https://www.alibabacloud.com/blog/should-this-workflow-be-an-agent-a-three-question-test-before-you-build_603921",
-      "importance_score": 0.7798,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
