@@ -4,72 +4,59 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-22T22:14:13.257599Z",
+  "generated_at": "2026-12-23T03:26:15.202020Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
     "2026-12-23"
   ],
   "story_count": 1387,
-  "unique_story_count": 1237,
+  "unique_story_count": 1276,
   "counts": {
     "by_company_topic": {
-      "anthropic": 319,
-      "apple": 5,
+      "anthropic": 313,
+      "apple": 4,
       "cursor": 5,
-      "deepseek": 24,
+      "deepseek": 23,
       "doubao": 8,
       "google-gemini": 98,
-      "huggingface": 14,
+      "huggingface": 13,
       "hunyuan": 4,
-      "kimi": 17,
+      "kimi": 16,
       "meta-llama": 8,
       "microsoft": 20,
       "minimax": 9,
-      "nvidia": 36,
-      "openai": 216,
+      "nvidia": 34,
+      "openai": 219,
       "openrouter": 9,
-      "perplexity": 16,
+      "perplexity": 15,
       "qwen": 9,
       "xai": 20
     },
     "by_lens_topic": {
-      "agent-ecosystem": 249,
-      "monetization": 43,
+      "agent-ecosystem": 245,
+      "monetization": 42,
       "product-entry": 19,
       "workplace": 31
     },
     "by_importance_label": {
-      "值得关注": 1084,
-      "多源热议": 44,
-      "官方更新": 142,
-      "行业动态": 117
+      "值得关注": 1104,
+      "多源热议": 42,
+      "官方更新": 136,
+      "行业动态": 105
     },
     "by_source_count_bucket": {
-      "1": 1283,
-      "2": 58,
-      "3+": 46
+      "1": 1284,
+      "2": 59,
+      "3+": 44
     }
   },
   "top_stories": [
     {
-      "story_id": "story_89d7cff8eb51",
-      "title": "自治 WAF 简介：攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
-      "url": "https://blog.cloudflare.com/autonomous-waf",
-      "importance_score": 0.8524,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_b04e3d65ab19",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "importance_score": 0.8518,
+      "story_id": "story_728e9c1540e3",
+      "title": "Codex CLI 0.180.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "importance_score": 0.8573,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -77,19 +64,6 @@
         "openai"
       ],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_4c8fa774ae84",
-      "title": "如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith",
-      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
-      "importance_score": 0.8439,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     },
     {
       "story_id": "story_e60377ad35f3",
@@ -107,10 +81,73 @@
       ]
     },
     {
+      "story_id": "story_9c520b5c6a5f",
+      "title": "使用 HappyWan 编辑 Git 等 AI 视频：从挑选到合并 / HappyWan으로 AI 영상을 Git처럼 수정하기: cherry-pick부터 merge까지",
+      "url": "https://www.alibabacloud.com/blog/happywan%EC%9C%BC%EB%A1%9C-ai-%EC%98%81%EC%83%81%EC%9D%84-git%EC%B2%98%EB%9F%BC-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0-cherry-pick%EB%B6%80%ED%84%B0-merge%EA%B9%8C%EC%A7%80_603925",
+      "importance_score": 0.8413,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_26c053e0fe47",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "importance_score": 0.841,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_89d7cff8eb51",
+      "title": "自治 WAF 简介：攻击模式 / Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf",
+      "importance_score": 0.8397,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_b04e3d65ab19",
+      "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "importance_score": 0.8394,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_4c8fa774ae84",
+      "title": "如何与 LangSmith 一起建立公司编码代理 / How to Build a Company Coding Agent with LangSmith",
+      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "importance_score": 0.8308,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_feac87478ec0",
       "title": "人工智能支持差距：为什么企业生成式人工智能在试点后停滞不前（以及如何缩小它） / The AI Enablement Gap: Why Enterprise Generative AI Stalls After the Pilot (and How to Close It)",
       "url": "https://lumalabs.ai/news/ai-enablement-gap",
-      "importance_score": 0.8408,
+      "importance_score": 0.828,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -121,44 +158,7 @@
       "story_id": "story_58d634f1a795",
       "title": "Can You Trust AI Creative at Scale? How to Avoid AI Slop and Keep Every Asset On Brand",
       "url": "https://lumalabs.ai/news/ai-slop",
-      "importance_score": 0.8408,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_3c8121246644",
-      "title": "前线的经验教训：防御人工智能驱动的网络攻击 / Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
-      "importance_score": 0.8373,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_1e5478972e05",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "importance_score": 0.8285,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_64248c4c7ab7",
-      "title": "Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
-      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
-      "importance_score": 0.8277,
+      "importance_score": 0.828,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
@@ -177,28 +177,17 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_26c053e0fe47",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "importance_score": 0.8273,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_097ab407a476",
-      "title": "Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
-      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
+      "story_id": "story_3c8121246644",
+      "title": "前线的经验教训：防御人工智能驱动的网络攻击 / Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
       "importance_score": 0.8252,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
       "story_id": "story_5eff08fcf67b",
@@ -257,6 +246,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_1e5478972e05",
+      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "importance_score": 0.8166,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_45ed68f672be",
       "title": "AI 毛利率：如何在功能发布之前计算它 / AI Gross Margin: How to Calculate It Before Your Feature Ships",
       "url": "https://www.alibabacloud.com/blog/ai-gross-margin-how-to-calculate-it-before-your-feature-ships_603920",
@@ -264,6 +266,17 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-22",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_64248c4c7ab7",
+      "title": "使用 Comfy Tatami 和 Comfy for Unreal Engine 5 构建高度详细的世界 / Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+      "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+      "importance_score": 0.8151,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
       "company_topics": [],
       "lens_topics": []
     },
@@ -278,6 +291,17 @@
       "company_topics": [
         "huggingface"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_097ab407a476",
+      "title": "Gabry Ponte 谈技术、混音的力量以及与 Suno 的合作 / Gabry Ponte on technology, the power of the remix, and collaborating with Suno",
+      "url": "https://suno.com/blog/gabry-ponte-on-technology-and-the-power-of-the-remix",
+      "importance_score": 0.8128,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-23",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -305,19 +329,6 @@
       "source_count": 1,
       "archive_date": "2026-12-22",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_a2556cc715c6",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "importance_score": 0.8026,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [
-        "openai"
-      ],
       "lens_topics": []
     },
     {
@@ -361,17 +372,6 @@
       "company_topics": [
         "google-gemini"
       ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d1036dd7e574",
-      "title": "How I built my pottery studio's booking system and website with Lovable",
-      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
-      "importance_score": 0.8005,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-23",
-      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -436,16 +436,14 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_19e0de3b2133",
-      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
-      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
-      "importance_score": 0.7946,
+      "story_id": "story_d1036dd7e574",
+      "title": "How I built my pottery studio's booking system and website with Lovable",
+      "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+      "importance_score": 0.7899,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-23",
-      "company_topics": [
-        "apple"
-      ],
+      "company_topics": [],
       "lens_topics": []
     },
     {
