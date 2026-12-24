@@ -4,7 +4,7 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-24T17:50:30.517762Z",
+  "generated_at": "2026-12-24T22:04:44.043886Z",
   "daily_dates": [
     "2026-12-21",
     "2026-12-22",
@@ -12,49 +12,65 @@
     "2026-12-24",
     "2026-12-25"
   ],
-  "story_count": 1887,
-  "unique_story_count": 1685,
+  "story_count": 1851,
+  "unique_story_count": 1712,
   "counts": {
     "by_company_topic": {
-      "anthropic": 407,
+      "anthropic": 395,
       "apple": 7,
       "cursor": 5,
-      "deepseek": 29,
+      "deepseek": 27,
       "doubao": 18,
-      "google-gemini": 121,
+      "google-gemini": 119,
       "huggingface": 21,
-      "hunyuan": 9,
+      "hunyuan": 10,
       "kimi": 16,
-      "meta-llama": 7,
-      "microsoft": 22,
+      "meta-llama": 8,
+      "microsoft": 23,
       "minimax": 6,
-      "nvidia": 46,
-      "openai": 344,
-      "openrouter": 18,
-      "perplexity": 16,
+      "nvidia": 44,
+      "openai": 335,
+      "openrouter": 20,
+      "perplexity": 15,
       "qwen": 12,
-      "xai": 26,
+      "xai": 27,
       "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 357,
+      "agent-ecosystem": 354,
       "monetization": 56,
       "product-entry": 32,
-      "workplace": 42
+      "workplace": 43
     },
     "by_importance_label": {
-      "值得关注": 1490,
+      "值得关注": 1462,
       "多源热议": 47,
-      "官方更新": 173,
+      "官方更新": 165,
       "行业动态": 177
     },
     "by_source_count_bucket": {
-      "1": 1748,
-      "2": 90,
+      "1": 1715,
+      "2": 87,
       "3+": 49
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_81424376de44",
+      "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "importance_score": 0.8456,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-25",
+      "company_topics": [
+        "microsoft"
+      ],
+      "lens_topics": [
+        "agent-ecosystem",
+        "workplace"
+      ]
+    },
     {
       "story_id": "story_e60377ad35f3",
       "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出 / Bringing real-time security oversight to AI agents",
@@ -544,19 +560,6 @@
       "archive_date": "2026-12-21",
       "company_topics": [
         "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d39d726028d7",
-      "title": "我们使用 Comfy 在五个直播中构建了一款多人 3D 游戏，而无需打开 Node Graph / We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
-      "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
-      "importance_score": 0.7871,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-22",
-      "company_topics": [
-        "anthropic"
       ],
       "lens_topics": []
     }
