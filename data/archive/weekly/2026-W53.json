@@ -4,50 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-28T14:45:53.548655Z",
+  "generated_at": "2026-12-28T17:13:36.187648Z",
   "daily_dates": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
-  "story_count": 569,
-  "unique_story_count": 569,
+  "story_count": 750,
+  "unique_story_count": 592,
   "counts": {
     "by_company_topic": {
-      "anthropic": 95,
+      "anthropic": 129,
       "apple": 2,
       "cursor": 1,
-      "deepseek": 14,
+      "deepseek": 19,
       "doubao": 1,
-      "google-gemini": 41,
-      "huggingface": 3,
-      "hunyuan": 7,
-      "kimi": 4,
+      "google-gemini": 55,
+      "huggingface": 5,
+      "hunyuan": 8,
+      "kimi": 5,
       "meta-llama": 1,
-      "microsoft": 7,
+      "microsoft": 9,
       "minimax": 2,
-      "nvidia": 10,
-      "openai": 73,
+      "nvidia": 16,
+      "openai": 86,
       "openrouter": 6,
-      "perplexity": 2,
-      "qwen": 4,
-      "xai": 10,
+      "perplexity": 3,
+      "qwen": 6,
+      "xai": 13,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 101,
-      "monetization": 6,
-      "product-entry": 7,
-      "workplace": 12
+      "agent-ecosystem": 127,
+      "monetization": 8,
+      "product-entry": 8,
+      "workplace": 13
     },
     "by_importance_label": {
-      "值得关注": 515,
-      "多源热议": 19,
-      "官方更新": 9,
-      "行业动态": 26
+      "值得关注": 658,
+      "多源热议": 25,
+      "官方更新": 15,
+      "行业动态": 52
     },
     "by_source_count_bucket": {
-      "1": 525,
-      "2": 24,
-      "3+": 20
+      "1": 691,
+      "2": 33,
+      "3+": 26
     }
   },
   "top_stories": [
@@ -62,6 +63,30 @@
       "company_topics": [
         "google-gemini"
       ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2c9b36075391",
+      "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "importance_score": 0.8408,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_2b68f11ce7fc",
+      "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "importance_score": 0.8408,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
       "lens_topics": []
     },
     {
@@ -279,6 +304,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_c0ebdab6b5c9",
+      "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2 / 🪄 The MAGI-2 base model is now open source!",
+      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+      "importance_score": 0.7494,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_c258ea9cf259",
       "title": "Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
       "url": "https://www.ithome.com/1/048/778.htm",
@@ -292,6 +330,17 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_dd9a32e0ee05",
+      "title": "vLLM-Omni 上的 MAGI-2：开源最大 MoE 扩散模型的 Day-0 支持 / MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "importance_score": 0.74,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_c2f1e52aef5f",
@@ -516,52 +565,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_720e157bfc5b",
-      "title": "AI 竞赛到底在比什么？ / The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "importance_score": 0.7066,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_afe403734408",
-      "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查 / A fun prompt to try on large brownfield codebases",
-      "url": "https://x.com/bcherny/status/2136982002243101156",
-      "importance_score": 0.7011,
-      "importance_label": "值得关注",
-      "source_count": 2,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_f23e5abed79f",
-      "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
-      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
-      "importance_score": 0.6974,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_692eb2783766",
-      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "importance_score": 0.6959,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
     }
   ]
 }
