@@ -4,50 +4,50 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-28T10:18:10.425617Z",
+  "generated_at": "2026-12-28T14:45:53.548655Z",
   "daily_dates": [
     "2026-12-28"
   ],
-  "story_count": 526,
-  "unique_story_count": 526,
+  "story_count": 569,
+  "unique_story_count": 569,
   "counts": {
     "by_company_topic": {
-      "anthropic": 88,
+      "anthropic": 95,
       "apple": 2,
       "cursor": 1,
-      "deepseek": 13,
+      "deepseek": 14,
       "doubao": 1,
-      "google-gemini": 39,
-      "huggingface": 2,
-      "hunyuan": 5,
-      "kimi": 3,
+      "google-gemini": 41,
+      "huggingface": 3,
+      "hunyuan": 7,
+      "kimi": 4,
       "meta-llama": 1,
-      "microsoft": 6,
+      "microsoft": 7,
       "minimax": 2,
-      "nvidia": 8,
-      "openai": 71,
+      "nvidia": 10,
+      "openai": 73,
       "openrouter": 6,
       "perplexity": 2,
-      "qwen": 3,
-      "xai": 9,
+      "qwen": 4,
+      "xai": 10,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 93,
+      "agent-ecosystem": 101,
       "monetization": 6,
-      "product-entry": 6,
+      "product-entry": 7,
       "workplace": 12
     },
     "by_importance_label": {
-      "值得关注": 479,
-      "多源热议": 17,
-      "官方更新": 7,
-      "行业动态": 23
+      "值得关注": 515,
+      "多源热议": 19,
+      "官方更新": 9,
+      "行业动态": 26
     },
     "by_source_count_bucket": {
-      "1": 487,
-      "2": 21,
-      "3+": 18
+      "1": 525,
+      "2": 24,
+      "3+": 20
     }
   },
   "top_stories": [
@@ -55,7 +55,7 @@
       "story_id": "story_e829d3f7d9d4",
       "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "importance_score": 0.8579,
+      "importance_score": 0.8494,
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-28",
@@ -65,10 +65,25 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_32a1380c8b7f",
+      "title": "Hypa: Scaling Agents to the Physical World",
+      "url": "https://hunyuan.tencent.com/blog/hypa",
+      "importance_score": 0.7936,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [
+        "hunyuan"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_a2bf34387538",
       "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
       "url": "https://www.ithome.com/1/048/329.htm",
-      "importance_score": 0.7996,
+      "importance_score": 0.7896,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -79,7 +94,7 @@
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
-      "importance_score": 0.7891,
+      "importance_score": 0.7794,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -89,12 +104,12 @@
       ]
     },
     {
-      "story_id": "story_a341374d4c72",
-      "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除 / Anthropic engineer argues Claude should have conditional lethal authority",
-      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "importance_score": 0.7769,
-      "importance_label": "行业动态",
-      "source_count": 2,
+      "story_id": "story_62ace855bc18",
+      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "importance_score": 0.7701,
+      "importance_label": "官方更新",
+      "source_count": 1,
       "archive_date": "2026-12-28",
       "company_topics": [
         "anthropic"
@@ -102,12 +117,12 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_62ace855bc18",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "importance_score": 0.7766,
-      "importance_label": "官方更新",
-      "source_count": 1,
+      "story_id": "story_a341374d4c72",
+      "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除 / Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "importance_score": 0.7674,
+      "importance_label": "行业动态",
+      "source_count": 2,
       "archive_date": "2026-12-28",
       "company_topics": [
         "anthropic"
@@ -118,7 +133,7 @@
       "story_id": "story_eb96ad1e84eb",
       "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
       "url": "https://www.aibase.com/news/43143",
-      "importance_score": 0.7676,
+      "importance_score": 0.7564,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -131,7 +146,7 @@
       "story_id": "story_c58edc2c9082",
       "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
       "url": "https://www.aibase.com/news/43141",
-      "importance_score": 0.7676,
+      "importance_score": 0.7564,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -144,7 +159,7 @@
       "story_id": "story_63b76ae6257c",
       "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
       "url": "https://www.aibase.com/news/43142",
-      "importance_score": 0.7676,
+      "importance_score": 0.7564,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -156,10 +171,26 @@
       ]
     },
     {
+      "story_id": "story_4156e5dd8ece",
+      "title": "Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证",
+      "url": "https://x.com/elonmusk/status/2137530157770404248",
+      "importance_score": 0.7564,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [
+        "deepseek",
+        "openai",
+        "google-gemini",
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_f0fbe2963cf5",
       "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
       "url": "https://www.aibase.com/news/43136",
-      "importance_score": 0.7625,
+      "importance_score": 0.7516,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -172,7 +203,7 @@
       "story_id": "story_cf9c5b11e828",
       "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
       "url": "https://www.aibase.com/news/43133",
-      "importance_score": 0.7625,
+      "importance_score": 0.7516,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -185,7 +216,7 @@
       "story_id": "story_ce76cdf4485b",
       "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
       "url": "https://www.aibase.com/news/43139",
-      "importance_score": 0.7625,
+      "importance_score": 0.7516,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -196,7 +227,7 @@
       "story_id": "story_c652b8848018",
       "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
       "url": "https://www.aibase.com/news/43134",
-      "importance_score": 0.7625,
+      "importance_score": 0.7516,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -207,7 +238,7 @@
       "story_id": "story_c2048b7b5725",
       "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
       "url": "https://www.aibase.com/news/43137",
-      "importance_score": 0.7625,
+      "importance_score": 0.7516,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -218,7 +249,7 @@
       "story_id": "story_beb60b4be39d",
       "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
       "url": "https://www.aibase.com/news/43138",
-      "importance_score": 0.7625,
+      "importance_score": 0.7516,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -229,7 +260,7 @@
       "story_id": "story_8de7665f2990",
       "title": "我国人工智能法草案今日提请审议",
       "url": "https://www.aibase.com/news/43132",
-      "importance_score": 0.7625,
+      "importance_score": 0.7516,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -240,7 +271,7 @@
       "story_id": "story_3ac6c00f571d",
       "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
       "url": "https://www.aibase.com/news/43131",
-      "importance_score": 0.7625,
+      "importance_score": 0.7516,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -248,10 +279,25 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_c258ea9cf259",
+      "title": "Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
+      "url": "https://www.ithome.com/1/048/778.htm",
+      "importance_score": 0.7485,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-28",
+      "company_topics": [
+        "kimi"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_c2f1e52aef5f",
       "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
       "url": "https://www.aibase.com/news/43124",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -262,7 +308,7 @@
       "story_id": "story_b11673d1eb3d",
       "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
       "url": "https://www.aibase.com/news/43129",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -275,7 +321,7 @@
       "story_id": "story_a00d04f47c3b",
       "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
       "url": "https://www.aibase.com/news/43123",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -288,7 +334,7 @@
       "story_id": "story_98caaf248b10",
       "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
       "url": "https://www.aibase.com/news/43128",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -301,7 +347,7 @@
       "story_id": "story_7be6223c7a73",
       "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
       "url": "https://www.aibase.com/news/43126",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -314,7 +360,7 @@
       "story_id": "story_6da9f9f51ff4",
       "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
       "url": "https://www.aibase.com/news/43122",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -327,7 +373,7 @@
       "story_id": "story_696c825f707b",
       "title": "超50家支付机构遭AI辅助黑客攻击，个别账户被盗数百万元",
       "url": "https://www.aibase.com/news/43130",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -338,7 +384,7 @@
       "story_id": "story_48e3a20692e9",
       "title": "Gmail 网页版将砍掉两项老功能，第三方邮箱收信得换法子了",
       "url": "https://www.aibase.com/news/43127",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -349,7 +395,7 @@
       "story_id": "story_1a36ae429d31",
       "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
       "url": "https://www.aibase.com/news/43125",
-      "importance_score": 0.7495,
+      "importance_score": 0.7394,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -359,10 +405,35 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_0f35abe9e04d",
+      "title": "我准备把收件箱交给 AI 了 / I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "importance_score": 0.7331,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": [
+        "product-entry",
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_91eec6e239af",
+      "title": "AI 写作检测工具 Pangram 如何撕裂文学界 / The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "importance_score": 0.7258,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_66a47df79869",
       "title": "Search API 支持图片搜索",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "importance_score": 0.7268,
+      "importance_score": 0.7234,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -375,7 +446,7 @@
       "story_id": "story_046cafed05cd",
       "title": "阿里云Agent手册：开源AIAgent故障排查指南 / Alibaba Cloud Agent Handbook: An Open-Source Troubleshooting Guide for AI Agents",
       "url": "https://www.alibabacloud.com/blog/alibaba-cloud-agent-handbook-an-open-source-troubleshooting-guide-for-ai-agents_603933",
-      "importance_score": 0.7248,
+      "importance_score": 0.7214,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -388,7 +459,7 @@
       "story_id": "story_81424376de44",
       "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "importance_score": 0.7235,
+      "importance_score": 0.7202,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -404,8 +475,8 @@
       "story_id": "story_a8acd8e0c888",
       "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词 / When you notice yourself catching an agent error, ask it to shift left.",
       "url": "https://x.com/addyosmani/status/2137071457217786299",
-      "importance_score": 0.7228,
-      "importance_label": "行业动态",
+      "importance_score": 0.7153,
+      "importance_label": "值得关注",
       "source_count": 1,
       "archive_date": "2026-12-28",
       "company_topics": [],
@@ -414,10 +485,24 @@
       ]
     },
     {
+      "story_id": "story_2d853cca2f88",
+      "title": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0 / inclusionAI/DT-OCR-1.0",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "importance_score": 0.7104,
+      "importance_label": "值得关注",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [
+        "qwen",
+        "huggingface"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_95d07e631fdf",
       "title": "Perplexity 支持两款开源模型作编排模型 / Both are open-weight models running alongside Claude, GPT, Gemini, and Grok in one agent harness.",
       "url": "https://x.com/perplexity_ai/status/2137306685383598115",
-      "importance_score": 0.7176,
+      "importance_score": 0.7082,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-28",
@@ -433,10 +518,21 @@
       ]
     },
     {
+      "story_id": "story_720e157bfc5b",
+      "title": "AI 竞赛到底在比什么？ / The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "importance_score": 0.7066,
+      "importance_label": "值得关注",
+      "source_count": 1,
+      "archive_date": "2026-12-28",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_afe403734408",
       "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查 / A fun prompt to try on large brownfield codebases",
       "url": "https://x.com/bcherny/status/2136982002243101156",
-      "importance_score": 0.708,
+      "importance_score": 0.7011,
       "importance_label": "值得关注",
       "source_count": 2,
       "archive_date": "2026-12-28",
@@ -446,122 +542,26 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_95a9af6797d9",
-      "title": "Google 为 Gemini 增加防护限制，禁止削弱密码学 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "importance_score": 0.704,
-      "importance_label": "值得关注",
-      "source_count": 2,
+      "story_id": "story_f23e5abed79f",
+      "title": "From Vendor Forks to Native Plugins: Inside vLLM Ascend's Plugin Architecture and Evolution",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-ascend-hardware-plugin",
+      "importance_score": 0.6974,
+      "importance_label": "官方更新",
+      "source_count": 1,
       "archive_date": "2026-12-28",
-      "company_topics": [
-        "google-gemini"
-      ],
+      "company_topics": [],
       "lens_topics": []
     },
     {
       "story_id": "story_692eb2783766",
       "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
       "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "importance_score": 0.7031,
+      "importance_score": 0.6959,
       "importance_label": "值得关注",
       "source_count": 1,
       "archive_date": "2026-12-28",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_c0320be98e23",
-      "title": "2026 年 12 项语音 AI 技术盘点：从全双工模型到语音电脑操作 / From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026",
-      "importance_score": 0.7012,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_65da08e8d616",
-      "title": "亚太地区年末网络安全警报升级：中国超50家支付机构遭AI辅助攻击 / Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "importance_score": 0.7008,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_9f2db9d999c7",
-      "title": "2026 年最佳 AI 代码审查工具排名：Cubic、Copilot、CodeRabbit 等 9 款 / Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools",
-      "importance_score": 0.693,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "microsoft"
-      ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_5c3db74e35b0",
-      "title": "HN 用户指控 Anthropic 压制关于 Claude 的帖子 / Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "url": "https://news.ycombinator.com/item?id=51080871",
-      "importance_score": 0.6927,
-      "importance_label": "值得关注",
-      "source_count": 2,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_3b1049716be3",
-      "title": "WSJ 报道：朝鲜加密黑客攻击借助 AI 与社会工程 / North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "importance_score": 0.6874,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "openai",
-        "anthropic",
-        "google-gemini",
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5178d7d1e7a2",
-      "title": "蚂蚁百灵开源多模态模型 Ling-3.3-flash，支持 1M Token 上下文",
-      "url": "https://mp.weixin.qq.com/s/aA8IrPQJvi0AFmjTZ4uwCw",
-      "importance_score": 0.6821,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_85e67703fddc",
-      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧 / How to hand Claude Code bigger work",
-      "url": "https://x.com/addyosmani/status/2136723307953262903",
-      "importance_score": 0.6708,
-      "importance_label": "值得关注",
-      "source_count": 1,
-      "archive_date": "2026-12-28",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
     }
   ]
 }
