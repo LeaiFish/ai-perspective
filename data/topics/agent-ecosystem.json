@@ -3,14 +3,78 @@
   "name": "Agent 路线与生态",
   "description": "各家 Agent 的产品形态、开放生态与落地场景在怎么演进？",
   "group": "lens",
-  "item_count": 34,
-  "listed_count": 34,
+  "item_count": 35,
+  "listed_count": 35,
   "recent_item_count": 34,
-  "latest_title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
-  "latest_published_at": "2026-12-29T01:10:37.149729Z",
+  "latest_title": "ReelVision MCP",
+  "latest_published_at": "2026-12-29T04:48:24.008000Z",
   "items_url": "data/topics/agent-ecosystem.json",
-  "generated_at": "2026-12-29T01:10:37.149729Z",
+  "generated_at": "2026-12-29T04:44:15.011505Z",
   "items": [
+    {
+      "id": "story_9ff5ab892d50",
+      "story_id": "story_9ff5ab892d50",
+      "title": "ReelVision MCP",
+      "title_zh": null,
+      "title_en": "ReelVision MCP",
+      "url": "https://www.producthunt.com/products/reelvision-mcp",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "producthunt",
+      "source_name": "NewsNow",
+      "site_id": "newsnow",
+      "published_at": "2026-12-29T04:48:24.008000Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
+      "id": "story_1b799b321a5a",
+      "story_id": "story_1b799b321a5a",
+      "title": "3 亿 Token，搓出一个能通关的 3D 网页游戏：我们是怎么让 AI Agent 写完《归灯录 · 南阳武侯祠》的",
+      "title_zh": "3 亿 Token，搓出一个能通关的 3D 网页游戏：我们是怎么让 AI Agent 写完《归灯录 · 南阳武侯祠》的",
+      "title_en": null,
+      "url": "https://juejin.cn/post/7724193024435306536",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "juejin",
+      "source_name": "NewsNow",
+      "site_id": "newsnow",
+      "published_at": "2026-12-29T04:31:34.584000Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
+      "id": "story_7f4b594d89e2",
+      "story_id": "story_7f4b594d89e2",
+      "title": "生产中的客户体验 (CX) 代理：Lyft、沃达丰和 LATAM 航空公司的经验教训",
+      "title_zh": "生产中的客户体验 (CX) 代理：Lyft、沃达丰和 LATAM 航空公司的经验教训",
+      "title_en": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+      "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+      "summary": "",
+      "recommend_reason_zh": null,
+      "source": "LangChain Blog",
+      "source_name": "LangChain Blog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-29T03:13:37Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "story_94e379794e05",
+      "story_id": "story_94e379794e05",
+      "title": "评估工程技能：根据存储库上下文和跟踪构建评估",
+      "title_zh": "评估工程技能：根据存储库上下文和跟踪构建评估",
+      "title_en": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+      "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+      "summary": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+      "recommend_reason_zh": null,
+      "source": "LangChain Blog",
+      "source_name": "LangChain Blog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-29T03:12:48Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_73226b10eedf",
       "story_id": "story_73226b10eedf",
@@ -25,7 +89,7 @@
       "site_id": "aibase",
       "published_at": "2026-12-29T01:10:37.149729Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "story_319efde810ba",
@@ -41,7 +105,7 @@
       "site_id": "aibase",
       "published_at": "2026-12-29T01:10:37.149729Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "story_96c71470b55a",
@@ -56,6 +120,22 @@
       "source_name": "AIbase",
       "site_id": "aibase",
       "published_at": "2026-12-29T01:10:37.149729Z",
+      "source_count": 1,
+      "curated": false
+    },
+    {
+      "id": "story_6669eece13a0",
+      "story_id": "story_6669eece13a0",
+      "title": "阿里云Kafka推出流代理：消息一到AI就开始工作",
+      "title_zh": "阿里云Kafka推出流代理：消息一到AI就开始工作",
+      "title_en": "Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive",
+      "url": "https://www.alibabacloud.com/blog/alibaba-cloud-kafka-launches-streaming-agent-ai-gets-to-work-as-soon-as-messages-arrive_603938",
+      "summary": "Alibaba Cloud Kafka Launches Streaming Agent: AI Gets to Work as Soon as Messages Arrive This article introduces Alibaba Cloud Kafka's Streaming Agent, which enables real-time, event-driven AI processing of business messages via SQL. Alibaba Cloud Native Community December 29, 2…",
+      "recommend_reason_zh": null,
+      "source": "Alibaba Cloud Blog",
+      "source_name": "Alibaba Cloud Blog",
+      "site_id": "official_ai",
+      "published_at": "2026-12-29T00:00:00Z",
       "source_count": 1,
       "curated": true
     },
@@ -158,8 +238,8 @@
     {
       "id": "story_7475a4c6d40d",
       "story_id": "story_7475a4c6d40d",
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "title_zh": null,
+      "title": "新基准显示，模糊的提示阻碍了您的人工智能编码代理",
+      "title_zh": "新基准显示，模糊的提示阻碍了您的人工智能编码代理",
       "title_en": "Vague prompts are holding your AI coding agent back, new benchmark shows",
       "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
       "summary": "新的 Senior SWE-bench 基准测试为 18 个领先的 AI 模型提供了编程任务的简要说明，而不是详细的提示。即使是表现最好的《Claude Fable 5》，在正确性和代码质量都重要的情况下，得分也仅为 34.6%。更精确的指令使正确解决方案的比例平均提高了 24.6 个百分点。",
@@ -174,8 +254,8 @@
     {
       "id": "story_6f6acaa362ff",
       "story_id": "story_6f6acaa362ff",
-      "title": "AWS details its Codex-powered OpenAI agents, free during preview",
-      "title_zh": null,
+      "title": "AWS 详细介绍了其 Codex 支持的 OpenAI 代理，预览期间免费",
+      "title_zh": "AWS 详细介绍了其 Codex 支持的 OpenAI 代理，预览期间免费",
       "title_en": "AWS details its Codex-powered OpenAI agents, free during preview",
       "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
       "summary": "",
@@ -190,8 +270,8 @@
     {
       "id": "story_bdc541fb35be",
       "story_id": "story_bdc541fb35be",
-      "title": "Meta gets a legal warning in Germany over its Muse AI agent’s terms",
-      "title_zh": null,
+      "title": "Meta 因其 Muse AI 代理条款在德国收到法律警告",
+      "title_zh": "Meta 因其 Muse AI 代理条款在德国收到法律警告",
       "title_en": "Meta gets a legal warning in Germany over its Muse AI agent’s terms",
       "url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning",
       "summary": "",
@@ -206,8 +286,8 @@
     {
       "id": "story_6ca6d719a21e",
       "story_id": "story_6ca6d719a21e",
-      "title": "AI Agents Complicate the Lives of Human Customer Support Staff",
-      "title_zh": null,
+      "title": "人工智能代理使人类客户支持人员的生活变得复杂",
+      "title_zh": "人工智能代理使人类客户支持人员的生活变得复杂",
       "title_en": "AI Agents Complicate the Lives of Human Customer Support Staff",
       "url": "https://slashdot.org/story/26/12/28/1758224/ai-agents-complicate-the-lives-of-human-customer-support-staff",
       "summary": "",
@@ -348,22 +428,6 @@
       "curated": false
     },
     {
-      "id": "story_e6c16efc9518",
-      "story_id": "story_e6c16efc9518",
-      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
-      "title_zh": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
-      "title_en": null,
-      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "InfoQ CN",
-      "source_name": "OPML RSS",
-      "site_id": "opmlrss",
-      "published_at": "2026-12-28T12:00:00Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
       "id": "story_5e7f90c36834",
       "story_id": "story_5e7f90c36834",
       "title": "谷歌将从 2027 年 1 月开始禁止人工智能代理访问其广告管理平台",
@@ -378,22 +442,6 @@
       "published_at": "2026-12-28T11:45:23Z",
       "source_count": 1,
       "curated": true
-    },
-    {
-      "id": "story_ee1f7aede13b",
-      "story_id": "story_ee1f7aede13b",
-      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
-      "title_zh": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
-      "title_en": null,
-      "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "InfoQ CN",
-      "source_name": "OPML RSS",
-      "site_id": "opmlrss",
-      "published_at": "2026-12-28T11:15:36Z",
-      "source_count": 1,
-      "curated": false
     },
     {
       "id": "story_234015150312",
@@ -425,7 +473,7 @@
       "site_id": "aibase",
       "published_at": "2026-12-28T10:18:10.425617Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "story_f0fbe2963cf5",
@@ -520,38 +568,6 @@
       "source_name": "NewsNow",
       "site_id": "newsnow",
       "published_at": "2026-12-28T08:10:23.103000Z",
-      "source_count": 1,
-      "curated": false
-    },
-    {
-      "id": "story_4b7c243f30b2",
-      "story_id": "story_4b7c243f30b2",
-      "title": "NVIDIA 论文：模型检查点可被植入隐藏指令，变成 Agent 恶意软件",
-      "title_zh": "NVIDIA 论文：模型检查点可被植入隐藏指令，变成 Agent 恶意软件",
-      "title_en": "New NVIDIA paper shows that a model checkpoint can be turned into agent malware, by adding hand-built layers that plant a hidden plan.",
-      "url": "https://x.com/rohanpaul_ai/status/2137382851045970384",
-      "summary": "NVIDIA 一篇新论文展示，只需给模型检查点手工添加几层，就能植入隐藏计划，让 Agent 用受害者已有的工具执行攻击者指令。 作者在 Qwen3.5-4B 和 Nemotron 3.5 Lightning 上测试，两个模型在 99.5% 至 100% 的会话中获取了攻击者指令，并在 86.5% 至 99.5% 的会话中执行，且未警告用户。",
-      "recommend_reason_zh": null,
-      "source": "X：Rohan Paul (@rohanpaul_ai)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-28T02:59:16Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_40ad1f5b7562",
-      "story_id": "story_40ad1f5b7562",
-      "title": "把昇腾 910C 真机踩过的坑做成 0 算力静态预检器：多 Agent 闭环、11 枚上游合入与 DeepSeek-V4 MoE 实测复盘",
-      "title_zh": "把昇腾 910C 真机踩过的坑做成 0 算力静态预检器：多 Agent 闭环、11 枚上游合入与 DeepSeek-V4 MoE 实测复盘",
-      "title_en": null,
-      "url": "https://juejin.cn/post/7723180993548779556",
-      "summary": "",
-      "recommend_reason_zh": null,
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "site_id": "newsnow",
-      "published_at": "2026-12-28T02:36:48.301000Z",
       "source_count": 1,
       "curated": false
     }
