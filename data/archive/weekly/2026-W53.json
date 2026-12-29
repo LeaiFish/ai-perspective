@@ -4,52 +4,52 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-29T18:57:28.767533Z",
+  "generated_at": "2026-12-29T22:45:59.564425Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30"
   ],
-  "story_count": 963,
-  "unique_story_count": 797,
+  "story_count": 960,
+  "unique_story_count": 831,
   "counts": {
     "by_company_topic": {
-      "anthropic": 163,
+      "anthropic": 165,
       "apple": 2,
       "cursor": 1,
-      "deepseek": 32,
+      "deepseek": 30,
       "doubao": 3,
-      "google-gemini": 67,
-      "huggingface": 4,
+      "google-gemini": 69,
+      "huggingface": 5,
       "hunyuan": 13,
       "kimi": 8,
       "meta-llama": 1,
-      "microsoft": 7,
+      "microsoft": 8,
       "minimax": 9,
-      "nvidia": 16,
-      "openai": 128,
-      "openrouter": 6,
-      "perplexity": 4,
-      "qwen": 6,
-      "xai": 12,
+      "nvidia": 17,
+      "openai": 119,
+      "openrouter": 7,
+      "perplexity": 3,
+      "qwen": 7,
+      "xai": 11,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 157,
+      "agent-ecosystem": 154,
       "monetization": 12,
-      "product-entry": 11,
-      "workplace": 24
+      "product-entry": 10,
+      "workplace": 22
     },
     "by_importance_label": {
-      "值得关注": 802,
-      "多源热议": 37,
-      "官方更新": 33,
-      "行业动态": 91
+      "值得关注": 805,
+      "多源热议": 35,
+      "官方更新": 34,
+      "行业动态": 86
     },
     "by_source_count_bucket": {
       "1": 887,
-      "2": 38,
-      "3+": 38
+      "2": 37,
+      "3+": 36
     }
   },
   "top_stories": [
@@ -57,7 +57,7 @@
       "story_id": "story_50f5383f1562",
       "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "importance_score": 0.8615,
+      "importance_score": 0.8522,
       "importance_label": "官方更新",
       "source_count": 2,
       "archive_date": "2026-12-30",
@@ -81,9 +81,9 @@
     },
     {
       "story_id": "story_43d80ba6688a",
-      "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "title": "工程领导者应提出 5 个问题以提高投资回报率 / 5 Questions Engineering Leaders Should Ask to Drive ROI",
       "url": "https://www.langchain.com/blog/engineering-leaders-roi",
-      "importance_score": 0.8365,
+      "importance_score": 0.8272,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -94,9 +94,9 @@
     },
     {
       "story_id": "story_bb28ca6ef473",
-      "title": "60 of our biggest announcements in 2026",
+      "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "importance_score": 0.834,
+      "importance_score": 0.8249,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -107,9 +107,9 @@
     },
     {
       "story_id": "story_6160ee37d4d1",
-      "title": "The latest AI news we announced in December 2026",
+      "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "importance_score": 0.834,
+      "importance_score": 0.8249,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-30",
@@ -221,19 +221,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_9031ea6de3ff",
-      "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "importance_score": 0.7872,
-      "importance_label": "多源热议",
-      "source_count": 3,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -245,6 +232,19 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_9031ea6de3ff",
+      "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "importance_score": 0.7782,
+      "importance_label": "多源热议",
+      "source_count": 3,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_9a3f6c12e9ec",
