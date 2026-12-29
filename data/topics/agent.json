@@ -5,12 +5,44 @@
   "group": "tech",
   "item_count": 24,
   "listed_count": 24,
-  "recent_item_count": 23,
-  "latest_title": "Orca 系统架构与数据流：9 张图看懂多设备与多智能体协作",
-  "latest_published_at": "2026-12-28T21:40:34.182000Z",
+  "recent_item_count": 24,
+  "latest_title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+  "latest_published_at": "2026-12-29T01:10:37.149729Z",
   "items_url": "data/topics/agent.json",
-  "generated_at": "2026-12-28T21:36:20.821136Z",
+  "generated_at": "2026-12-29T01:10:37.149729Z",
   "items": [
+    {
+      "id": "story_96c71470b55a",
+      "story_id": "story_96c71470b55a",
+      "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+      "title_zh": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+      "title_en": null,
+      "url": "https://www.aibase.com/news/43144",
+      "summary": "12月28日，腾讯混元发布并开源物理智能体框架Hypa（混元物理智能体），以及在Hy4上训练的Hy4-Hypa，验证了数字智能体向物理世界的扩展路径。它决定了编码Agent和计算机使用Agent已经具备推理、规划、工具调用和长视野执行能力，并且机器人使用Agent可以直接在它们之上构建。因此，它修复了 Claude Code 和 Codex 等工具，...",
+      "recommend_reason_zh": null,
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "site_id": "aibase",
+      "published_at": "2026-12-29T01:10:37.149729Z",
+      "source_count": 1,
+      "curated": true
+    },
+    {
+      "id": "story_66fec4cdb2ab",
+      "story_id": "story_66fec4cdb2ab",
+      "title": "Amazon 论文：70+ Agent 系统失败多因未用已有证据",
+      "title_zh": "Amazon 论文：70+ Agent 系统失败多因未用已有证据",
+      "title_en": "New Amazon paper shows that a bigger knowledge base would have fixed almost none of the failures in a live system with over 70 agents. th...",
+      "url": "https://x.com/rohanpaul_ai/status/2137676416229814594",
+      "summary": "Amazon 一篇论文分析了一个超过 70 个 Agent 的实时基础设施故障诊断系统，发现扩大知识库几乎无法修复这些失败。 在 172 个失败案例中，68% 的 Agent 本可获取证据却未请求或使用，缺失知识仅占 1%。 两种追踪方法对失败类型的判定一致率为 70.9%，因此作者建议先修提示词，再考虑增加知识或工具。",
+      "recommend_reason_zh": null,
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-28T22:25:48Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_fbcdd3b2b25b",
       "story_id": "story_fbcdd3b2b25b",
@@ -30,8 +62,8 @@
     {
       "id": "story_27df8cf43047",
       "story_id": "story_27df8cf43047",
-      "title": "RedClaw, an open-source red team for AI agents",
-      "title_zh": null,
+      "title": "RedClaw，人工智能代理的开源红队",
+      "title_zh": "RedClaw，人工智能代理的开源红队",
       "title_en": "RedClaw, an open-source red team for AI agents",
       "url": "https://github.com/1clawAI/redclaw",
       "summary": "",
@@ -50,7 +82,7 @@
       "title_zh": null,
       "title_en": "Vague prompts are holding your AI coding agent back, new benchmark shows",
       "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
-      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the sh…",
+      "summary": "新的 Senior SWE-bench 基准测试为 18 个领先的 AI 模型提供了编程任务的简要说明，而不是详细的提示。即使是表现最好的《Claude Fable 5》，在正确性和代码质量都重要的情况下，得分也仅为 34.6%。更精确的指令使正确解决方案的比例平均提高了 24.6 个百分点。",
       "recommend_reason_zh": null,
       "source": "The Decoder AI News",
       "source_name": "Curated Media",
@@ -265,7 +297,7 @@
       "site_id": "aibase",
       "published_at": "2026-12-28T08:18:26.543558Z",
       "source_count": 1,
-      "curated": true
+      "curated": false
     },
     {
       "id": "story_cf9c5b11e828",
@@ -362,38 +394,6 @@
       "published_at": "2026-12-28T02:36:48.301000Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_54e5085114e8",
-      "story_id": "story_54e5085114e8",
-      "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求",
-      "title_zh": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求",
-      "title_en": "Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
-      "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
-      "summary": "Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements This article introduces agent engineering for production workloads and the platform capabilities enterprises need to build, run, govern, and evolve agents. Alibaba Cloud Native Commu…",
-      "recommend_reason_zh": null,
-      "source": "Alibaba Cloud Blog",
-      "source_name": "Alibaba Cloud Blog",
-      "site_id": "official_ai",
-      "published_at": "2026-12-28T00:00:00Z",
-      "source_count": 1,
-      "curated": true
-    },
-    {
-      "id": "story_95d07e631fdf",
-      "story_id": "story_95d07e631fdf",
-      "title": "Perplexity 支持两款开源模型作编排模型",
-      "title_zh": "Perplexity 支持两款开源模型作编排模型",
-      "title_en": "Both are open-weight models running alongside Claude, GPT, Gemini, and Grok in one agent harness.",
-      "url": "https://x.com/perplexity_ai/status/2137306685383598115",
-      "summary": "这两款开源权重模型与 Claude、GPT、Gemini 和 Grok 在同一个 agent harness 中运行。 选择 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 作为编排模型时，可免费使用。",
-      "recommend_reason_zh": null,
-      "source": "X：Perplexity (@perplexity_ai)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-27T21:56:37Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }

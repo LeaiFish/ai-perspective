@@ -3,14 +3,30 @@
   "name": "开源生态",
   "description": "开源模型、框架与仓库：权重开放、社区爆火、开源与闭源消长。",
   "group": "tech",
-  "item_count": 11,
-  "listed_count": 11,
-  "recent_item_count": 11,
-  "latest_title": "vLLM-Omni 上的 MAGI-2：开源最大 MoE 扩散模型的 Day-0 支持",
-  "latest_published_at": "2026-12-28T21:36:20.821136Z",
+  "item_count": 12,
+  "listed_count": 12,
+  "recent_item_count": 12,
+  "latest_title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+  "latest_published_at": "2026-12-29T01:10:37.149729Z",
   "items_url": "data/topics/open-source.json",
-  "generated_at": "2026-12-28T21:36:20.821136Z",
+  "generated_at": "2026-12-29T01:10:37.149729Z",
   "items": [
+    {
+      "id": "story_96c71470b55a",
+      "story_id": "story_96c71470b55a",
+      "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+      "title_zh": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+      "title_en": null,
+      "url": "https://www.aibase.com/news/43144",
+      "summary": "12月28日，腾讯混元发布并开源物理智能体框架Hypa（混元物理智能体），以及在Hy4上训练的Hy4-Hypa，验证了数字智能体向物理世界的扩展路径。它决定了编码Agent和计算机使用Agent已经具备推理、规划、工具调用和长视野执行能力，并且机器人使用Agent可以直接在它们之上构建。因此，它修复了 Claude Code 和 Codex 等工具，...",
+      "recommend_reason_zh": null,
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "site_id": "aibase",
+      "published_at": "2026-12-29T01:10:37.149729Z",
+      "source_count": 1,
+      "curated": true
+    },
     {
       "id": "story_dd9a32e0ee05",
       "story_id": "story_dd9a32e0ee05",
@@ -23,15 +39,15 @@
       "source": "vLLM Blog",
       "source_name": "vLLM Blog",
       "site_id": "official_ai",
-      "published_at": "2026-12-28T21:36:20.821136Z",
+      "published_at": "2026-12-29T00:00:00Z",
       "source_count": 1,
       "curated": true
     },
     {
       "id": "story_27df8cf43047",
       "story_id": "story_27df8cf43047",
-      "title": "RedClaw, an open-source red team for AI agents",
-      "title_zh": null,
+      "title": "RedClaw，人工智能代理的开源红队",
+      "title_zh": "RedClaw，人工智能代理的开源红队",
       "title_en": "RedClaw, an open-source red team for AI agents",
       "url": "https://github.com/1clawAI/redclaw",
       "summary": "",
@@ -42,6 +58,22 @@
       "published_at": "2026-12-28T20:32:51Z",
       "source_count": 1,
       "curated": false
+    },
+    {
+      "id": "story_3b0c14d81628",
+      "story_id": "story_3b0c14d81628",
+      "title": "MCP 是什么：工作原理、成本与失效场景",
+      "title_zh": "MCP 是什么：工作原理、成本与失效场景",
+      "title_en": "What Is MCP? How It Works, What It Costs and Where It Fails",
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp",
+      "summary": "MCP 是连接 AI 应用与工具、数据的开放标准，2026-07-28 版规范改为无状态，移除了会话与初始化握手。 服务器提供工具、资源、提示词三类能力，工具定义会消耗 token，且协议本身无法保证安全，权限与审查仍需自行负责。 规范与官方 SDK 开源，但模型 token、托管和服务器背后的服务仍可能收费。",
+      "recommend_reason_zh": null,
+      "source": "MarkTechPost（RSS）",
+      "source_name": "AI HOT",
+      "site_id": "aihot",
+      "published_at": "2026-12-28T16:51:35Z",
+      "source_count": 1,
+      "curated": true
     },
     {
       "id": "story_c0ebdab6b5c9",
@@ -170,22 +202,6 @@
       "published_at": "2026-12-28T02:58:31.440566Z",
       "source_count": 1,
       "curated": false
-    },
-    {
-      "id": "story_95d07e631fdf",
-      "story_id": "story_95d07e631fdf",
-      "title": "Perplexity 支持两款开源模型作编排模型",
-      "title_zh": "Perplexity 支持两款开源模型作编排模型",
-      "title_en": "Both are open-weight models running alongside Claude, GPT, Gemini, and Grok in one agent harness.",
-      "url": "https://x.com/perplexity_ai/status/2137306685383598115",
-      "summary": "这两款开源权重模型与 Claude、GPT、Gemini 和 Grok 在同一个 agent harness 中运行。 选择 DeepSeek V4.1 Flash 或 Amazon Ergo 1.0 作为编排模型时，可免费使用。",
-      "recommend_reason_zh": null,
-      "source": "X：Perplexity (@perplexity_ai)",
-      "source_name": "AI HOT",
-      "site_id": "aihot",
-      "published_at": "2026-12-27T21:56:37Z",
-      "source_count": 1,
-      "curated": true
     }
   ]
 }
