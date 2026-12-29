@@ -4,54 +4,68 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-29T15:25:15.181013Z",
+  "generated_at": "2026-12-29T18:57:28.767533Z",
   "daily_dates": [
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "story_count": 759,
-  "unique_story_count": 758,
+  "story_count": 963,
+  "unique_story_count": 797,
   "counts": {
     "by_company_topic": {
-      "anthropic": 124,
+      "anthropic": 163,
       "apple": 2,
       "cursor": 1,
-      "deepseek": 23,
-      "doubao": 2,
-      "google-gemini": 52,
+      "deepseek": 32,
+      "doubao": 3,
+      "google-gemini": 67,
       "huggingface": 4,
-      "hunyuan": 10,
-      "kimi": 6,
+      "hunyuan": 13,
+      "kimi": 8,
       "meta-llama": 1,
       "microsoft": 7,
-      "minimax": 5,
-      "nvidia": 13,
-      "openai": 101,
+      "minimax": 9,
+      "nvidia": 16,
+      "openai": 128,
       "openrouter": 6,
-      "perplexity": 3,
-      "qwen": 5,
-      "xai": 11,
+      "perplexity": 4,
+      "qwen": 6,
+      "xai": 12,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 130,
-      "monetization": 10,
-      "product-entry": 9,
-      "workplace": 18
+      "agent-ecosystem": 157,
+      "monetization": 12,
+      "product-entry": 11,
+      "workplace": 24
     },
     "by_importance_label": {
-      "值得关注": 652,
-      "多源热议": 27,
-      "官方更新": 21,
-      "行业动态": 59
+      "值得关注": 802,
+      "多源热议": 37,
+      "官方更新": 33,
+      "行业动态": 91
     },
     "by_source_count_bucket": {
-      "1": 700,
-      "2": 31,
-      "3+": 28
+      "1": 887,
+      "2": 38,
+      "3+": 38
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_50f5383f1562",
+      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "importance_score": 0.8615,
+      "importance_label": "官方更新",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
     {
       "story_id": "story_e829d3f7d9d4",
       "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
@@ -60,6 +74,45 @@
       "importance_label": "官方更新",
       "source_count": 3,
       "archive_date": "2026-12-28",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_43d80ba6688a",
+      "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "importance_score": 0.8365,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_bb28ca6ef473",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "importance_score": 0.834,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6160ee37d4d1",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "importance_score": 0.834,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-30",
       "company_topics": [
         "google-gemini"
       ],
@@ -165,6 +218,19 @@
       "source_count": 1,
       "archive_date": "2026-12-28",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_9031ea6de3ff",
+      "title": "谷歌披露攻击者窃取 Gemini 4 Hydrogen 和 Carbon 部分代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "importance_score": 0.7872,
+      "importance_label": "多源热议",
+      "source_count": 3,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "google-gemini"
+      ],
       "lens_topics": []
     },
     {
@@ -502,69 +568,6 @@
       "archive_date": "2026-12-29",
       "company_topics": [],
       "lens_topics": []
-    },
-    {
-      "story_id": "story_c2f625f0e5e6",
-      "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-      "url": "https://www.aibase.com/news/43164",
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6d688848d6e1",
-      "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-      "url": "https://www.aibase.com/news/43162",
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_43a4469a4886",
-      "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
-      "url": "https://www.aibase.com/news/43169",
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_37c772b3bfa8",
-      "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-      "url": "https://www.aibase.com/news/43165",
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [
-        "minimax"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2de85a4b6e55",
-      "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
-      "url": "https://www.aibase.com/news/43159",
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-29",
-      "company_topics": [],
-      "lens_topics": [
-        "monetization"
-      ]
     }
   ]
 }
