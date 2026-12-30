@@ -4,56 +4,70 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-30T18:34:23.037351Z",
+  "generated_at": "2026-12-30T22:50:17.378464Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1194,
-  "unique_story_count": 1016,
+  "story_count": 1178,
+  "unique_story_count": 1047,
   "counts": {
     "by_company_topic": {
-      "anthropic": 215,
+      "anthropic": 214,
       "apple": 2,
       "cursor": 1,
       "deepseek": 29,
       "doubao": 9,
-      "google-gemini": 85,
-      "huggingface": 10,
+      "google-gemini": 83,
+      "huggingface": 9,
       "hunyuan": 10,
       "kimi": 8,
-      "meta-llama": 12,
-      "microsoft": 13,
+      "meta-llama": 11,
+      "microsoft": 12,
       "minimax": 6,
-      "nvidia": 28,
+      "nvidia": 26,
       "openai": 139,
-      "openrouter": 8,
-      "perplexity": 3,
+      "openrouter": 7,
+      "perplexity": 4,
       "qwen": 32,
-      "xai": 16,
+      "xai": 21,
       "zhipu": 2
     },
     "by_lens_topic": {
-      "agent-ecosystem": 176,
+      "agent-ecosystem": 174,
       "monetization": 15,
-      "product-entry": 9,
+      "product-entry": 10,
       "workplace": 24
     },
     "by_importance_label": {
-      "值得关注": 994,
-      "多源热议": 39,
+      "值得关注": 982,
+      "多源热议": 38,
       "官方更新": 36,
-      "行业动态": 125
+      "行业动态": 122
     },
     "by_source_count_bucket": {
-      "1": 1103,
-      "2": 51,
+      "1": 1086,
+      "2": 52,
       "3+": 40
     }
   },
   "top_stories": [
+    {
+      "story_id": "story_e471d3e215e5",
+      "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
+      "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
+      "importance_score": 0.8595,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "perplexity"
+      ],
+      "lens_topics": []
+    },
     {
       "story_id": "story_e829d3f7d9d4",
       "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
@@ -68,10 +82,23 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_68a31889d742",
+      "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "importance_score": 0.8434,
+      "importance_label": "官方更新",
+      "source_count": 3,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_f534e18353bb",
       "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8374,
+      "importance_score": 0.8271,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -79,19 +106,6 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
-    },
-    {
-      "story_id": "story_68a31889d742",
-      "title": "Qwen-Image-3.5 正式发布：生编一体，百轮如初",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "importance_score": 0.8346,
-      "importance_label": "官方更新",
-      "source_count": 2,
-      "archive_date": "2026-12-30",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
     },
     {
       "story_id": "story_f0500dbeda4f",
@@ -274,20 +288,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_add12d9266d2",
-      "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作 / Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
-      "importance_score": 0.7861,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -299,6 +299,20 @@
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_add12d9266d2",
+      "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作 / Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
+      "importance_score": 0.7755,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "xai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_9a3f6c12e9ec",
@@ -384,19 +398,6 @@
       "archive_date": "2026-12-28",
       "company_topics": [
         "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_22dcb7ca2404",
-      "title": "FBI 调查 Google Gemini 模型代码被盗事件 / Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "importance_score": 0.7663,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "google-gemini"
       ],
       "lens_topics": []
     },
@@ -500,6 +501,19 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_22dcb7ca2404",
+      "title": "FBI 调查 Google Gemini 模型代码被盗事件 / Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "importance_score": 0.7561,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_8a1a0156c2d5",
       "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
       "url": "https://www.aibase.com/news/43195",
@@ -561,20 +575,6 @@
       "archive_date": "2026-12-29",
       "company_topics": [
         "deepseek"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_701dee2236cc",
-      "title": "Nvidia 曾扶持一批 AI 云公司，如今可能让它们陷入困境",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "importance_score": 0.7517,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "nvidia"
       ],
       "lens_topics": []
     },
