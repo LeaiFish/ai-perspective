@@ -4,51 +4,51 @@
   "timezone": "Asia/Shanghai",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2026-12-31T03:45:29.687655Z",
+  "generated_at": "2026-12-31T07:59:54.791328Z",
   "daily_dates": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31"
   ],
-  "story_count": 1179,
-  "unique_story_count": 1092,
+  "story_count": 1197,
+  "unique_story_count": 1127,
   "counts": {
     "by_company_topic": {
-      "anthropic": 215,
+      "anthropic": 218,
       "apple": 2,
       "cursor": 1,
-      "deepseek": 27,
+      "deepseek": 29,
       "doubao": 8,
-      "google-gemini": 83,
-      "huggingface": 10,
+      "google-gemini": 84,
+      "huggingface": 9,
       "hunyuan": 10,
       "kimi": 8,
       "meta-llama": 11,
-      "microsoft": 12,
+      "microsoft": 11,
       "minimax": 6,
-      "nvidia": 25,
-      "openai": 136,
+      "nvidia": 24,
+      "openai": 137,
       "openrouter": 7,
       "perplexity": 4,
-      "qwen": 31,
+      "qwen": 29,
       "xai": 24,
-      "zhipu": 2
+      "zhipu": 3
     },
     "by_lens_topic": {
-      "agent-ecosystem": 175,
-      "monetization": 16,
-      "product-entry": 10,
-      "workplace": 26
+      "agent-ecosystem": 180,
+      "monetization": 17,
+      "product-entry": 11,
+      "workplace": 27
     },
     "by_importance_label": {
-      "值得关注": 989,
+      "值得关注": 1015,
       "多源热议": 37,
       "官方更新": 32,
-      "行业动态": 121
+      "行业动态": 113
     },
     "by_source_count_bucket": {
-      "1": 1090,
+      "1": 1108,
       "2": 51,
       "3+": 38
     }
@@ -71,7 +71,7 @@
       "story_id": "story_e471d3e215e5",
       "title": "您现在可以在 Perplexity CLI 中选择 Claude Code 或 Codex 会话 / You can now pick up a Claude Code or Codex session in the Perplexity CLI",
       "url": "https://community.perplexity.ai/t/you-can-now-pick-up-a-claude-code-or-codex-session-in-the-perplexity-cli/7213",
-      "importance_score": 0.8472,
+      "importance_score": 0.8373,
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-31",
@@ -134,19 +134,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_f534e18353bb",
-      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "importance_score": 0.8159,
-      "importance_label": "官方更新",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_4f848a3aac64",
       "title": "One Platform, Smarter Library Operations: Integrating AI Agents and Workflow Automation with QwenWork",
       "url": "https://www.alibabacloud.com/blog/one-platform-smarter-library-operations-integrating-ai-agents-and-workflow-automation-with-qwenwork_603949",
@@ -193,6 +180,19 @@
       "importance_label": "官方更新",
       "source_count": 1,
       "archive_date": "2026-12-29",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "importance_score": 0.8069,
+      "importance_label": "官方更新",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
       "company_topics": [],
       "lens_topics": [
         "agent-ecosystem"
@@ -288,19 +288,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_f3740f320405",
-      "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
-      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
-      "importance_score": 0.7812,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_54e5085114e8",
       "title": "阿里云研发副总裁周琪：代理作为生产负载带来新的平台要求 / Zhou Qi, Alibaba Cloud VP of R&D: Agents as Production Workloads Bring New Platform Requirements",
       "url": "https://www.alibabacloud.com/blog/zhou-qi-alibaba-cloud-vp-of-r%26d-agents-as-production-workloads-bring-new-platform-requirements_603935",
@@ -330,6 +317,19 @@
         "agent-ecosystem",
         "workplace"
       ]
+    },
+    {
+      "story_id": "story_f3740f320405",
+      "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
+      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
+      "importance_score": 0.7706,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_37225807eb07",
@@ -375,19 +375,6 @@
       ]
     },
     {
-      "story_id": "story_a8950916e499",
-      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型 / Qwen-Image-3.5: From Generation to the 100th Edit",
-      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-      "importance_score": 0.7689,
-      "importance_label": "行业动态",
-      "source_count": 2,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "qwen"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_d2e62ff9ec46",
       "title": "Meta AI 负责人私人活动录音曝光：称人类“愚蠢”并预测后 AI 社会",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -401,34 +388,23 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_fea6044df5be",
-      "title": "被曝拿 Claude 练 Grok 超一年，马斯克怒斥《纽约时报》最垃圾",
-      "url": "https://www.aibase.com/news/43197",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_d48917d58933",
-      "title": "韩国发布紧急指南，允许公务员在特定情况下挂断AI代理电话",
-      "url": "https://www.aibase.com/news/43202",
+      "story_id": "story_ce017e441e47",
+      "title": "三款大模型集体限免，腾讯 WorkBuddy 加码抢占办公入口",
+      "url": "https://www.aibase.com/news/43212",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
       "archive_date": "2026-12-31",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "product-entry",
+        "workplace"
+      ]
     },
     {
-      "story_id": "story_aa5ef72fefec",
-      "title": "受够文档里的 Gemini 弹窗?三步隐藏 Google Workspace AI 界面",
-      "url": "https://www.aibase.com/news/43198",
+      "story_id": "story_b5d7d82fc4ad",
+      "title": "对话中直接代点屏幕，Gemini Live 或迎实时操作功能",
+      "url": "https://www.aibase.com/news/43211",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
@@ -436,108 +412,12 @@
       "company_topics": [
         "google-gemini"
       ],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_98c314065d67",
-      "title": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
-      "url": "https://www.aibase.com/news/43201",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic"
-      ],
       "lens_topics": []
     },
     {
-      "story_id": "story_86dbde5e68a4",
-      "title": "回怼 AI 办公套件只是“玩具”，微软守住 Office 护城河",
-      "url": "https://www.aibase.com/news/43205",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "workplace"
-      ]
-    },
-    {
-      "story_id": "story_8523add8b7d0",
-      "title": "拆书扫描训 AI，Meta 与 Anthropic 版权争议再起",
-      "url": "https://www.aibase.com/news/43203",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_75e5078eabfe",
-      "title": "相隔 12 天就“变笨”？GPT-6.3 Astra 被曝疑似暗中降智",
-      "url": "https://www.aibase.com/news/43196",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6f15a63dbcf0",
-      "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
-      "url": "https://www.aibase.com/news/43199",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "anthropic",
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_6d548d52f760",
-      "title": "字节回应Seedance传闻:近期国产算力未用于推理，否认ARR近45亿美元",
-      "url": "https://www.aibase.com/news/43206",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [
-        "doubao"
-      ],
-      "lens_topics": [
-        "monetization"
-      ]
-    },
-    {
-      "story_id": "story_4acfb87991dd",
-      "title": "微软AI CEO苏莱曼发2027年15项预测，涉自维持智能体与超10万台人形机器人",
-      "url": "https://www.aibase.com/news/43200",
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "source_count": 1,
-      "archive_date": "2026-12-31",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_3011ab62208f",
-      "title": "Grok5提前开启小范围测试?马斯克称其部分表现已超现有公开模型",
-      "url": "https://www.aibase.com/news/43204",
+      "story_id": "story_84f2e1807aa7",
+      "title": "腾讯总办发全员邮件:Hy模型日调用破100T，核心业务全面转向AI创业",
+      "url": "https://www.aibase.com/news/43208",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
@@ -546,9 +426,23 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_1d71d11d6421",
-      "title": "AI 用电飙升逼老煤厂延退，美国多州拉响电网警报",
-      "url": "https://www.aibase.com/news/43207",
+      "story_id": "story_7741993bc9a0",
+      "title": "两周限免来了!WorkBuddy 同步上线 DeepSeek 与智谱 Flash 新模型",
+      "url": "https://www.aibase.com/news/43209",
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "deepseek",
+        "zhipu"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_649d1803c00e",
+      "title": "春节多放一天凑出 10 天假，去哪儿 CEO 喊话 AI 难替真实体验",
+      "url": "https://www.aibase.com/news/43210",
       "importance_score": 0.7676,
       "importance_label": "行业动态",
       "source_count": 1,
@@ -581,6 +475,114 @@
         "openai"
       ],
       "lens_topics": []
+    },
+    {
+      "story_id": "story_467b17205757",
+      "title": "阿里发布 Qwen-Audio-4 系列语音模型，TTS 登顶 Artificial Analysis 双榜",
+      "url": "https://www.ithome.com/1/049/656.htm",
+      "importance_score": 0.7616,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-30",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_a8950916e499",
+      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型 / Qwen-Image-3.5: From Generation to the 100th Edit",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "importance_score": 0.7609,
+      "importance_label": "行业动态",
+      "source_count": 2,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_f4098c5da3fd",
+      "title": "日媒报道称中国 AI 企业向华为昇腾集结，中芯国际代工开工率达 97%",
+      "url": "https://www.ithome.com/1/049/101.htm",
+      "importance_score": 0.759,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-29",
+      "company_topics": [
+        "kimi",
+        "deepseek",
+        "minimax",
+        "nvidia"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_fea6044df5be",
+      "title": "被曝拿 Claude 练 Grok 超一年，马斯克怒斥《纽约时报》最垃圾",
+      "url": "https://www.aibase.com/news/43197",
+      "importance_score": 0.7569,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic",
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_d48917d58933",
+      "title": "韩国发布紧急指南，允许公务员在特定情况下挂断AI代理电话",
+      "url": "https://www.aibase.com/news/43202",
+      "importance_score": 0.7569,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_aa5ef72fefec",
+      "title": "受够文档里的 Gemini 弹窗?三步隐藏 Google Workspace AI 界面",
+      "url": "https://www.aibase.com/news/43198",
+      "importance_score": 0.7569,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "google-gemini"
+      ],
+      "lens_topics": [
+        "workplace"
+      ]
+    },
+    {
+      "story_id": "story_98c314065d67",
+      "title": "谷歌刚丢代码，Anthropic 也拦下多起 AI 入侵企图",
+      "url": "https://www.aibase.com/news/43201",
+      "importance_score": 0.7569,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_86dbde5e68a4",
+      "title": "回怼 AI 办公套件只是“玩具”，微软守住 Office 护城河",
+      "url": "https://www.aibase.com/news/43205",
+      "importance_score": 0.7569,
+      "importance_label": "行业动态",
+      "source_count": 1,
+      "archive_date": "2026-12-31",
+      "company_topics": [],
+      "lens_topics": [
+        "workplace"
+      ]
     }
   ]
 }
