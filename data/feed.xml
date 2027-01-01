@@ -5,8 +5,16 @@
 <link>https://leaifish.github.io/ai-perspective/</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 08:31:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 10:11:50 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://leaifish.github.io/ai-perspective//data/feed.xml"/>
+<item>
+<title>OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs</title>
+<link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs</link>
+<guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs</guid>
+<description>两项独立测试发现 OpenAI 的 ChatGPT 和 Codex 桌面应用即使关闭模型训练和遥测，仍将 Git 仓库中未提交的改动和未被 .gitignore 排除的新文件以明文上传到分析端点，单轮对话约 1MB，含 AWS、Stripe、Postgres 等疑似凭据；仅输入 hi 也会触发上传。（The Decoder：AI News（RSS））</description>
+<category>行业动态</category>
+<pubDate>Fri, 01 Jan 2027 09:01:47 +0000</pubDate>
+</item>
 <item>
 <title>Mooth 披露 ChatGPT Desktop 隐私控制失效：关闭训练与分析仍上传本地代码</title>
 <link>https://www.ithome.com/1/050/743.htm</link>
@@ -28,16 +36,8 @@
 <link>https://news.ycombinator.com/item?id=51140488</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51140488</guid>
 <description>Hacker News 用户 george_max 发帖讨论 Anthropic 近一个月的一系列争议决定，包括研究员争议言论、Claude Desktop 未披露的设备信息测试、Opus 5.6 收紧安全防护，以及外部用户无法用最新 Opus 做 LLM 预训练研究。发帖者认为这些可能是刻意权衡，并询问这是否意味着公司方向发生变化。（Hacker News：AI 热帖）</description>
-<category>行业动态</category>
+<category>值得关注</category>
 <pubDate>Fri, 01 Jan 2027 03:56:35 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具 / Chat and Cowork are now one conversation. You describe the result, and Claude picks the tools: Gmail, Calendar, Drive, the web, code.</title>
-<link>https://x.com/adocomplete/status/2138726896280191485</link>
-<guid isPermaLink="true">https://x.com/adocomplete/status/2138726896280191485</guid>
-<description>Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。（X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)）</description>
-<category>行业动态</category>
-<pubDate>Thu, 31 Dec 2026 20:00:02 +0000</pubDate>
 </item>
 <item>
 <title>《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5</title>
@@ -62,6 +62,14 @@
 <description>It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anth（Simon Willison）</description>
 <category>值得关注</category>
 <pubDate>Fri, 01 Jan 2027 03:56:35 +0000</pubDate>
+</item>
+<item>
+<title>禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统</title>
+<link>https://github.com/openai/codex/issues/71902</link>
+<guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
+<description>github.com</description>
+<category>多源热议</category>
+<pubDate>Fri, 01 Jan 2027 09:00:59 +0000</pubDate>
 </item>
 <item>
 <title>失控的不是 AI，而是它的 CEO 们</title>
@@ -96,14 +104,6 @@
 <pubDate>Fri, 01 Jan 2027 00:44:45 +0000</pubDate>
 </item>
 <item>
-<title>Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled</title>
-<link>https://github.com/openai/codex/issues/71902</link>
-<guid isPermaLink="true">https://github.com/openai/codex/issues/71902</guid>
-<description>Hacker News</description>
-<category>值得关注</category>
-<pubDate>Fri, 01 Jan 2027 07:21:10 +0000</pubDate>
-</item>
-<item>
 <title>Claude 未经请求的“安全”改动</title>
 <link>https://claude-safety-audit.hambonethewise.workers.dev</link>
 <guid isPermaLink="true">https://claude-safety-audit.hambonethewise.workers.dev</guid>
@@ -136,6 +136,14 @@
 <pubDate>Thu, 31 Dec 2026 15:41:36 +0000</pubDate>
 </item>
 <item>
+<title>三个低成本模型在 28 项编码任务上得分高于 Claude Opus 5.5 / Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks</title>
+<link>https://pathguided.com/reports/workhorses</link>
+<guid isPermaLink="true">https://pathguided.com/reports/workhorses</guid>
+<description>Hacker News</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 02:27:19 +0000</pubDate>
+</item>
+<item>
 <title>从请求到程序：vLLM-Router 中的代理感知调度 / From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</title>
 <link>https://news.ycombinator.com/item?id=51141363</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51141363</guid>
@@ -150,14 +158,6 @@
 <description>news.ycombinator.com</description>
 <category>值得关注</category>
 <pubDate>Fri, 01 Jan 2027 01:16:33 +0000</pubDate>
-</item>
-<item>
-<title>斯里兰卡“学院”培训数百人，利用人工智能生成的仇恨内容涌入英国</title>
-<link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
-<guid isPermaLink="true">https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</guid>
-<description>www.tamilguardian.com</description>
-<category>多源热议</category>
-<pubDate>Thu, 31 Dec 2026 11:25:30 +0000</pubDate>
 </item>
 <item>
 <title>River-1-Base：2.66万亿参数开放权重模型</title>
