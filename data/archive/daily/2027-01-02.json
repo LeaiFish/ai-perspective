@@ -3,9 +3,9 @@
   "projection": "compact_v1",
   "archive_date": "2027-01-02",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2027-01-02T03:32:57.426460Z",
+  "generated_at": "2027-01-02T09:23:15.609538Z",
   "window_hours": 24,
-  "story_count": 119,
+  "story_count": 118,
   "live_snapshot": "data/stories-merged.json",
   "stories": [
     {
@@ -19,13 +19,12 @@
         "The Verge：AI（RSS）"
       ],
       "source_count": 2,
-      "importance_score": 0.755,
+      "importance_score": 0.7426,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
         "multi_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2027-01-01T16:56:47Z",
       "latest_at": "2027-01-01T17:20:37Z",
@@ -37,30 +36,6 @@
       ]
     },
     {
-      "story_id": "story_788b071586b2",
-      "title": "OpenAI 桌面版被曝在隐私选项关闭时仍以明文上传本地代码，官方确认并已关闭该功能 / OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
-      "primary_url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
-      "source": "The Decoder：AI News（RSS）",
-      "source_names": [
-        "The Decoder：AI News（RSS）"
-      ],
-      "source_count": 1,
-      "importance_score": 0.7524,
-      "importance_label": "行业动态",
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2027-01-01T09:01:47Z",
-      "latest_at": "2027-01-01T09:01:47Z",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_2159227dd28f",
       "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距 / SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
       "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
@@ -70,7 +45,7 @@
         "The Decoder：AI News（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.7493,
+      "importance_score": 0.7375,
       "importance_label": "行业动态",
       "category": "industry",
       "reasons": [
@@ -95,7 +70,7 @@
         "The Verge：AI（RSS）"
       ],
       "source_count": 1,
-      "importance_score": 0.7125,
+      "importance_score": 0.7007,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -104,29 +79,6 @@
       "earliest_at": "2027-01-01T13:00:00Z",
       "latest_at": "2027-01-01T13:00:00Z",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_86094cdb5417",
-      "title": "Mooth 披露 ChatGPT Desktop 隐私控制失效：关闭训练与分析仍上传本地代码",
-      "url": "https://www.ithome.com/1/050/743.htm",
-      "primary_url": "https://www.ithome.com/1/050/743.htm",
-      "source": "IT之家·人工智能",
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "source_count": 1,
-      "importance_score": 0.7122,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2027-01-01T05:19:47.363000Z",
-      "latest_at": "2027-01-01T05:19:47.363000Z",
-      "company_topics": [
-        "openai"
-      ],
       "lens_topics": []
     },
     {
@@ -140,7 +92,7 @@
         "news.ycombinator.com"
       ],
       "source_count": 2,
-      "importance_score": 0.6807,
+      "importance_score": 0.6689,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -153,6 +105,33 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_41ccb4a64b9c",
+      "title": "Hacker News 吐槽：Anthropic 个人账户邮箱无法更改 / Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "primary_url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "Hacker News：AI 热帖",
+      "source_names": [
+        "Hacker News：AI 热帖",
+        "news.ycombinator.com"
+      ],
+      "source_count": 2,
+      "importance_score": 0.6519,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2027-01-01T12:02:37Z",
+      "latest_at": "2027-01-01T14:04:48.818000Z",
+      "company_topics": [
+        "anthropic"
+      ],
+      "lens_topics": [
+        "monetization"
+      ]
+    },
+    {
       "story_id": "story_273940322d18",
       "title": "Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →",
       "url": "https://www.bestblogs.dev/en/newsletter/issue127",
@@ -162,7 +141,7 @@
         "Weekly Newsletter"
       ],
       "source_count": 1,
-      "importance_score": 0.6637,
+      "importance_score": 0.6514,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -183,31 +162,94 @@
       ]
     },
     {
-      "story_id": "story_41ccb4a64b9c",
-      "title": "Hacker News 吐槽：Anthropic 个人账户邮箱无法更改 / Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "primary_url": "https://news.ycombinator.com/item?id=51145835",
-      "source": "Hacker News：AI 热帖",
+      "story_id": "story_08d649d16a69",
+      "title": "I'm so excited that gaming is forever transformed by Grok 5 and whatever models are coming out next. I've always lamented that studios are now mostly willing to either make AAA games and sequels that take years and ar...",
+      "url": "https://x.com/petergyang/status/2139216297150099637",
+      "primary_url": "https://x.com/petergyang/status/2139216297150099637",
+      "source": "Follow Builders · X · Peter Yang",
       "source_names": [
-        "Hacker News：AI 热帖",
-        "news.ycombinator.com"
+        "Follow Builders · X · Peter Yang"
       ],
-      "source_count": 2,
-      "importance_score": 0.6635,
+      "source_count": 1,
+      "importance_score": 0.6409,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
-        "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2027-01-01T12:02:37Z",
-      "latest_at": "2027-01-01T14:04:48.818000Z",
+      "earliest_at": "2027-01-02T04:24:44Z",
+      "latest_at": "2027-01-02T04:24:44Z",
       "company_topics": [
-        "anthropic"
+        "xai"
       ],
-      "lens_topics": [
-        "monetization"
-      ]
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_cbdb0e935080",
+      "title": "Grok 5 解释 GPU，brainrot 版本 https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ / Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ",
+      "url": "https://x.com/swyx/status/2139112765365293434",
+      "primary_url": "https://x.com/swyx/status/2139112765365293434",
+      "source": "Follow Builders · X · Swyx",
+      "source_names": [
+        "Follow Builders · X · Swyx"
+      ],
+      "source_count": 1,
+      "importance_score": 0.6376,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2027-01-01T21:33:20Z",
+      "latest_at": "2027-01-01T21:33:20Z",
+      "company_topics": [
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_da39252c66d4",
+      "title": "Just incoherent ramblings of a madman and then Grok 5 just one shots it lol https://t.co/BmhGqwxM7p https://t.co/x1lbULIt94",
+      "url": "https://x.com/petergyang/status/2139175902529605655",
+      "primary_url": "https://x.com/petergyang/status/2139175902529605655",
+      "source": "Follow Builders · X · Peter Yang",
+      "source_names": [
+        "Follow Builders · X · Peter Yang"
+      ],
+      "source_count": 1,
+      "importance_score": 0.6345,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2027-01-02T01:44:13Z",
+      "latest_at": "2027-01-02T01:44:13Z",
+      "company_topics": [
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_6fcca68bf5a8",
+      "title": "It can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every single technical update, playing with the latest models and harnesses, staying current on every prompting a...",
+      "url": "https://x.com/levie/status/2139173126785396990",
+      "primary_url": "https://x.com/levie/status/2139173126785396990",
+      "source": "Follow Builders · X · Aaron Levie",
+      "source_names": [
+        "Follow Builders · X · Aaron Levie"
+      ],
+      "source_count": 1,
+      "importance_score": 0.6341,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2027-01-02T01:33:11Z",
+      "latest_at": "2027-01-02T01:33:11Z",
+      "company_topics": [],
+      "lens_topics": []
     },
     {
       "story_id": "story_efa2386c326f",
@@ -219,7 +261,7 @@
         "X：Rohan Paul (@rohanpaul_ai)"
       ],
       "source_count": 1,
-      "importance_score": 0.6462,
+      "importance_score": 0.6323,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -233,69 +275,23 @@
       ]
     },
     {
-      "story_id": "story_bb8b69ae0ef7",
-      "title": "Anthropic 披露了涉及欺诈检测供应商 Sift 的第二次 Claude 数据泄露事件 / Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
-      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
-      "primary_url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
-      "source": "The Decoder AI News",
+      "story_id": "story_d94e5f56af1d",
+      "title": "I asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the rendering code, reflected, critiqued, refined. Then I asked it how it all ends. Where we go from here. This *all* c...",
+      "url": "https://x.com/rauchg/status/2139136403187630309",
+      "primary_url": "https://x.com/rauchg/status/2139136403187630309",
+      "source": "Follow Builders · X · Guillermo Rauch",
       "source_names": [
-        "The Decoder AI News"
+        "Follow Builders · X · Guillermo Rauch"
       ],
       "source_count": 1,
-      "importance_score": 0.6045,
+      "importance_score": 0.6286,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2027-01-01T08:01:11Z",
-      "latest_at": "2027-01-01T08:01:11Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_db090dcb31aa",
-      "title": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation. I made some cool 3D demos too but this is...",
-      "url": "https://x.com/petergyang/status/2138860397189124410",
-      "primary_url": "https://x.com/petergyang/status/2138860397189124410",
-      "source": "Follow Builders · X · Peter Yang",
-      "source_names": [
-        "Follow Builders · X · Peter Yang"
-      ],
-      "source_count": 1,
-      "importance_score": 0.603,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2027-01-01T04:50:31Z",
-      "latest_at": "2027-01-01T04:50:31Z",
-      "company_topics": [
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_e3f7bcfa23e2",
-      "title": "Grok 5“解释汽车是如何工作的”一次性输出@mntruell @amanrsanger煮熟 https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ / Grok 5 \"explain how a car works\" oneshot output @mntruell @amanrsanger cooked https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ",
-      "url": "https://x.com/swyx/status/2138852796338524384",
-      "primary_url": "https://x.com/swyx/status/2138852796338524384",
-      "source": "Follow Builders · X · Swyx",
-      "source_names": [
-        "Follow Builders · X · Swyx"
-      ],
-      "source_count": 1,
-      "importance_score": 0.6021,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2027-01-01T04:20:19Z",
-      "latest_at": "2027-01-01T04:20:19Z",
+      "earliest_at": "2027-01-01T23:07:16Z",
+      "latest_at": "2027-01-01T23:07:16Z",
       "company_topics": [
         "xai"
       ],
@@ -303,29 +299,53 @@
     },
     {
       "story_id": "story_e0fccc8b634f",
-      "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+      "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
       "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
       "source": "Simon Willison",
       "source_names": [
         "Simon Willison",
-        "hackernews"
+        "hackernews",
+        "simonwillison.net"
       ],
-      "source_count": 2,
-      "importance_score": 0.6013,
-      "importance_label": "值得关注",
-      "category": "watch",
+      "source_count": 3,
+      "importance_score": 0.6125,
+      "importance_label": "多源热议",
+      "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
       "earliest_at": "2027-01-01T23:58:18Z",
-      "latest_at": "2027-01-02T01:14:47Z",
+      "latest_at": "2027-01-02T04:43:52.633000Z",
       "company_topics": [
         "anthropic"
       ],
       "lens_topics": [
         "agent-ecosystem"
       ]
+    },
+    {
+      "story_id": "story_a0a32ad3778f",
+      "title": "爱丁堡大学论文：AI 模型可在图中隐藏并读取秘密信息 / New University of Edinburgh paper finds that GPT-6 Astra could read 54.5% of the secret messages that other AI models hid in drawings.",
+      "url": "https://x.com/rohanpaul_ai/status/2139251595472683388",
+      "primary_url": "https://x.com/rohanpaul_ai/status/2139251595472683388",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source_names": [
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.6109,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2027-01-02T06:45:00Z",
+      "latest_at": "2027-01-02T06:45:00Z",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
     },
     {
       "story_id": "story_f27e2389d00b",
@@ -337,7 +357,7 @@
         "TechCrunch AI"
       ],
       "source_count": 1,
-      "importance_score": 0.6006,
+      "importance_score": 0.5879,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -358,7 +378,7 @@
         "The Decoder AI News"
       ],
       "source_count": 1,
-      "importance_score": 0.5988,
+      "importance_score": 0.5863,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -372,6 +392,50 @@
       ]
     },
     {
+      "story_id": "story_ff99f8c59b5a",
+      "title": "Google 论文：仅靠评分练习提升小模型数学能力 / New Google paper finds that a small AI model gets better at math by only practicing how to grade solutions, with no answer key needed.",
+      "url": "https://x.com/rohanpaul_ai/status/2139266694472499308",
+      "primary_url": "https://x.com/rohanpaul_ai/status/2139266694472499308",
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "source_names": [
+        "X：Rohan Paul (@rohanpaul_ai)"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5834,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2027-01-02T07:45:00Z",
+      "latest_at": "2027-01-02T07:45:00Z",
+      "company_topics": [
+        "qwen"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3230b0b53776",
+      "title": "AI 系统测试：新场景下的同源技术",
+      "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
+      "primary_url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
+      "source": "InfoQ CN",
+      "source_names": [
+        "InfoQ CN"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5812,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:23:15.609538Z",
+      "latest_at": "2027-01-02T09:23:15.609538Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_9c7f6f2f258e",
       "title": "字节跳动推出SeedWorld可编程世界模型 / ByteDance introduces SeedWorld programmable world model",
       "url": "https://www.testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model",
@@ -381,7 +445,7 @@
         "Testing Catalog"
       ],
       "source_count": 1,
-      "importance_score": 0.5884,
+      "importance_score": 0.5767,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -404,7 +468,7 @@
         "Testing Catalog"
       ],
       "source_count": 1,
-      "importance_score": 0.5883,
+      "importance_score": 0.5766,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -418,27 +482,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_3230b0b53776",
-      "title": "AI 系统测试：新场景下的同源技术",
-      "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
-      "primary_url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
-      "source": "InfoQ CN",
-      "source_names": [
-        "InfoQ CN"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5798,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-02T03:00:00Z",
-      "latest_at": "2027-01-02T03:00:00Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_4fca49d51bc2",
       "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
       "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf",
@@ -448,14 +491,14 @@
         "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.5647,
+      "importance_score": 0.5687,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
         "recent_ai_signal"
       ],
-      "earliest_at": "2027-01-02T02:00:00Z",
-      "latest_at": "2027-01-02T02:00:00Z",
+      "earliest_at": "2027-01-02T09:23:15.609538Z",
+      "latest_at": "2027-01-02T09:23:15.609538Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -471,7 +514,7 @@
         "hackernews"
       ],
       "source_count": 3,
-      "importance_score": 0.5644,
+      "importance_score": 0.5503,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -494,7 +537,7 @@
         "hackernews"
       ],
       "source_count": 3,
-      "importance_score": 0.5623,
+      "importance_score": 0.5485,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -517,7 +560,7 @@
         "www.lesswrong.com"
       ],
       "source_count": 3,
-      "importance_score": 0.5502,
+      "importance_score": 0.5373,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -542,7 +585,7 @@
         "timjansen.id"
       ],
       "source_count": 3,
-      "importance_score": 0.546,
+      "importance_score": 0.5334,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -551,6 +594,30 @@
       "earliest_at": "2027-01-01T15:42:20Z",
       "latest_at": "2027-01-01T17:16:36.374000Z",
       "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_c12c2a02421b",
+      "title": "Anthropic 与 Sift 共享聊天标题和位置数据 18 个月 / Anthropic shared chat titles and location data with Sift for 18 months",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "primary_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "source": "Hacker News · 24h最热",
+      "source_names": [
+        "Engadget",
+        "Hacker News · 24h最热"
+      ],
+      "source_count": 2,
+      "importance_score": 0.5333,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T22:36:00Z",
+      "latest_at": "2027-01-02T04:25:13Z",
+      "company_topics": [
+        "anthropic"
+      ],
       "lens_topics": []
     },
     {
@@ -565,7 +632,7 @@
         "thereader.mitpress.mit.edu"
       ],
       "source_count": 3,
-      "importance_score": 0.5442,
+      "importance_score": 0.5318,
       "importance_label": "多源热议",
       "category": "multi_source",
       "reasons": [
@@ -587,7 +654,7 @@
         "news.ycombinator.com"
       ],
       "source_count": 2,
-      "importance_score": 0.5367,
+      "importance_score": 0.5228,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -599,6 +666,186 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_195af744200f",
+      "title": "2027 开年重测：15 个 Skills + 6 个 MCP，哪些能装、哪些已过时",
+      "url": "https://juejin.cn/post/7725351532724125711",
+      "primary_url": "https://juejin.cn/post/7725351532724125711",
+      "source": "juejin",
+      "source_names": [
+        "juejin"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5203,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:12:36.228000Z",
+      "latest_at": "2027-01-02T09:12:36.228000Z",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_e0f6c49d05f3",
+      "title": "AI 写的关卡生成器，300 关只有 29 关能通",
+      "url": "https://juejin.cn/post/7725337126460424227",
+      "primary_url": "https://juejin.cn/post/7725337126460424227",
+      "source": "juejin",
+      "source_names": [
+        "juejin"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5203,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:12:36.228000Z",
+      "latest_at": "2027-01-02T09:12:36.228000Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_3e162c6579e5",
+      "title": "一个 AI Builder 的 2026 年终总结：用了近 400 亿 Token，我做了多少个项目？",
+      "url": "https://juejin.cn/post/7725285847298932736",
+      "primary_url": "https://juejin.cn/post/7725285847298932736",
+      "source": "juejin",
+      "source_names": [
+        "juejin"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5203,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:12:36.228000Z",
+      "latest_at": "2027-01-02T09:12:36.228000Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_60162b91d7ca",
+      "title": "交易 Multi-Agent：从“会回答”到“会分工、会规划、会进化”｜得物技术",
+      "url": "https://juejin.cn/post/7724992412465119274",
+      "primary_url": "https://juejin.cn/post/7724992412465119274",
+      "source": "juejin",
+      "source_names": [
+        "juejin"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5203,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:12:36.228000Z",
+      "latest_at": "2027-01-02T09:12:36.228000Z",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_d3eca8eb1907",
+      "title": "删掉 Agent 的文件工具真能省 Token？我用 deepseek-flash 跑了一遍，有个任务反而贵了 34%",
+      "url": "https://juejin.cn/post/7725346378768744475",
+      "primary_url": "https://juejin.cn/post/7725346378768744475",
+      "source": "juejin",
+      "source_names": [
+        "juejin"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5203,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:12:36.228000Z",
+      "latest_at": "2027-01-02T09:12:36.228000Z",
+      "company_topics": [
+        "deepseek"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_7ed04b447883",
+      "title": "失业在家写了半年开源，AI 给我写了封信，把我说得挺不好意思",
+      "url": "https://juejin.cn/post/7725400523684429874",
+      "primary_url": "https://juejin.cn/post/7725400523684429874",
+      "source": "juejin",
+      "source_names": [
+        "juejin"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5203,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:12:36.228000Z",
+      "latest_at": "2027-01-02T09:12:36.228000Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_a13f45a413b6",
+      "title": "礼貌请求比验证码更能拦住 AI 智能体",
+      "url": "https://juejin.cn/post/7725269968950181942",
+      "primary_url": "https://juejin.cn/post/7725269968950181942",
+      "source": "juejin",
+      "source_names": [
+        "juejin"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5203,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:12:36.228000Z",
+      "latest_at": "2027-01-02T09:12:36.228000Z",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
+      "story_id": "story_0614dde743eb",
+      "title": "货拉拉MOSS-基于Harness在数据开发AI Agent的落地实践",
+      "url": "https://juejin.cn/post/7725286089095053352",
+      "primary_url": "https://juejin.cn/post/7725286089095053352",
+      "source": "juejin",
+      "source_names": [
+        "juejin"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5203,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T09:12:36.228000Z",
+      "latest_at": "2027-01-02T09:12:36.228000Z",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_c7d3ff9f3b1a",
       "title": "2026年AI大事记：这一年，比你记忆中更疯狂",
       "url": "https://waytoagi.feishu.cn/wiki/RpBqw9ka9iYLa7kEtPecov87nXg",
@@ -608,7 +855,7 @@
         "社区更新 · 2026-12-31"
       ],
       "source_count": 1,
-      "importance_score": 0.5293,
+      "importance_score": 0.518,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -631,7 +878,7 @@
         "社区更新 · 2026-12-31"
       ],
       "source_count": 1,
-      "importance_score": 0.5293,
+      "importance_score": 0.518,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -654,7 +901,7 @@
         "社区更新 · 2026-12-31"
       ],
       "source_count": 1,
-      "importance_score": 0.5293,
+      "importance_score": 0.518,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -666,25 +913,47 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_621b88efe810",
-      "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "primary_url": "https://github.com/openai/codex/issues/71902",
-      "source": "github.com",
+      "story_id": "story_f20d2a88586d",
+      "title": "Grok TOU 主张不可撤销的使用、复制和重新分发您的作品的权利 / Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "primary_url": "https://spacexsi.com/legal/terms-of-service",
+      "source": "Hacker News · 24h最热",
       "source_names": [
         "Hacker News · 24h最热",
-        "github.com",
         "hackernews"
       ],
-      "source_count": 3,
-      "importance_score": 0.5285,
-      "importance_label": "多源热议",
-      "category": "multi_source",
+      "source_count": 2,
+      "importance_score": 0.5179,
+      "importance_label": "值得关注",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T07:21:10Z",
-      "latest_at": "2027-01-01T09:00:59.493000Z",
+      "earliest_at": "2027-01-01T21:44:14Z",
+      "latest_at": "2027-01-01T21:44:14Z",
+      "company_topics": [
+        "xai"
+      ],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_70b6e9a5cc10",
+      "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p4",
+      "primary_url": "https://www.techmeme.com/270102/p4",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.516,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T07:31:09Z",
+      "latest_at": "2027-01-02T07:31:09Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -699,7 +968,7 @@
         "twitter.com"
       ],
       "source_count": 2,
-      "importance_score": 0.5271,
+      "importance_score": 0.514,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -713,6 +982,69 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_e8713354e2f6",
+      "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+      "url": "https://www.techmeme.com/270102/p3",
+      "primary_url": "https://www.techmeme.com/270102/p3",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5137,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T06:35:00Z",
+      "latest_at": "2027-01-02T06:35:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_8c4d085822af",
+      "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "url": "https://www.techmeme.com/270101/p17",
+      "primary_url": "https://www.techmeme.com/270101/p17",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5065,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T03:40:01Z",
+      "latest_at": "2027-01-02T03:40:01Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_a577de40dc7d",
+      "title": "2027年人工智能泡沫会破裂吗？ / Will the AI Bubble Pop in 2027?",
+      "url": "https://slashdot.org/story/26/12/31/0350209/will-the-ai-bubble-pop-in-2027",
+      "primary_url": "https://slashdot.org/story/26/12/31/0350209/will-the-ai-bubble-pop-in-2027",
+      "source": "Slashdot",
+      "source_names": [
+        "Slashdot"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5061,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T03:30:00Z",
+      "latest_at": "2027-01-02T03:30:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_5bf6ccc3b610",
       "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
       "url": "https://juejin.cn/post/7725054417531863081",
@@ -722,7 +1054,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.5199,
+      "importance_score": 0.5054,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -748,7 +1080,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.5199,
+      "importance_score": 0.5054,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -764,29 +1096,6 @@
       ]
     },
     {
-      "story_id": "story_0474acfdd154",
-      "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
-      "url": "https://www.techmeme.com/270101/p16",
-      "primary_url": "https://www.techmeme.com/270101/p16",
-      "source": "Techmeme",
-      "source_names": [
-        "Techmeme"
-      ],
-      "source_count": 1,
-      "importance_score": 0.516,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-02T01:40:01Z",
-      "latest_at": "2027-01-02T01:40:01Z",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_9e5864d39968",
       "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
       "url": "https://www.nerfcheck.com",
@@ -796,7 +1105,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.5159,
+      "importance_score": 0.5018,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -810,6 +1119,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_0474acfdd154",
+      "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
+      "url": "https://www.techmeme.com/270101/p16",
+      "primary_url": "https://www.techmeme.com/270101/p16",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.5018,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-02T01:40:01Z",
+      "latest_at": "2027-01-02T01:40:01Z",
+      "company_topics": [
+        "openai"
+      ],
+      "lens_topics": []
+    },
+    {
       "story_id": "story_e9fb99cf49bc",
       "title": "Cloudflare reveals AI hacking surge in 2026 saw it face a 3,000% jump in cyberattack response calls — and protect 1,400+ election-related websites during the US midterms, blocking more than 16.4 billion malicious requests",
       "url": "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls",
@@ -819,7 +1151,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.5145,
+      "importance_score": 0.5005,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -840,7 +1172,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5114,
+      "importance_score": 0.4976,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -861,7 +1193,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.51,
+      "importance_score": 0.4963,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -884,7 +1216,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.5087,
+      "importance_score": 0.4951,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -893,29 +1225,6 @@
       "earliest_at": "2027-01-01T22:43:18Z",
       "latest_at": "2027-01-01T22:43:18Z",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_c12c2a02421b",
-      "title": "Anthropic 表示，一些Claude用户数据被“无意”发送给欺诈检测供应商 / Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
-      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
-      "primary_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
-      "source": "Engadget",
-      "source_names": [
-        "Engadget"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5084,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T22:36:00Z",
-      "latest_at": "2027-01-01T22:36:00Z",
-      "company_topics": [
-        "anthropic"
-      ],
       "lens_topics": []
     },
     {
@@ -928,7 +1237,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.5081,
+      "importance_score": 0.4946,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -936,6 +1245,27 @@
       ],
       "earliest_at": "2027-01-01T22:29:24Z",
       "latest_at": "2027-01-01T22:29:24Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_537e1c7f91c2",
+      "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+      "url": "https://www.techmeme.com/270101/p14",
+      "primary_url": "https://www.techmeme.com/270101/p14",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4939,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-01T22:10:01Z",
+      "latest_at": "2027-01-01T22:10:01Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -949,7 +1279,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.5074,
+      "importance_score": 0.4939,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -964,27 +1294,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_537e1c7f91c2",
-      "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
-      "url": "https://www.techmeme.com/270101/p14",
-      "primary_url": "https://www.techmeme.com/270101/p14",
-      "source": "Techmeme",
-      "source_names": [
-        "Techmeme"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5073,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T22:10:01Z",
-      "latest_at": "2027-01-01T22:10:01Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_892dc0d5c4cc",
       "title": "我尝试了Claude的快速写作；现在我想从 Android 版 Gboard 获得更多信息 / I tried Claude's Quick Write; now I want more from Gboard on Android",
       "url": "https://www.androidpolice.com/i-tried-claude-quick-write-i-want-more-from-gboard-android",
@@ -994,7 +1303,7 @@
         "Android Police"
       ],
       "source_count": 1,
-      "importance_score": 0.5069,
+      "importance_score": 0.4935,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1017,7 +1326,7 @@
         "Daring Fireball"
       ],
       "source_count": 1,
-      "importance_score": 0.5066,
+      "importance_score": 0.4932,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1026,29 +1335,6 @@
       "earliest_at": "2027-01-01T21:50:50Z",
       "latest_at": "2027-01-01T21:50:50Z",
       "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_f20d2a88586d",
-      "title": "Grok TOU 主张不可撤销的使用、复制和重新分发您的作品的权利 / Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "url": "https://spacexsi.com/legal/terms-of-service",
-      "primary_url": "https://spacexsi.com/legal/terms-of-service",
-      "source": "Hacker News · 24h最热",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5063,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T21:44:14Z",
-      "latest_at": "2027-01-01T21:44:14Z",
-      "company_topics": [
-        "xai"
-      ],
       "lens_topics": []
     },
     {
@@ -1061,7 +1347,7 @@
         "Hacker News"
       ],
       "source_count": 1,
-      "importance_score": 0.5046,
+      "importance_score": 0.4913,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1082,7 +1368,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.504,
+      "importance_score": 0.4908,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1103,7 +1389,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.5035,
+      "importance_score": 0.4904,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1115,6 +1401,34 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_b993e7c6fcce",
+      "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Today Read full newsletter",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue128",
+      "source": "Weekly Newsletter",
+      "source_names": [
+        "Weekly Newsletter"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4898,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-01T15:21:09.049256Z",
+      "latest_at": "2027-01-01T15:21:09.049256Z",
+      "company_topics": [
+        "qwen",
+        "minimax",
+        "anthropic",
+        "xai"
+      ],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_84a90a4ac6d2",
       "title": "Meta 的人工智能负责人告诉员工，人类并不“愚蠢或可替代” / Meta’s AI chief tells staff humans are not ‘stupid or replaceable’",
       "url": "https://thenextweb.com/news/alexandr-wang-memo-meta-staff-apology-khanna",
@@ -1124,7 +1438,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.5025,
+      "importance_score": 0.4894,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1145,7 +1459,7 @@
         "Slashdot"
       ],
       "source_count": 1,
-      "importance_score": 0.5022,
+      "importance_score": 0.4892,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1157,36 +1471,8 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_b993e7c6fcce",
-      "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Today Read full newsletter",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue128",
-      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue128",
-      "source": "Weekly Newsletter",
-      "source_names": [
-        "Weekly Newsletter"
-      ],
-      "source_count": 1,
-      "importance_score": 0.5021,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T15:21:09.049256Z",
-      "latest_at": "2027-01-01T15:21:09.049256Z",
-      "company_topics": [
-        "qwen",
-        "minimax",
-        "anthropic",
-        "xai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_e3ea8e6effd4",
-      "title": "US agencies must fix HaloPSA by 3 January, as AI tools hunt for ways in",
+      "title": "美国机构必须在 1 月 3 日之前修复 HaloPSA，因为人工智能工具正在寻找解决方案 / US agencies must fix HaloPSA by 3 January, as AI tools hunt for ways in",
       "url": "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa",
       "primary_url": "https://thenextweb.com/news/halopsa-flaw-cisa-deadline-ai-agents-numa",
       "source": "The Next Web",
@@ -1194,7 +1480,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.5016,
+      "importance_score": 0.4886,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1207,7 +1493,7 @@
     },
     {
       "story_id": "story_2e5fe909af80",
-      "title": "All six big AI developers join New York’s register as public reports open",
+      "title": "随着公开报告的开放，所有六家大型人工智能开发商都加入了纽约的登记册 / All six big AI developers join New York’s register as public reports open",
       "url": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports",
       "primary_url": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports",
       "source": "The Next Web",
@@ -1215,7 +1501,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.5013,
+      "importance_score": 0.4883,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1236,7 +1522,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.5005,
+      "importance_score": 0.4876,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1257,7 +1543,7 @@
         "sspai"
       ],
       "source_count": 1,
-      "importance_score": 0.5,
+      "importance_score": 0.4871,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1270,7 +1556,7 @@
     },
     {
       "story_id": "story_d99a91c8d96f",
-      "title": "Claude Opus 5.6 built user tracking in 25 of 25 tests, researcher finds",
+      "title": "研究人员发现，Claude Opus 5.6 在 25 项测试中的 25 项中构建了用户跟踪 / Claude Opus 5.6 built user tracking in 25 of 25 tests, researcher finds",
       "url": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
       "primary_url": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
       "source": "The Next Web",
@@ -1278,7 +1564,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4994,
+      "importance_score": 0.4866,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1286,30 +1572,6 @@
       ],
       "earliest_at": "2027-01-01T18:47:34Z",
       "latest_at": "2027-01-01T18:47:34Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_0f35c8c146d0",
-      "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-      "primary_url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-      "source": "Hacker News · 24h最热",
-      "source_names": [
-        "Business Insider",
-        "Hacker News · 24h最热"
-      ],
-      "source_count": 2,
-      "importance_score": 0.4993,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T04:53:16Z",
-      "latest_at": "2027-01-01T06:52:09Z",
       "company_topics": [
         "anthropic"
       ],
@@ -1325,7 +1587,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.4993,
+      "importance_score": 0.4865,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1346,7 +1608,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.4991,
+      "importance_score": 0.4863,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1359,7 +1621,7 @@
     },
     {
       "story_id": "story_6bd71bc0277c",
-      "title": "AI built a new maths theory, and experts don’t fully understand it yet",
+      "title": "人工智能建立了新的数学理论，专家们尚未完全理解它 / AI built a new maths theory, and experts don’t fully understand it yet",
       "url": "https://thenextweb.com/news/tensor-geometry-openai-ai-new-maths-theory",
       "primary_url": "https://thenextweb.com/news/tensor-geometry-openai-ai-new-maths-theory",
       "source": "The Next Web",
@@ -1367,7 +1629,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4989,
+      "importance_score": 0.4861,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1388,7 +1650,7 @@
         "HN Algolia · AI 24h"
       ],
       "source_count": 1,
-      "importance_score": 0.4986,
+      "importance_score": 0.4858,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1404,7 +1666,7 @@
     },
     {
       "story_id": "story_3329e875e568",
-      "title": "A 'glut' of compute and Nvidia problems: The AI trends a top JPMorgan investor will be watching in 2027",
+      "title": "计算“过剩”和 Nvidia 问题：摩根大通顶级投资者将在 2027 年关注的人工智能趋势 / A 'glut' of compute and Nvidia problems: The AI trends a top JPMorgan investor will be watching in 2027",
       "url": "https://www.businessinsider.com/jpmorgan-investors-top-ai-trends-to-watch-compute-nvidia-2027-1",
       "primary_url": "https://www.businessinsider.com/jpmorgan-investors-top-ai-trends-to-watch-compute-nvidia-2027-1",
       "source": "Business Insider",
@@ -1412,7 +1674,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4984,
+      "importance_score": 0.4857,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1435,7 +1697,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4979,
+      "importance_score": 0.4852,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1456,7 +1718,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4977,
+      "importance_score": 0.485,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1477,7 +1739,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4971,
+      "importance_score": 0.4844,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1498,7 +1760,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4967,
+      "importance_score": 0.4841,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1521,7 +1783,7 @@
         "support.claude.com"
       ],
       "source_count": 1,
-      "importance_score": 0.496,
+      "importance_score": 0.4834,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1544,7 +1806,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4957,
+      "importance_score": 0.4832,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1567,7 +1829,7 @@
         "TechCrunch"
       ],
       "source_count": 1,
-      "importance_score": 0.4954,
+      "importance_score": 0.4829,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1588,7 +1850,7 @@
         "Engadget"
       ],
       "source_count": 1,
-      "importance_score": 0.495,
+      "importance_score": 0.4825,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1609,7 +1871,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4948,
+      "importance_score": 0.4824,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1617,27 +1879,6 @@
       ],
       "earliest_at": "2027-01-01T16:45:31Z",
       "latest_at": "2027-01-01T16:45:31Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_08177e908da9",
-      "title": "Tracker 称 Spotify 顶级人工智能艺术家在六个月内流失了 42% 的听众 / Spotify’s top AI artists lost 42% of listeners in six months, tracker says",
-      "url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music",
-      "primary_url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music",
-      "source": "The Next Web",
-      "source_names": [
-        "The Next Web"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4938,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T16:17:26Z",
-      "latest_at": "2027-01-01T16:17:26Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -1651,7 +1892,7 @@
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4937,
+      "importance_score": 0.4814,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1659,6 +1900,27 @@
       ],
       "earliest_at": "2027-01-01T16:15:46Z",
       "latest_at": "2027-01-01T16:15:46Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_08177e908da9",
+      "title": "Tracker 称 Spotify 顶级人工智能艺术家在六个月内流失了 42% 的听众 / Spotify’s top AI artists lost 42% of listeners in six months, tracker says",
+      "url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music",
+      "primary_url": "https://thenextweb.com/news/ai-artists-spotify-lose-listeners-soulless-music",
+      "source": "The Next Web",
+      "source_names": [
+        "The Next Web"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4814,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-01T16:17:26Z",
+      "latest_at": "2027-01-01T16:17:26Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -1672,7 +1934,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4932,
+      "importance_score": 0.4809,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1695,7 +1957,7 @@
         "Hacker News · 24h最热"
       ],
       "source_count": 1,
-      "importance_score": 0.4931,
+      "importance_score": 0.4808,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1719,7 +1981,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.4915,
+      "importance_score": 0.4793,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1742,7 +2004,7 @@
         "github"
       ],
       "source_count": 1,
-      "importance_score": 0.4915,
+      "importance_score": 0.4793,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1765,7 +2027,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.4915,
+      "importance_score": 0.4793,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1788,7 +2050,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4885,
+      "importance_score": 0.4766,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1809,7 +2071,7 @@
         "Android Police"
       ],
       "source_count": 1,
-      "importance_score": 0.4883,
+      "importance_score": 0.4764,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1834,7 +2096,7 @@
         "Slashdot"
       ],
       "source_count": 1,
-      "importance_score": 0.4846,
+      "importance_score": 0.473,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1855,7 +2117,7 @@
         "Ars Technica"
       ],
       "source_count": 1,
-      "importance_score": 0.4846,
+      "importance_score": 0.473,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1876,7 +2138,7 @@
         "MakeUseOf"
       ],
       "source_count": 1,
-      "importance_score": 0.4836,
+      "importance_score": 0.472,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1897,7 +2159,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4833,
+      "importance_score": 0.4718,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1921,7 +2183,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4829,
+      "importance_score": 0.4715,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1944,7 +2206,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4827,
+      "importance_score": 0.4712,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1952,27 +2214,6 @@
       ],
       "earliest_at": "2027-01-01T11:03:38Z",
       "latest_at": "2027-01-01T11:03:38Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7625cc690298",
-      "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
-      "url": "https://www.techmeme.com/270101/p6",
-      "primary_url": "https://www.techmeme.com/270101/p6",
-      "source": "Techmeme",
-      "source_names": [
-        "Techmeme"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4826,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T11:00:59Z",
-      "latest_at": "2027-01-01T11:00:59Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -1986,7 +2227,7 @@
         "TechRadar"
       ],
       "source_count": 1,
-      "importance_score": 0.4825,
+      "importance_score": 0.4711,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -1994,6 +2235,27 @@
       ],
       "earliest_at": "2027-01-01T11:00:00Z",
       "latest_at": "2027-01-01T11:00:00Z",
+      "company_topics": [],
+      "lens_topics": []
+    },
+    {
+      "story_id": "story_7625cc690298",
+      "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+      "url": "https://www.techmeme.com/270101/p6",
+      "primary_url": "https://www.techmeme.com/270101/p6",
+      "source": "Techmeme",
+      "source_names": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4711,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-01T11:00:59Z",
+      "latest_at": "2027-01-01T11:00:59Z",
       "company_topics": [],
       "lens_topics": []
     },
@@ -2007,7 +2269,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4823,
+      "importance_score": 0.4709,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2028,7 +2290,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.482,
+      "importance_score": 0.4706,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2051,7 +2313,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4817,
+      "importance_score": 0.4703,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2072,7 +2334,7 @@
         "www.theguardian.com"
       ],
       "source_count": 1,
-      "importance_score": 0.4817,
+      "importance_score": 0.4703,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2093,7 +2355,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4814,
+      "importance_score": 0.47,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2105,6 +2367,29 @@
       "lens_topics": []
     },
     {
+      "story_id": "story_66efe7d3d038",
+      "title": "Snap 高级副总裁表示，工程师们现在正在与他们的人工智能代理举行站立会议 / Snap SVP says engineers are now holding standups with their AI agents",
+      "url": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
+      "primary_url": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
+      "source": "Business Insider",
+      "source_names": [
+        "Business Insider"
+      ],
+      "source_count": 1,
+      "importance_score": 0.4697,
+      "importance_label": "值得关注",
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2027-01-01T10:16:01Z",
+      "latest_at": "2027-01-01T10:16:01Z",
+      "company_topics": [],
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
+    },
+    {
       "story_id": "story_63f3e68772d6",
       "title": "AI给我的一封信：先兴高采烈地过完今天。",
       "url": "https://juejin.cn/post/7724594225337794601",
@@ -2114,7 +2399,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.4811,
+      "importance_score": 0.4697,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2135,7 +2420,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.4811,
+      "importance_score": 0.4697,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2158,7 +2443,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.4811,
+      "importance_score": 0.4697,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2181,7 +2466,7 @@
         "juejin"
       ],
       "source_count": 1,
-      "importance_score": 0.4811,
+      "importance_score": 0.4697,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2204,7 +2489,7 @@
         "producthunt"
       ],
       "source_count": 1,
-      "importance_score": 0.4811,
+      "importance_score": 0.4697,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2216,29 +2501,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_66efe7d3d038",
-      "title": "Snap 高级副总裁表示，工程师们现在正在与他们的人工智能代理举行站立会议 / Snap SVP says engineers are now holding standups with their AI agents",
-      "url": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
-      "primary_url": "https://www.businessinsider.com/snap-svp-engineers-holding-standups-with-their-ai-agents-2026-12",
-      "source": "Business Insider",
-      "source_names": [
-        "Business Insider"
-      ],
-      "source_count": 1,
-      "importance_score": 0.481,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T10:16:01Z",
-      "latest_at": "2027-01-01T10:16:01Z",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
       "story_id": "story_309e1bddadaa",
       "title": "OpenAI 的 Codex 应用程序即使在分析关闭的情况下也会发送用户未完成的代码 / OpenAI’s Codex app sent users’ unfinished code even with analytics off",
       "url": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
@@ -2248,7 +2510,7 @@
         "The Next Web"
       ],
       "source_count": 1,
-      "importance_score": 0.4809,
+      "importance_score": 0.4696,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2271,7 +2533,7 @@
         "New York Times"
       ],
       "source_count": 1,
-      "importance_score": 0.4805,
+      "importance_score": 0.4692,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2292,7 +2554,7 @@
         "New York Times"
       ],
       "source_count": 1,
-      "importance_score": 0.4805,
+      "importance_score": 0.4692,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2313,7 +2575,7 @@
         "Business Insider"
       ],
       "source_count": 1,
-      "importance_score": 0.4799,
+      "importance_score": 0.4686,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2327,140 +2589,6 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_2ac25d6d1d03",
-      "title": "AI学习笔记生成器）। / AI Study Notes Generator)।",
-      "url": "https://www.producthunt.com/products/ai-study-notes-generator-2",
-      "primary_url": "https://www.producthunt.com/products/ai-study-notes-generator-2",
-      "source": "producthunt",
-      "source_names": [
-        "producthunt"
-      ],
-      "source_count": 1,
-      "importance_score": 0.477,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T08:14:12.958000Z",
-      "latest_at": "2027-01-01T08:14:12.958000Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_5ebd57d944cb",
-      "title": "C 盘一夜少了 34 GB、抓包里翻出自家源码：AI Agent 的\"远程操控\"和代码上传，其实是三条不同的链路",
-      "url": "https://juejin.cn/post/7724645915449393167",
-      "primary_url": "https://juejin.cn/post/7724645915449393167",
-      "source": "juejin",
-      "source_names": [
-        "juejin"
-      ],
-      "source_count": 1,
-      "importance_score": 0.477,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T08:14:51.824000Z",
-      "latest_at": "2027-01-01T08:14:51.824000Z",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_bb70b778b5ca",
-      "title": "让 AI 接管 Blender？用 Codex、MCP 和 Skills 做一段仙侠动画",
-      "url": "https://juejin.cn/post/7725253849703448602",
-      "primary_url": "https://juejin.cn/post/7725253849703448602",
-      "source": "juejin",
-      "source_names": [
-        "juejin"
-      ],
-      "source_count": 1,
-      "importance_score": 0.477,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T08:14:51.824000Z",
-      "latest_at": "2027-01-01T08:14:51.824000Z",
-      "company_topics": [],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_f7d8a86dcf38",
-      "title": "The fourth employee of the defunct Humane AI pin startup says its launch was a 'sobering lesson in hubris'",
-      "url": "https://www.businessinsider.com/humane-early-employee-hardware-challenges-sobering-lesson-hubris-2026-12",
-      "primary_url": "https://www.businessinsider.com/humane-early-employee-hardware-challenges-sobering-lesson-hubris-2026-12",
-      "source": "Business Insider",
-      "source_names": [
-        "Business Insider"
-      ],
-      "source_count": 1,
-      "importance_score": 0.477,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T08:15:01Z",
-      "latest_at": "2027-01-01T08:15:01Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_836e7a5cca30",
-      "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
-      "url": "https://www.techmeme.com/270101/p4",
-      "primary_url": "https://www.techmeme.com/270101/p4",
-      "source": "Techmeme",
-      "source_names": [
-        "Techmeme"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4756,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T07:30:01Z",
-      "latest_at": "2027-01-01T07:30:01Z",
-      "company_topics": [
-        "openai"
-      ],
-      "lens_topics": [
-        "agent-ecosystem"
-      ]
-    },
-    {
-      "story_id": "story_591cb3f50514",
-      "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
-      "url": "https://www.techmeme.com/270101/p3",
-      "primary_url": "https://www.techmeme.com/270101/p3",
-      "source": "Techmeme",
-      "source_names": [
-        "Techmeme"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4744,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T06:55:04Z",
-      "latest_at": "2027-01-01T06:55:04Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
       "story_id": "story_4f5b793f357e",
       "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
       "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training",
@@ -2470,7 +2598,7 @@
         "The Decoder AI News"
       ],
       "source_count": 1,
-      "importance_score": 0.4739,
+      "importance_score": 0.4617,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
@@ -2484,199 +2612,46 @@
       "lens_topics": []
     },
     {
-      "story_id": "story_8a5d617d1381",
-      "title": "对于智能家居爱好者来说，涂鸦的 OTTO 是您打造的会说话的机器人 / For smart home tinkerers, Tuya's OTTO is a talking robot you build",
-      "url": "https://www.androidpolice.com/for-smart-home-tinkerers-tuyas-otto-is-a-talking-robot-you-build",
-      "primary_url": "https://www.androidpolice.com/for-smart-home-tinkerers-tuyas-otto-is-a-talking-robot-you-build",
-      "source": "Android Police",
+      "story_id": "story_51e117447a44",
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d",
+      "primary_url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d",
+      "source": "InfoQ CN",
       "source_names": [
-        "Android Police"
+        "InfoQ CN"
       ],
       "source_count": 1,
-      "importance_score": 0.4728,
+      "importance_score": 0.4281,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
         "recent_ai_signal"
       ],
-      "earliest_at": "2027-01-01T06:05:17Z",
-      "latest_at": "2027-01-01T06:05:17Z",
+      "earliest_at": "2027-01-01T11:00:00Z",
+      "latest_at": "2027-01-01T11:00:00Z",
       "company_topics": [],
-      "lens_topics": []
+      "lens_topics": [
+        "agent-ecosystem"
+      ]
     },
     {
-      "story_id": "story_bb4d63cdb10a",
-      "title": "Gemini霓虹灯削弱 / Gemini Neon Nerfed",
-      "url": "https://www.nerfcheck.com",
-      "primary_url": "https://www.nerfcheck.com",
-      "source": "Hacker News · 24h最热",
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4725,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T05:53:23Z",
-      "latest_at": "2027-01-01T05:53:23Z",
-      "company_topics": [
-        "google-gemini"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_2c4fb3ffc7f1",
-      "title": "想要确保您的企业列表不会被人工智能淹没吗？ AEO 专家为您提供 3 条建议。 / Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you.",
-      "url": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
-      "primary_url": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
-      "source": "Business Insider",
-      "source_names": [
-        "Business Insider"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4708,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T05:00:01Z",
-      "latest_at": "2027-01-01T05:00:01Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_80f27e2fbbde",
-      "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-      "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-      "primary_url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-      "source": "Hacker News",
-      "source_names": [
-        "Hacker News"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4701,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T04:39:29Z",
-      "latest_at": "2027-01-01T04:39:29Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_3ad447228922",
-      "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
-      "url": "https://www.techmeme.com/261231/p27",
-      "primary_url": "https://www.techmeme.com/261231/p27",
+      "story_id": "story_8b9eba99685a",
+      "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p2",
+      "primary_url": "https://www.techmeme.com/270102/p2",
       "source": "Techmeme",
       "source_names": [
         "Techmeme"
       ],
       "source_count": 1,
-      "importance_score": 0.4694,
+      "importance_score": 0.3923,
       "importance_label": "值得关注",
       "category": "watch",
       "reasons": [
         "recent_ai_signal"
       ],
-      "earliest_at": "2027-01-01T04:15:02Z",
-      "latest_at": "2027-01-01T04:15:02Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_39eb6c956b81",
-      "title": "Grok 5 和 River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-      "primary_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-      "source": "simonwillison.net",
-      "source_names": [
-        "simonwillison.net"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4688,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T03:56:35.100000Z",
-      "latest_at": "2027-01-01T03:56:35.100000Z",
-      "company_topics": [
-        "xai"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7a3f5916d1c4",
-      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "primary_url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "news.ycombinator.com",
-      "source_names": [
-        "news.ycombinator.com"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4688,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T03:56:35.351000Z",
-      "latest_at": "2027-01-01T03:56:35.351000Z",
-      "company_topics": [
-        "anthropic"
-      ],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_7b77bd383b18",
-      "title": "FCC 第二次批准建立轨道人工智能数据中心 / FCC grants second approval for an orbital AI data center",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
-      "primary_url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
-      "source": "Engadget",
-      "source_names": [
-        "Engadget"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4683,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T03:39:33Z",
-      "latest_at": "2027-01-01T03:39:33Z",
-      "company_topics": [],
-      "lens_topics": []
-    },
-    {
-      "story_id": "story_b0045b88f42d",
-      "title": "失控的不是 AI，而是它的 CEO 们",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "primary_url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "source": "broligarchy.substack.com",
-      "source_names": [
-        "broligarchy.substack.com"
-      ],
-      "source_count": 1,
-      "importance_score": 0.4683,
-      "importance_label": "值得关注",
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2027-01-01T03:40:37.175000Z",
-      "latest_at": "2027-01-01T03:40:37.175000Z",
+      "earliest_at": "2027-01-02T06:01:35Z",
+      "latest_at": "2027-01-02T06:01:35Z",
       "company_topics": [],
       "lens_topics": []
     }
